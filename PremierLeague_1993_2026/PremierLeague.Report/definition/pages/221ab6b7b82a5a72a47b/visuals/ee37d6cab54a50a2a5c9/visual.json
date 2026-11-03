@@ -1,0 +1,543 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 114.0,
+    "z": 10,
+    "height": 948.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The result of every English Premier League match from the 1993/94 season to the 2025/26 season, 12,704 matches (31 seasons of 380 and the first two of 462, when the league had 22 clubs), as 25,408 rows: one row for each team in each match, so every match appears twice, once for the home team and once for the away team, and a match is counted once by the matches played measure. Shots, shots on target, corners, fouls, cards and the referee are in the source files only from 2000/01 and are empty before that, and the shots on target show a break: from 2013/14 they average about 4.3 a team a match against about 7.1 before, with the same number of shots, which looks like a change in how the data provider counts them, so shot accuracy is not comparable across that break and the report charts the conversion rate (goals per shot) instead, and half-time scores are there for two thirds of the matches of the first seven seasons. League positions are worked out here from the matches: points (3 for a win, 1 for a draw), then goal difference, then goals scored, the league's own order. They ignore points taken away for breaking the rules (for example from Everton and Nottingham Forest in 2023/24), so a position can differ from the official table, and they are not official records. The 2025/26 season runs to 24 May 2026. Seasons as champions counts the seasons in which a club finished first in this order; the 1992/93 season, the first of the Premier League, is not in the data. Club and referee names are those of the source files.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "football-data.co.uk, English Premier League results (https://www.football-data.co.uk/englandm.php), the 33 files mmz4281/9394 to 2526 / E0.csv, retrieved on 3 November 2026. The site offers the files for free use and asks for the source to be named; no licence text was read, so check the terms before reusing the data. Prepared: the 33 seasons were joined, the dates read in both of their formats, each match was turned into a home row and an away row, and the result, points, half-time position, weekday and era were added. Rows with more fields than their header were read up to the header's length.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Team matches = COUNTROWS(PremierLeague)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Matches played = DISTINCTCOUNT(PremierLeague[Match_id])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Clubs = DISTINCTCOUNT(PremierLeague[Team])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Goals per match = DIVIDE(SUM(PremierLeague[Goals_for]) + SUM(PremierLeague[Goals_against]), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Home win share = DIVIDE(CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Venue] = \"Home\", PremierLeague[Result] = \"1 Win\"), CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Venue] = \"Home\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Draw share = DIVIDE(CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Result] = \"2 Draw\"), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Away win share = DIVIDE(CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Venue] = \"Away\", PremierLeague[Result] = \"1 Win\"), CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Venue] = \"Away\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Points per match = DIVIDE(SUM(PremierLeague[Points]), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Win rate = DIVIDE(CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Result] = \"1 Win\"), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Goals scored per match = DIVIDE(SUM(PremierLeague[Goals_for]), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Goals conceded per match = DIVIDE(SUM(PremierLeague[Goals_against]), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Goal difference = SUM(PremierLeague[Goals_for]) - SUM(PremierLeague[Goals_against])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Total points = SUM(PremierLeague[Points])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rank score = IF(COUNTROWS(PremierLeague) = 0, BLANK(), SUM(PremierLeague[Points]) * 1000000 + (SUM(PremierLeague[Goals_for]) - SUM(PremierLeague[Goals_against])) * 1000 + SUM(PremierLeague[Goals_for]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "League position = IF(ISBLANK([Rank score]), BLANK(), RANKX(ALL(PremierLeague[Team]), [Rank score], , DESC, Skip))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "League position (axis) = -[League position]",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seasons as champions = SUMX(VALUES(PremierLeague[Season]), IF([League position] = 1, 1, 0))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seasons in the league = DISTINCTCOUNT(PremierLeague[Season])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Best finish = MINX(VALUES(PremierLeague[Season]), [League position])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shots per match = AVERAGE(PremierLeague[Shots])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shot accuracy = DIVIDE(SUM(PremierLeague[Shots_on_target]), SUM(PremierLeague[Shots]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Conversion rate = DIVIDE(CALCULATE(SUM(PremierLeague[Goals_for]), FILTER(PremierLeague, NOT(ISBLANK(PremierLeague[Shots])))), SUM(PremierLeague[Shots]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yellow cards per team per match = AVERAGE(PremierLeague[Yellow_cards])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red cards per 100 team matches = AVERAGE(PremierLeague[Red_cards]) * 100",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fouls per team per match = AVERAGE(PremierLeague[Fouls])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Clean sheet share = DIVIDE(CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Goals_against] = 0), COUNTROWS(PremierLeague))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Comeback wins = CALCULATE(COUNTROWS(PremierLeague), PremierLeague[Result] = \"1 Win\", PremierLeague[HT_position] = \"3 Trailing at half-time\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Corners per match = AVERAGE(PremierLeague[Corners])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shots on target per match = AVERAGE(PremierLeague[Shots_on_target])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Home advantage (points per match) = CALCULATE(AVERAGE(PremierLeague[Points]), PremierLeague[Venue] = \"Home\") - CALCULATE(AVERAGE(PremierLeague[Points]), PremierLeague[Venue] = \"Away\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14281D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D5E0D2'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
