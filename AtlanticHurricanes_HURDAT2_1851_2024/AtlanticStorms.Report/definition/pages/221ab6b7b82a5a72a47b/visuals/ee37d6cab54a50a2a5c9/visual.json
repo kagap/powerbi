@@ -1,0 +1,356 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 282.0,
+    "y": 99.0,
+    "z": 20,
+    "height": 963.0,
+    "width": 1614.0,
+    "tabOrder": 20
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every tropical and subtropical cyclone in the Atlantic basin from 1851 to 2024, 1,991 storms in 55,230 positions, from the National Hurricane Center's best-track database HURDAT2. A row is one position of a storm, usually every six hours (a few extra rows mark a landfall or a peak), with the maximum sustained wind in knots and the central pressure in millibars. The storm columns (peak wind, lowest pressure and peak category) repeat on every row of a storm, so storms are counted as distinct storms and not as rows. The category follows the Saffir-Simpson wind thresholds (a hurricane is 64 knots or more, a major hurricane 96 knots or more), and a storm is classed by its peak wind. Accumulated cyclone energy (ACE) is the squared wind of every six-hourly position of a tropical or subtropical storm at 34 knots or more, divided by 10,000. The records before 1966 were made without satellites: storms that stayed at sea were often missed, winds are reconstructions, and the pressure is missing for 93% of the positions before 1966, for 37% from 1966 to 1999 and for none from 2000, so counts of storms and strengths over the years are not strictly comparable. The zones are rough boxes of longitude and latitude (the Gulf of Mexico, the Caribbean Sea, the western Atlantic along the coast and the open Atlantic), and the map cells are four degrees wide. Storms without a name are labelled Unnamed, with their number and year; names are reused, so a storm is shown with its year. A landfall is a position the NHC marks as the centre crossing a coast, and one storm can have several. The 2025 season is not in this file.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOAA National Hurricane Center, HURDAT2 Atlantic best-track database 1851 to 2024 (https://www.nhc.noaa.gov/data/#hurdat), the file hurdat2-1851-2024-040425.txt of 4 April 2025, retrieved on 3 November 2026. NOAA data are US government data and in general free to use with the source acknowledged; the exact terms were not re-read when this report was made. Prepared: the header and position lines were turned into one table, latitude and longitude into numbers (west is negative), the missing values (-999) into blanks, and the category, peak group, era, decade, zone, map cell and ACE term added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Positions = COUNTROWS(AtlanticStorms)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Storms = DISTINCTCOUNT(AtlanticStorms[Storm_id])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hurricanes = CALCULATE(DISTINCTCOUNT(AtlanticStorms[Storm_id]), AtlanticStorms[Peak_wind_kt] >= 64)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Major hurricanes = CALCULATE(DISTINCTCOUNT(AtlanticStorms[Storm_id]), AtlanticStorms[Peak_wind_kt] >= 96)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strongest wind (kt) = MAX(AtlanticStorms[Wind_kt])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lowest pressure (mb) = MIN(AtlanticStorms[Pressure_mb])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Accumulated cyclone energy = SUM(AtlanticStorms[ACE_term])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Landfalls = SUM(AtlanticStorms[Landfall])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average wind (kt) = AVERAGE(AtlanticStorms[Wind_kt])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share that became hurricanes = DIVIDE(CALCULATE(DISTINCTCOUNT(AtlanticStorms[Storm_id]), AtlanticStorms[Peak_wind_kt] >= 64), DISTINCTCOUNT(AtlanticStorms[Storm_id]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Storm-days = DIVIDE(COUNTROWS(AtlanticStorms), 4)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Storms a year = DIVIDE(DISTINCTCOUNT(AtlanticStorms[Storm_id]), DISTINCTCOUNT(AtlanticStorms[Year]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the positions in the month = DIVIDE(COUNTROWS(AtlanticStorms), CALCULATE(COUNTROWS(AtlanticStorms), REMOVEFILTERS(AtlanticStorms[Calendar_month])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E6F4F1"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F3347'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E5368'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
