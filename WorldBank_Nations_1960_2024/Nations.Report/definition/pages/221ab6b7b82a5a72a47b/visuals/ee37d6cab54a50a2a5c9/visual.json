@@ -1,0 +1,411 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 162.0,
+    "z": 10,
+    "height": 900.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Eight World Bank development indicators for the 216 countries and areas that the UN population file also lists, every year from 1960 to 2024 (14,010 rows, one for each country and year): population, GDP per person in current US dollars, GDP growth, unemployment (the ILO's modelled estimate), the share of people using the internet, the share of people with access to electricity, life expectancy and carbon dioxide emissions per person. The World Bank's own groups and regions (the world, income groups, regions and others) are left out, and the regions here are the UN's geographic regions, matched by the countries' ISO codes; the UN list is wider than the World Bank's, so a few places (such as the Channel Islands) are not here. Many indicators begin late (the internet from 1990, electricity access from 1990 and unemployment from 1991) and have gaps, so a chart of a group counts only the countries that have a value in that year. Group figures are population-weighted: the GDP per person of a region is the sum of the GDP of its countries divided by their population, and the life expectancy, internet, electricity, carbon and unemployment figures are averaged with each country's population as its weight, while the GDP growth is a plain average of the countries. People online and people without electricity multiply the share by the population. The income bands use each year's GDP per person in current dollars, not adjusted for inflation, so a country moves between bands as prices change. The values of the most recent years can be estimates and are revised by the World Bank.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The World Bank, World Development Indicators (https://databank.worldbank.org/source/world-development-indicators), through the World Bank Indicators API, the indicators NY.GDP.PCAP.CD, NY.GDP.MKTP.KD.ZG, SL.UEM.TOTL.ZS, IT.NET.USER.ZS, EG.ELC.ACCS.ZS, SP.DYN.LE00.IN, EN.GHG.CO2.PC.CE.AR5 and SP.POP.TOTL, data last updated on 8 October 2026, retrieved on 4 November 2026. The World Bank publishes the indicators under the Creative Commons Attribution 4.0 licence (CC BY 4.0; stated from its terms and not re-read when this report was made). Prepared: the eight indicators were joined by country and year, the economies that are not countries of the UN list removed, the UN's regions added, and the decade and the income band added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Country-years = COUNTROWS(Nations)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = DISTINCTCOUNT(Nations[Country])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Population (millions) = SUM(Nations[Population]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GDP per person ($) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[GDP_pc])), Nations[Population] * Nations[GDP_pc])), SUMX(Nations, IF(NOT(ISBLANK(Nations[GDP_pc])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Life expectancy (years) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[Life_expectancy])), Nations[Population] * Nations[Life_expectancy])), SUMX(Nations, IF(NOT(ISBLANK(Nations[Life_expectancy])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Internet users (% of people) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[Internet_users])), Nations[Population] * Nations[Internet_users])), SUMX(Nations, IF(NOT(ISBLANK(Nations[Internet_users])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Electricity access (% of people) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[Electricity_access])), Nations[Population] * Nations[Electricity_access])), SUMX(Nations, IF(NOT(ISBLANK(Nations[Electricity_access])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "CO2 per person (tonnes) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[CO2_pc])), Nations[Population] * Nations[CO2_pc])), SUMX(Nations, IF(NOT(ISBLANK(Nations[CO2_pc])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Unemployment (%) = DIVIDE(SUMX(Nations, IF(NOT(ISBLANK(Nations[Unemployment])), Nations[Population] * Nations[Unemployment])), SUMX(Nations, IF(NOT(ISBLANK(Nations[Unemployment])), Nations[Population])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GDP growth (%) = AVERAGE(Nations[GDP_growth])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People online (millions) = SUMX(Nations, IF(NOT(ISBLANK(Nations[Internet_users])), Nations[Population] * Nations[Internet_users] / 100)) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People without electricity (millions) = SUMX(Nations, IF(NOT(ISBLANK(Nations[Electricity_access])), Nations[Population] * (100 - Nations[Electricity_access]) / 100)) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Richest country GDP per person = MAX(Nations[GDP_pc])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Poorest country GDP per person = MIN(Nations[GDP_pc])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Population in 2024 (millions) = CALCULATE(SUM(Nations[Population]), Nations[Year] = 2024) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GDP per person in 2023 ($) = CALCULATE([GDP per person ($)], Nations[Year] = 2023)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Life expectancy in 2023 (years) = CALCULATE([Life expectancy (years)], Nations[Year] = 2023)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Internet users in 2023 (% of people) = CALCULATE([Internet users (% of people)], Nations[Year] = 2023)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#3B2A24"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F0D9BF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
