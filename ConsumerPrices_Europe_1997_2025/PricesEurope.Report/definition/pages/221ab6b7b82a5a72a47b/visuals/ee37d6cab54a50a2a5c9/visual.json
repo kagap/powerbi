@@ -1,0 +1,435 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 126.0,
+    "z": 10,
+    "height": 936.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The annual rate of change of consumer prices (the harmonised index of consumer prices, HICP) for 37 European countries (including Turkiye and the candidate countries), the United States and the totals for the European Union and the euro area, month by month from January 1997 to December 2025, in 17 categories: all items, the 12 main groups of goods and services and four special groups (energy, food with alcohol and tobacco, services, and the core that leaves out energy and food). A row is one country, one category and one month (211,598 rows), and the rate is the change in percent against the same month a year earlier, as Eurostat publishes it. Some series start late (the European Union total in December 2000, North Macedonia and Switzerland in December 2005, Serbia in 2006, Albania, Kosovo and Montenegro in 2016), the United Kingdom stops in November 2020 and the United States in December 2024, and the first months of Bulgaria and Romania in 1997 are hyperinflation (a rate of 548 percent in December 1997 for Bulgaria). A chart of several countries or categories averages the rates of its rows with equal weight (the median where the title says so), so the figures of a group are not weighted by the size of the countries. The group of a country is a rule of this report: the euro area members of 2025 are the 20 countries that had the euro at the end of the data (Bulgaria joined in January 2026), the other EU members are the other seven, and the rest are the other countries. The names of the categories are shortened. Turkiye is in the tables but left off the scatter charts, because its rates (72 percent for all items in 2022) would stretch the scale.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Eurostat, HICP, annual rate of change (prc_hicp_manr), one request to the Eurostat dissemination API (SDMX-CSV, frequency monthly, unit annual rate of change) for the 17 categories above, retrieved on 6 November 2026; the data of the file ends in December 2025. Eurostat publishes its data under a licence that allows reuse with attribution (stated from memory of its copyright notice and not re-read when this report was made). Prepared: the aggregates that overlap (EU, EU28, EEA, EA19, EA20) were left out, the country and category names written out, and the group, category type and period columns added.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price readings = COUNTROWS(PricesEurope)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Inflation rate (%) = AVERAGE(PricesEurope[Rate])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Overall inflation (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest rate (%) = CALCULATE(MAX(PricesEurope[Rate]), PricesEurope[Category] = \"All items\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(PricesEurope[Country]), PricesEurope[Group] <> \"0 EU and euro area totals\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Inflation in 2025 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\", PricesEurope[Year] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Inflation in 2022 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\", PricesEurope[Year] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of months above 2% = DIVIDE(CALCULATE(COUNTROWS(PricesEurope), PricesEurope[Category] = \"All items\", PricesEurope[Rate] > 2), CALCULATE(COUNTROWS(PricesEurope), PricesEurope[Category] = \"All items\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU inflation (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Country] = \"European Union (27 countries)\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food inflation in 2022 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"Food and drink (no alcohol)\", PricesEurope[Year] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Energy inflation in 2022 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"Energy\", PricesEurope[Year] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median overall inflation (%) = CALCULATE(MEDIAN(PricesEurope[Rate]), PricesEurope[Category] = \"All items\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lowest rate (%) = CALCULATE(MIN(PricesEurope[Rate]), PricesEurope[Category] = \"All items\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Overall inflation colour (%) = MAX(-2, MIN(12, CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\")))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU inflation colour (%) = MAX(-2, MIN(12, CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Country] = \"European Union (27 countries)\")))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU inflation in 2025 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\", PricesEurope[Country] = \"European Union (27 countries)\", PricesEurope[Year] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU inflation in 2022 (%) = CALCULATE(AVERAGE(PricesEurope[Rate]), PricesEurope[Category] = \"All items\", PricesEurope[Country] = \"European Union (27 countries)\", PricesEurope[Year] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest rate in 2022 (%) = CALCULATE(MAX(PricesEurope[Rate]), PricesEurope[Category] = \"All items\", PricesEurope[Year] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#1C1C1C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFDF6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CFC8B4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
