@@ -1,0 +1,532 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 135.0,
+    "z": 10,
+    "height": 927.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The UK House Price Index from HM Land Registry: the average price of a home and the index of prices for the United Kingdom and its four nations (monthly from April 1968), for the nine English regions and for 360 local authorities (monthly from January 1995, a few from later), up to August 2026, with the average price by type of home (detached, semi-detached, terraced, flat), by type of buyer (first-time buyers and former owner-occupiers, cash and mortgage) and by type of home bought (new-build and existing), the change in 12 months and the number of sales. A row is one area in one month (140,653 rows). Prices are in pounds and are not adjusted for inflation. The index is set to 100 in January 2023. The overlapping groups in the source (Great Britain, England and Wales, the counties and the inner and outer London groups) are left out so that nothing counts twice: the levels are the UK and its four nations, the English regions, and the local authorities (the London boroughs, the English districts and unitary authorities, the Scottish and Welsh councils and the Northern Ireland districts). Sales for the latest months are incomplete in the source (the number of sales of the last two months is missing and the figures of the months before it are revised later), so read the latest sales with care, and the series by type of buyer start later (the types of buyer, first-time buyers and cash and mortgage buyers, from 2012 and only for England, Scotland and Wales) and the types of home start in 1995 for England and Wales, in 2004 for Scotland and in 2005 for the UK total and Northern Ireland. A chart of several areas shows one line for each area, and a year in a chart is the mean of its months (the sales of a year are summed).",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "HM Land Registry, UK House Price Index, the full data file UK-HPI-full-file-2026-08.csv from the UK House Price Index data downloads (publicdata.landregistry.gov.uk), data to August 2026, retrieved on 6 November 2026. The data is published under the Open Government Licence v3.0 (stated from memory of its page and not re-read when this report was made); the index contains HM Land Registry data and information from Office for National Statistics, the Registers of Scotland and Land and Property Services Northern Ireland, which the licence statement asks to credit. Prepared: the levels were set up, the decade and price band columns added, and the columns renamed and rounded; the prices are whole pounds.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Area-months = COUNTROWS(HousePricesUK)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average price (£) = AVERAGE(HousePricesUK[Average_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price index = AVERAGE(HousePricesUK[Price_index])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sales = SUM(HousePricesUK[Sales_count])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change in 12 months (%) = AVERAGE(HousePricesUK[Change_12m])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UK price in August 2026 (£) = CALCULATE(AVERAGE(HousePricesUK[Average_price]), HousePricesUK[Area] = \"United Kingdom\", HousePricesUK[Date] = DATE(2026, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UK price in 2000 (£) = CALCULATE(AVERAGE(HousePricesUK[Average_price]), HousePricesUK[Area] = \"United Kingdom\", HousePricesUK[Year] = 2000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price growth since 2000 = DIVIDE([UK price in August 2026 (£)], [UK price in 2000 (£)]) - 1",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price in August 2026 (£) = CALCULATE(AVERAGE(HousePricesUK[Average_price]), HousePricesUK[Date] = DATE(2026, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price in August 2016 (£) = CALCULATE(AVERAGE(HousePricesUK[Average_price]), HousePricesUK[Date] = DATE(2016, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Growth in ten years = IF(NOT(ISBLANK([Price in August 2026 (£)])) && NOT(ISBLANK([Price in August 2016 (£)])), DIVIDE([Price in August 2026 (£)], [Price in August 2016 (£)]) - 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Detached price (£) = AVERAGE(HousePricesUK[Detached_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Semi-detached price (£) = AVERAGE(HousePricesUK[Semi_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Terraced price (£) = AVERAGE(HousePricesUK[Terraced_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Flat price (£) = AVERAGE(HousePricesUK[Flat_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First-time buyer price (£) = AVERAGE(HousePricesUK[FTB_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Former owner-occupier price (£) = AVERAGE(HousePricesUK[FOO_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "New-build price (£) = AVERAGE(HousePricesUK[New_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Existing home price (£) = AVERAGE(HousePricesUK[Old_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "New-build premium = IF(NOT(ISBLANK(AVERAGE(HousePricesUK[New_price]))) && NOT(ISBLANK(AVERAGE(HousePricesUK[Old_price]))), DIVIDE(AVERAGE(HousePricesUK[New_price]), AVERAGE(HousePricesUK[Old_price])) - 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cash share of sales = DIVIDE(SUM(HousePricesUK[Cash_sales]), SUM(HousePricesUK[Cash_sales]) + SUM(HousePricesUK[Mortgage_sales]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Areas = DISTINCTCOUNT(HousePricesUK[Area])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UK change in 12 months in August 2026 (%) = CALCULATE(AVERAGE(HousePricesUK[Change_12m]), HousePricesUK[Area] = \"United Kingdom\", HousePricesUK[Date] = DATE(2026, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UK sales in 2025 = CALCULATE(SUM(HousePricesUK[Sales_count]), HousePricesUK[Area] = \"United Kingdom\", HousePricesUK[Year] = 2025)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change colour (%) = MAX(-15, MIN(25, AVERAGE(HousePricesUK[Change_12m])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lowest 12-month change (%) = MIN(HousePricesUK[Change_12m])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest 12-month change (%) = MAX(HousePricesUK[Change_12m])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Detached price in August 2026 (£) = CALCULATE(AVERAGE(HousePricesUK[Detached_price]), HousePricesUK[Date] = DATE(2026, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Flat price in August 2026 (£) = CALCULATE(AVERAGE(HousePricesUK[Flat_price]), HousePricesUK[Date] = DATE(2026, 8, 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2D3A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DDD8CC'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
