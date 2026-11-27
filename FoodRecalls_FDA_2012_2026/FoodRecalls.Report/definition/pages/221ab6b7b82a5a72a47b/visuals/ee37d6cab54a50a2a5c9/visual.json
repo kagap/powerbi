@@ -1,0 +1,399 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 156.0,
+    "z": 10,
+    "height": 906.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The FDA's enforcement reports for food: one row for every product recalled in the United States between the report of 20 June 2012 and the report of 18 November 2026 (29,633 products in 7,971 recall events by 5,529 firms), from openFDA. The date is the date of the enforcement report in which the recall appeared, not the day the firm started the recall, so 2012 begins in June and 2026 ends in November. A recall event is one action by one firm and can cover many products, so the number of recalled products depends on how many products a firm lists as well as on how many events there were, and the charts show both. The class is the FDA's own: Class I means a reasonable chance of serious harm or death, Class II of temporary or reversible harm, and Class III that harm is unlikely. Two groupings are rules of this report applied to the text that the firm gave and not a classification by the FDA: the reason group (Listeria, Salmonella, E. coli, botulism risk, undeclared allergen or sulfite, foreign material, other contamination, labelling or packaging, process or inspection or unapproved ingredient, and other or not stated, found by searching the reason for the recall for key words in that order) and the product group (found by searching the product description for key words, with Other or not stated for what matched none, so a product can land in a group because of a word in its description). The state and region are those of the recalling firm and not of the places where the food was sold; products from firms outside the United States and from territories are outside the tile map. Nationwide means that the distribution text says so. The days to classify are the days from the start of the recall to the FDA's classification. One row of the source with a class not yet given is left out.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "U.S. Food and Drug Administration, openFDA, Food Enforcement Reports (https://api.fda.gov/food/enforcement.json), all reports from 2012 to 18 November 2026, 46 requests of up to 1,000 records, retrieved on 27 November 2026. openFDA data are public data of a U.S. government agency (the openFDA terms put them in the public domain under CC0, stated from memory and not re-read when this report was made). Prepared: the date made from the report date, the reason and product groups, the region of the state, the tile grid of the states, the way the firm was notified, the reach, the days to classify and a short product text added; the firm names are shortened and written in title case.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Product rows = COUNTROWS(FoodRecalls)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recalled products = COUNTROWS(FoodRecalls)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recall events = DISTINCTCOUNT(FoodRecalls[Event_id])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Firms = DISTINCTCOUNT(FoodRecalls[Firm])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Class I share = DIVIDE(CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Class] = \"Class I\") + 0, COUNTROWS(FoodRecalls))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Nationwide share = DIVIDE(CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Reach] = \"Nationwide\") + 0, COUNTROWS(FoodRecalls))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median days to classify = MEDIAN(FoodRecalls[Days_to_classify])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Products per event = DIVIDE(COUNTROWS(FoodRecalls), DISTINCTCOUNT(FoodRecalls[Event_id]))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Class I products = CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Class] = \"Class I\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Allergen recalls = CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Reason_group] = \"Undeclared allergen or sulfite\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Listeria recalls = CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Reason_group] = \"Listeria\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Salmonella recalls = CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Reason_group] = \"Salmonella\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recalled products in 2025 = CALCULATE(COUNTROWS(FoodRecalls), FoodRecalls[Year] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recall events in 2025 = CALCULATE(DISTINCTCOUNT(FoodRecalls[Event_id]), FoodRecalls[Year] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "State tile = SELECTEDVALUE(FoodRecalls[State])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111111'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
