@@ -1,0 +1,367 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 138.0,
+    "z": 10,
+    "height": 924.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The FAOSTAT crops and livestock products domain of the UN Food and Agriculture Organization: the production in tonnes and, for crops, the area harvested in hectares of the 47 largest primary crops and livestock products, for every country and year from 1961 to 2024 (297,161 rows, one for each country, item and year with a figure). The 47 items are the largest by tonnage in 2019 to 2023 among the primary crops, meats, milks and eggs (and so cover 92 percent of the tonnage of all the primary items of 2023), with coffee, cocoa, tea, beef, chicken, pork, hen eggs, cattle milk, bananas, apples, sunflower seed and rapeseed added; the cotton products (cotton lint and cottonseed) are left out because they are made from seed cotton, which is in. Rice is paddy rice, meat is the weight of the carcass, and the tonnages of different items are added as they are, so a total of production is a total of tonnes of very different things (a tonne of sugar cane is a tonne of cane). The yield is production divided by the area, worked out only over rows that have both, so it is for crops. The countries are the countries and territories of FAOSTAT, which keeps the former countries with their own series (the USSR, Czechoslovakia, Yugoslavia, Ethiopia PDR, Belgium-Luxembourg, Serbia and Montenegro and the former Sudan) in the region Former countries, and the China of FAOSTAT is split into mainland China, Hong Kong, Macao and Taiwan Province (the total called China is left out so that nothing counts twice). About a third of the rows are estimated or imputed by the FAO and not reported by the country, and that share is higher in the earlier years and in small countries (the column Data quality tells which). The regions are the UN's geographic regions matched by country name.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food and Agriculture Organization of the United Nations, FAOSTAT, Crops and livestock products (QCL), the bulk download Production_Crops_Livestock_E_All_Data_(Normalized).zip (33.9 MB) from https://bulks-faostat.fao.org/production/, data 1961 to 2024, retrieved on 27 November 2026. FAOSTAT data are published under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO licence (CC BY-NC-SA 3.0 IGO, stated from memory of its terms and not re-read when this report was made), so this report is for non-commercial use. Prepared: the countries and the 47 items chosen, the group of each item made from its CPC code, the UN regions added by country name, the decade and the quality (official or estimated) added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Country-item-years = COUNTROWS(Harvest)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Production (million t) = SUM(Harvest[Production_t]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Area harvested (million ha) = SUM(Harvest[Area_ha]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yield (t per ha) = DIVIDE(SUMX(Harvest, IF(NOT(ISBLANK(Harvest[Area_ha])), Harvest[Production_t])), SUM(Harvest[Area_ha]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = DISTINCTCOUNT(Harvest[Country])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Items = DISTINCTCOUNT(Harvest[Item])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Production in 2024 (million t) = CALCULATE(SUM(Harvest[Production_t]), Harvest[Year] = 2024) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Production in 1961 (million t) = CALCULATE(SUM(Harvest[Production_t]), Harvest[Year] = 1961) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Growth since 1961 = IF(NOT(ISBLANK([Production in 1961 (million t)])) && NOT(ISBLANK([Production in 2024 (million t)])), DIVIDE([Production in 2024 (million t)], [Production in 1961 (million t)]) - 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yield in 2024 (t per ha) = CALCULATE([Yield (t per ha)], Harvest[Year] = 2024)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yield in 1961 (t per ha) = CALCULATE([Yield (t per ha)], Harvest[Year] = 1961)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yield growth since 1961 = IF(NOT(ISBLANK([Yield in 1961 (t per ha)])) && NOT(ISBLANK([Yield in 2024 (t per ha)])), DIVIDE([Yield in 2024 (t per ha)], [Yield in 1961 (t per ha)]) - 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of world production in 2024 = DIVIDE(CALCULATE(SUM(Harvest[Production_t]), Harvest[Year] = 2024), CALCULATE(SUM(Harvest[Production_t]), Harvest[Year] = 2024, REMOVEFILTERS(Harvest[Country], Harvest[Region], Harvest[Subregion])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Area harvested in 2024 (million ha) = CALCULATE(SUM(Harvest[Area_ha]), Harvest[Year] = 2024) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#24351F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DDD8BE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
