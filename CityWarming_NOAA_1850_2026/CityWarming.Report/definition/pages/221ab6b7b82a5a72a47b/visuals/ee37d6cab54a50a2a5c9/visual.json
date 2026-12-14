@@ -1,0 +1,400 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 150.0,
+    "z": 10,
+    "height": 912.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Monthly mean temperatures of 40 big cities, from the long station records of NOAA's Global Historical Climatology Network, monthly, version 4 (GHCN-M, the quality-controlled and homogenised file, tavg), from 1850 (the early records of Amsterdam, Berlin, Warsaw and others begin in the 1700s) to November 2026: 70,846 months. For each city one station was chosen, the one with the longest record within about 40 km of the city centre, among the stations with a record of at least 100 years that is still running (the stations are often airports or observatories outside the centre, and the station name is in the data; Amsterdam is De Bilt, New York is Newark, Los Angeles is Long Beach, Vancouver is Blaine and Seoul is Incheon). The anomaly is the temperature of a month minus the average of the same calendar month in 1961 to 1990 (the baseline of the World Meteorological Organization) at the same station, so it needs at least 20 years of that month in the baseline. Warming since 1951-1980 is the average anomaly of 2001 to 2025 minus the average of 1951 to 1980. A chart of several cities averages the cities that have the year, so the average of all cities in the early years is made of fewer cities (13 in 1850, 28 in 1880, 33 in 1900, about 37 since 1950). The seasons are meteorological (December to February is winter in the north and summer in the south), the climate zone is from the latitude of the station, and the continent and country are those of the city. The stations are cities, with the heat of the city (airports and built-up land), so this is the warming of where people live and not of the planet, and the homogenised data has been adjusted by NOAA to remove breaks (a move of the station, a new instrument).",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOAA National Centers for Environmental Information, Global Historical Climatology Network monthly (GHCN-M) version 4.0.1, mean temperature (tavg), the quality-controlled adjusted file ghcnm.tavg.latest.qcf.tar.gz (44 MB), data of 13 December 2026, retrieved on 14 December 2026 (https://www.ncei.noaa.gov/pub/data/ghcn/v4/). NOAA climate data is public domain (stated from memory and not re-read when this report was made); the citation asked for is Menne et al., GHCN-Monthly version 4. Prepared: 40 cities and one station for each chosen, the anomaly against 1961-1990, the climate zone, season, period and decade added, and the stripes of the header coloured from the yearly average anomaly of the cities (a scale of plus and minus 2.5 degrees).",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "City-months = COUNTROWS(CityWarming)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average temperature (°C) = AVERAGE(CityWarming[Temp])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly (°C) = AVERAGE(CityWarming[Anomaly])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cities = DISTINCTCOUNT(CityWarming[City])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly 2001-2025 (°C) = CALCULATE(AVERAGE(CityWarming[Anomaly]), CityWarming[Year] >= 2001, CityWarming[Year] <= 2025)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly 1951-1980 (°C) = CALCULATE(AVERAGE(CityWarming[Anomaly]), CityWarming[Year] >= 1951, CityWarming[Year] <= 1980)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Warming since 1951-1980 (°C) = IF(NOT(ISBLANK([Anomaly 2001-2025 (°C)])) && NOT(ISBLANK([Anomaly 1951-1980 (°C)])), [Anomaly 2001-2025 (°C)] - [Anomaly 1951-1980 (°C)])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly in 2025 (°C) = CALCULATE(AVERAGE(CityWarming[Anomaly]), CityWarming[Year] = 2025)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly colour (°C) = MAX(-2.5, MIN(2.5, AVERAGE(CityWarming[Anomaly])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of warm months = DIVIDE(CALCULATE(COUNTROWS(CityWarming), CityWarming[Anomaly] > 0) + 0, COUNTROWS(CityWarming))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Years of record = DISTINCTCOUNT(CityWarming[Year])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude (average) = AVERAGE(CityWarming[Latitude])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomaly 1901-1930 (°C) = CALCULATE(AVERAGE(CityWarming[Anomaly]), CityWarming[Year] >= 1901, CityWarming[Year] <= 1930)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Warming since 1901-1930 (°C) = IF(NOT(ISBLANK([Anomaly 2001-2025 (°C)])) && NOT(ISBLANK([Anomaly 1901-1930 (°C)])), [Anomaly 2001-2025 (°C)] - [Anomaly 1901-1930 (°C)])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Warmest year (°C) = MAXX(VALUES(CityWarming[Year]), CALCULATE(AVERAGE(CityWarming[Anomaly])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Coldest year (°C) = MINX(VALUES(CityWarming[Year]), CALCULATE(AVERAGE(CityWarming[Anomaly])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of warm months since 2001 = DIVIDE(CALCULATE(COUNTROWS(CityWarming), CityWarming[Anomaly] > 0, CityWarming[Year] >= 2001), CALCULATE(COUNTROWS(CityWarming), CityWarming[Year] >= 2001))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1F2933"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCD6CB'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
