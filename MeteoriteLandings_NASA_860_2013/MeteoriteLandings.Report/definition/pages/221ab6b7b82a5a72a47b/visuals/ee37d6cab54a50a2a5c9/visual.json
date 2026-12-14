@@ -1,0 +1,378 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 150.0,
+    "z": 10,
+    "height": 912.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Meteoritical Society's database of meteorites as NASA publishes it under the name Meteorite Landings: 45,638 valid meteorites with the year they fell or were found, their mass in grams, class, whether they were seen to fall or found on the ground, and the place (latitude and longitude). A row is one meteorite. The year is the year of the fall or the find, the data stops in 2013 and 290 rows have no year (they have no date and are left out of the charts by year). 13,524 rows have no usable coordinates, so they are in the counts and the tables but not on the map (the area No coordinates). Relict meteorites (75 heavily weathered ones) and one row with the year 2101 are left out. The type group is a rule of this report applied to the class (ordinary chondrites H, L and LL, carbonaceous chondrites, enstatite chondrites, irons, stony-irons, achondrites from asteroids, meteorites from the Moon or Mars, and the rest), the mass class is the mass in bands, and the area is a rule of this report applied to the coordinates (boxes of latitude and longitude, checked in this order: Antarctica, the Arabian Peninsula, the Sahara and North Africa, Australia, Europe, Africa south of the Sahara, Asia, North America and South America; a place in none of them is Elsewhere), so the borders are rough. The map is drawn from 2-degree cells and not from a map service. Where meteorites are found says as much about where people searched (the ice of Antarctica and the deserts of Oman and the Sahara are searched systematically) as about where they fall, and an old find is often weathered or a piece of a larger body, so counts of finds are not counts of falls. A fall is a meteorite seen to fall; all the others are finds.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NASA Open Data Portal, Meteorite Landings (https://data.nasa.gov/dataset/meteorite-landings, the file Meteorite_Landings.csv, 3.9 MB), compiled from the Meteoritical Bulletin Database of the Meteoritical Society, retrieved on 14 December 2026. NASA open data is public domain unless a dataset says otherwise (stated from memory and not re-read when this report was made). Prepared: the relict rows and the impossible year removed, the type group, mass class, area, decade and 2-degree cell added, and the column names changed.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteorite rows = COUNTROWS(MeteoriteLandings)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteorites = COUNTROWS(MeteoriteLandings)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Total mass (tonnes) = SUM(MeteoriteLandings[Mass_g]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Heaviest (kg) = MAX(MeteoriteLandings[Mass_g]) / 1000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median mass (g) = MEDIAN(MeteoriteLandings[Mass_g])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seen to fall = CALCULATE(COUNTROWS(MeteoriteLandings), MeteoriteLandings[Fall] = \"Seen to fall\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Found on the ground = CALCULATE(COUNTROWS(MeteoriteLandings), MeteoriteLandings[Fall] = \"Found on the ground\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share seen to fall = DIVIDE(CALCULATE(COUNTROWS(MeteoriteLandings), MeteoriteLandings[Fall] = \"Seen to fall\") + 0, COUNTROWS(MeteoriteLandings))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Iron share = DIVIDE(CALCULATE(COUNTROWS(MeteoriteLandings), MeteoriteLandings[Type_group] = \"Iron\") + 0, COUNTROWS(MeteoriteLandings))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cell longitude = AVERAGE(MeteoriteLandings[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cell latitude = AVERAGE(MeteoriteLandings[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mass in kg (log10) = LOG10(SUM(MeteoriteLandings[Mass_g]) / 1000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Oldest record (year) = MIN(MeteoriteLandings[Year])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Heaviest (tonnes) = MAX(MeteoriteLandings[Mass_g]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Antarctic share = DIVIDE(CALCULATE(COUNTROWS(MeteoriteLandings), MeteoriteLandings[Area] = \"Antarctica\") + 0, COUNTROWS(MeteoriteLandings))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#E8EEF9"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#101828'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#22304A'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
