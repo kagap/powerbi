@@ -1,0 +1,390 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 186.0,
+    "z": 10,
+    "height": 876.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The World Heritage List of UNESCO as it stands in December 2026: 1,273 sites in 174 countries. A site can be in several countries and meet several of the ten criteria, so the table has one row for each site, country and criterion, and every measure counts a site once. The sum over countries, regions or criteria is therefore higher than the total. The year is the year a site was first put on the list. Sites taken off the list are not in the data. 40 sites have no coordinates in the file and are missing on the map (they are in all the counts); a site spread over several places is one dot. The region of a shared site is the region of each of its countries. The area is the area of the site itself without the buffer zone, 18 sites have none, and the large ones are mostly sea. In danger is the List of World Heritage in Danger. The country names are shortened, and one entry is Jerusalem, which the list keeps as a site proposed by Jordan and not under a country.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UNESCO World Heritage Centre, World Heritage List (https://whc.unesco.org/en/list/xls/, 2.9 MB), retrieved on 23 December 2026. The list is copyright of the UNESCO World Heritage Centre; its terms were not re-read when this report was made. Prepared: one row for each site, country and criterion, the names cleaned, the year on the danger list read from the notes.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Site rows = COUNTROWS(WorldHeritage)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sites = DISTINCTCOUNT(WorldHeritage[Site_no])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries with a site = DISTINCTCOUNT(WorldHeritage[Country])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In danger = CALCULATE(DISTINCTCOUNT(WorldHeritage[Site_no]), WorldHeritage[Danger] = \"In danger now\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share natural = DIVIDE(CALCULATE(DISTINCTCOUNT(WorldHeritage[Site_no]), WorldHeritage[Kind] = \"Natural\") + 0, DISTINCTCOUNT(WorldHeritage[Site_no]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shared sites = CALCULATE(DISTINCTCOUNT(WorldHeritage[Site_no]), WorldHeritage[Shared] = \"Shared by several countries\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Area (thousand km²) = SUMX(VALUES(WorldHeritage[Site_no]), CALCULATE(MAX(WorldHeritage[Area_km2]))) / 1000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Criteria per site = AVERAGEX(VALUES(WorldHeritage[Site_no]), CALCULATE(DISTINCTCOUNT(WorldHeritage[Criterion])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WorldHeritage[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WorldHeritage[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sites so far = VAR y = MAX(WorldHeritage[Year]) RETURN CALCULATE(DISTINCTCOUNT(WorldHeritage[Site_no]), ALL(WorldHeritage[Year]), WorldHeritage[Year] <= y)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share in danger = DIVIDE(CALCULATE(DISTINCTCOUNT(WorldHeritage[Site_no]), WorldHeritage[Danger] = \"In danger now\") + 0, DISTINCTCOUNT(WorldHeritage[Site_no]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Years on the danger list = 2026 - MIN(WorldHeritage[Danger_since])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B2A3A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CBD8E4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
