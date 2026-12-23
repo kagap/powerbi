@@ -1,0 +1,434 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 261.0,
+    "y": 111.0,
+    "z": 10,
+    "height": 951.0,
+    "width": 1638.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The weekly prices of petrol 95, diesel, LPG and heating oil in the countries of the European Union, with and without tax, from January 2005 to 14 December 2026: 116,579 prices in euros a litre. The member states report the price that is charged most often, so the numbers are averages of a country and not of a station. The Commission converts the prices of countries outside the euro area at the exchange rate of the week, so a price in Poland also moves with the zloty. The EU average is the Commission's own, weighted by consumption and made of the members of the time (the United Kingdom reports until 2020). Now means the week of 14 December 2026, and the change in a year compares it with the week of 15 December 2025. The tax is the price at the pump minus the price before tax (VAT, excise duty and other charges). Not every country reports every fuel. Countries differ in the quality of fuel and the way they collect prices, and a few weeks in the file look like typing errors (heating oil in Romania in June 2023); they are left as published. A tank is 50 litres of petrol 95 in Poland.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "European Commission, Weekly Oil Bulletin, price history since 2005 (https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en, Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx, 4.5 MB), retrieved on 23 December 2026. Reproduction is authorised provided the source is acknowledged. © European Commission. Prepared: the wide sheets turned into one row for each week, country and fuel, prices divided by 1,000 to euros a litre, the tax calculated, the fuel oils for industry left out.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weekly prices = COUNTROWS(FuelPrices)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU petrol 95 (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d, FuelPrices[Country] = \"EU average\", FuelPrices[Fuel] = \"Petrol 95\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "EU diesel (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d, FuelPrices[Country] = \"EU average\", FuelPrices[Fuel] = \"Diesel\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Poland petrol 95 (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d, FuelPrices[Country] = \"Poland\", FuelPrices[Fuel] = \"Petrol 95\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Poland diesel (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d, FuelPrices[Country] = \"Poland\", FuelPrices[Fuel] = \"Diesel\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "A 50-litre tank in Poland (€) = 50 * [Poland petrol 95 (€/l)]",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price at the pump (€/l) = AVERAGE(FuelPrices[Pump_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Before tax (€/l) = AVERAGE(FuelPrices[Net_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tax (€/l) = AVERAGE(FuelPrices[Tax_amount])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Price now (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change in a year = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) VAR a = CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d) VAR b = CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Date] = d - 364) RETURN IF(NOT(ISBLANK(a)) && NOT(ISBLANK(b)), DIVIDE(a, b) - 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest price (€/l) = MAX(FuelPrices[Pump_price])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fuel now (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Net_price]), FuelPrices[Date] = d)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tax now (€/l) = VAR d = CALCULATE(MAX(FuelPrices[Date]), ALL(FuelPrices)) RETURN CALCULATE(AVERAGE(FuelPrices[Tax_amount]), FuelPrices[Date] = d)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tax share now = DIVIDE([Tax now (€/l)], [Price now (€/l)])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Poland minus EU (€/l) = CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Country] = \"Poland\") - CALCULATE(AVERAGE(FuelPrices[Pump_price]), FuelPrices[Country] = \"EU average\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tax share = DIVIDE(SUM(FuelPrices[Tax_amount]), SUM(FuelPrices[Pump_price]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#17262F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D3DBE0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
