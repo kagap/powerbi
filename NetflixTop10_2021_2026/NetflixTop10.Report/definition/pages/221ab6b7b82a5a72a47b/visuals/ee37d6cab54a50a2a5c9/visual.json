@@ -1,0 +1,379 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 162.0,
+    "z": 10,
+    "height": 900.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The weekly top 10 lists that Netflix publishes, from the week ending 4 July 2021 to the week ending 20 December 2026. There are two kinds of rows. The country lists hold the ten films and ten series of every country and week (94 countries, 532,660 rows; Russia stops in February 2022) with the rank only. The global list holds forty titles a week (11,440 rows) with the hours viewed, and since June 2023 also the views (hours divided by running time). So the hours and the views are worldwide figures of the titles on the global lists, not of the whole service, and they are empty when a country is chosen. A country-week is one place on one country's list in one week; a series with two seasons on the list at once counts twice. A title is matched by its name, so two different titles with the same name are counted as one. The language is known only in the global list (in English or not). Titles that charted nowhere else are titles that were on the list of one country only in the whole period. 2021 has only the second half of the year.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Netflix Top 10 (https://www.netflix.com/tudum/top10), the files all-weeks-countries.tsv (34 MB) and all-weeks-global.tsv (0.9 MB), retrieved on 23 December 2026. The data belongs to Netflix; its terms were not re-read when this report was made. This report is not affiliated with Netflix. Prepared: the two files joined in one table, the region, language and reach of a title added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "List rows = COUNTROWS(NetflixTop10)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hours viewed (billion) = SUM(NetflixTop10[Hours]) / 1000000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Titles = DISTINCTCOUNT(NetflixTop10[Title])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries reached = CALCULATE(DISTINCTCOUNT(NetflixTop10[Country]), NetflixTop10[Scope] = \"Country lists\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Country-weeks in the top 10 = CALCULATE(COUNTROWS(NetflixTop10), NetflixTop10[Scope] = \"Country lists\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Country-weeks at number 1 = CALCULATE(COUNTROWS(NetflixTop10), NetflixTop10[Scope] = \"Country lists\", NetflixTop10[Rank] = 1)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of hours not in English = DIVIDE(CALCULATE(SUM(NetflixTop10[Hours]), NetflixTop10[Language] = \"Not in English\"), SUM(NetflixTop10[Hours]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Views (million) = SUM(NetflixTop10[Views_count]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of one-country titles = DIVIDE(CALCULATE(DISTINCTCOUNT(NetflixTop10[Title]), NetflixTop10[Scope] = \"Country lists\", NetflixTop10[Reach] = 1) + 0, CALCULATE(DISTINCTCOUNT(NetflixTop10[Title]), NetflixTop10[Scope] = \"Country lists\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weeks in the global top 10 = CALCULATE(DISTINCTCOUNT(NetflixTop10[Date]), NetflixTop10[Scope] = \"Global list\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hours viewed (million) = SUM(NetflixTop10[Hours]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hours a week (million) = DIVIDE(SUM(NetflixTop10[Hours]), CALCULATE(DISTINCTCOUNT(NetflixTop10[Date]), NetflixTop10[Scope] = \"Global list\")) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#FBEDE3"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#241014'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#4A1F26'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
