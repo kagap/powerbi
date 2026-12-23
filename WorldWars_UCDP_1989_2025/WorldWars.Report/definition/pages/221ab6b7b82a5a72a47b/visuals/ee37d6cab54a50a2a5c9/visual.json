@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 246.0,
+    "y": 114.0,
+    "z": 10,
+    "height": 948.0,
+    "width": 1653.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths in organised violence recorded by the Uppsala Conflict Data Program: 417,968 events from 1989 to 2025. There are three kinds of violence: wars in which a state is a side, fights between armed groups without a state, and attacks on civilians by a state or a group. Only conflicts that reached 25 deaths in some year are in the data, and only direct deaths from the violence: hunger, disease and missing care, which in many wars kill more people, are not counted. The figures are the source's best estimate; the low and high estimates are on the first page. Events are found mostly through news and reports, so places with little reporting are undercounted, and the newest year is usually corrected later. The civilians are those that the source could identify as civilians, a lower limit. The genocide in Rwanda in 1994, with over 770,000 deaths in the data, towers over everything else on some charts. A dot on the map is a square of two degrees, not a place.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UCDP Georeferenced Event Dataset (GED) Global version 26.1, Uppsala Conflict Data Program (https://ucdp.uu.se/downloads), licence CC BY 4.0, retrieved on 23 December 2026. Cite: Davies, Pettersson and Öberg (2026), Organized violence 1989–2025, Journal of Peace Research; Sundberg and Melander (2013), Introducing the UCDP Georeferenced Event Dataset, Journal of Peace Research 50(4). Changed: events summed by month, conflict and square of two degrees.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Event rows = COUNTROWS(WorldWars)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths = SUM(WorldWars[Deaths_best])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths in 2025 = CALCULATE(SUM(WorldWars[Deaths_best]), WorldWars[Date] >= DATE(2025, 1, 1))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Civilians killed = SUM(WorldWars[Civilians])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries with deaths = CALCULATE(DISTINCTCOUNT(WorldWars[Country]), WorldWars[Deaths_best] > 0)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Conflicts = CALCULATE(DISTINCTCOUNT(WorldWars[Conflict]), WorldWars[Deaths_best] > 0)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Events = SUM(WorldWars[Events_count])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Low estimate = SUM(WorldWars[Deaths_low])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "High estimate = SUM(WorldWars[Deaths_high])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WorldWars[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WorldWars[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of civilians = DIVIDE(SUM(WorldWars[Civilians]), SUM(WorldWars[Deaths_best]))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Attacks on civilians, deaths = CALCULATE(SUM(WorldWars[Deaths_best]), KEEPFILTERS(WorldWars[Violence] = \"Attacks on civilians\"), KEEPFILTERS(WorldWars[Country] <> \"Rwanda\" || YEAR(WorldWars[Date]) <> 1994))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#24231B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F8F6EC'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#BDB696'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
