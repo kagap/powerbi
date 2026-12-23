@@ -1,0 +1,368 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 192.0,
+    "z": 10,
+    "height": 870.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every call-out of the London Fire Brigade to help an animal, January 2009 to October 2026: 14,484 incidents. The kind of animal is what the control room wrote down, so a kitten is counted with the cats and an animal nobody could name is 'Not recorded'. The cost is notional: the brigade multiplies the hours of the engines by a standard price that rises every year, so it is not money paid, and a rise in the average is partly a rise in that price. The position is rounded by the source, and the map counts the call-outs of a square kilometre. The descriptions are the brigade's own words; the source withholds about a fifth of them, and the report says so. 2026 has ten months only.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Animal rescue incidents attended by LFB, London Datastore (https://data.london.gov.uk/dataset/animal-rescue-incidents-attended-by-lfb), Open Government Licence v3.0, retrieved on 23 December 2026. Contains public sector information licensed under the Open Government Licence v3.0. Prepared: animals grouped, time bands and map squares added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Call-out rows = COUNTROWS(LondonRescues)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Call-outs = COUNTROWS(LondonRescues)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Call-outs in 2025 = CALCULATE(COUNTROWS(LondonRescues), YEAR(LondonRescues[Date]) = 2025)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of cats = DIVIDE(CALCULATE(COUNTROWS(LondonRescues), LondonRescues[Animal] = \"Cat\"), COUNTROWS(LondonRescues))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Notional cost (million £) = SUM(LondonRescues[Cost_gbp]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average cost (£) = AVERAGE(LondonRescues[Cost_gbp])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "East (km) = AVERAGE(LondonRescues[East_km])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "North (km) = AVERAGE(LondonRescues[North_km])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest cost (£) = CALCULATE(MAX(LondonRescues[Cost_gbp]), KEEPFILTERS(LondonRescues[What_happened] <> \"(withheld by the source)\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hours of the engines = SUM(LondonRescues[Engine_hours])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median cost (£) = MEDIAN(LondonRescues[Cost_gbp])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1D22"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D2D8DE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
