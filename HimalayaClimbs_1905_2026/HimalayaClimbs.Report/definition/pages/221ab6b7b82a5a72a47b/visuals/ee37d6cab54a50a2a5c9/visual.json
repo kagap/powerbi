@@ -1,0 +1,368 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 195.0,
+    "z": 10,
+    "height": 867.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The expeditions to the peaks of the Nepal Himalaya in the Himalayan Database, started by the journalist Elizabeth Hawley, as of 10 December 2026. A row is one person on one expedition, so somebody who went ten times is counted ten times. The database covers Nepal and the peaks on its borders: K2, Nanga Parbat and the other mountains of Pakistan are not in it. The share of success is the number of people with a summit divided by the people who climbed above base camp; the rate of death is the deaths above base camp divided by the same number. A summit counts once for a person and an expedition. The autumn and winter of 2026 are not complete. Early expeditions are known less well, and hired climbers were written down less carefully than members in the past. No names of people are in this report; the nation is the citizenship, and the first one if there are two.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The Himalayan Database (https://www.himalayandatabase.com), the free public download, retrieved on 23 December 2026. Copyright of the Himalayan Database; the website gives no licence for reuse, so please go to the source for the data itself. Prepared: members, expeditions and peaks joined, codes turned into words, names, exact ages and expedition codes left out.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Climber rows = COUNTROWS(HimalayaClimbs)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Climbers = COUNTROWS(HimalayaClimbs)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Summits = SUM(HimalayaClimbs[Summit_count])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share with a summit = DIVIDE(SUM(HimalayaClimbs[Summit_count]), SUM(HimalayaClimbs[Above_camp]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths = SUM(HimalayaClimbs[Death_count])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Death rate = DIVIDE(SUM(HimalayaClimbs[Death_above]), SUM(HimalayaClimbs[Above_camp]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Expeditions = DISTINCTCOUNT(HimalayaClimbs[Expedition])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Peaks tried = DISTINCTCOUNT(HimalayaClimbs[Peak])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of women = DIVIDE(CALCULATE(COUNTROWS(HimalayaClimbs), HimalayaClimbs[Sex] = \"Women\"), COUNTROWS(HimalayaClimbs))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Summits with oxygen = DIVIDE(CALCULATE(SUM(HimalayaClimbs[Summit_count]), HimalayaClimbs[Oxygen] = \"With bottled oxygen\"), SUM(HimalayaClimbs[Summit_count]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Height (m) = MAX(HimalayaClimbs[Height_m])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF3FF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#182443'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2D3C66'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
