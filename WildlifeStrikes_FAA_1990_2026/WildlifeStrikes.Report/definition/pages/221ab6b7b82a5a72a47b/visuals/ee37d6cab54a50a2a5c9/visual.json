@@ -1,0 +1,390 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24.0,
+    "y": 192.0,
+    "z": 10,
+    "height": 870.0,
+    "width": 1872.0,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Collisions of aircraft with wildlife reported to the Federal Aviation Administration of the United States, January 1990 to December 2026: 363,477 strikes, with the file as it stood on 18 December 2026. Reporting is voluntary and has grown a lot, so more strikes on the chart does not have to mean more collisions, and the last months are not complete. In 40 per cent of the strikes the species was not identified, and the phase, height and time of day are often missing; the charts say 'if known' and leave those out. A strike counts as damage when the report indicates damage; no word about damage counts as none, so the share is a lower limit. The cost is what was reported, repairs and other costs together, in the source's inflation-adjusted dollars; it is given for few strikes, so the true sum is higher. The 80 airports with the most strikes are named, the rest is 'Other airports'. Remarks and names from the reports are not used.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "FAA Wildlife Strike Database (https://wildlife.faa.gov), the full download, retrieved on 23 December 2026. Prepared: eight double rows dropped, the columns cut from 102 to 16, bands of height and time of day added, birds told from other animals by the species code of the source.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strike rows = COUNTROWS(WildlifeStrikes)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes = SUM(WildlifeStrikes[Strikes_count])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share with damage = DIVIDE(SUM(WildlifeStrikes[Damage_count]), SUM(WildlifeStrikes[Strikes_count]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reported cost (million $) = SUM(WildlifeStrikes[Cost_usd]) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People killed = SUM(WildlifeStrikes[Killed])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Species identified = CALCULATE(DISTINCTCOUNT(WildlifeStrikes[Species]), WildlifeStrikes[Species] <> \"Not identified\")",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes, species known = CALCULATE(SUM(WildlifeStrikes[Strikes_count]), KEEPFILTERS(WildlifeStrikes[Species] <> \"Not identified\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes with damage = SUM(WildlifeStrikes[Damage_count])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes at the airport = CALCULATE(SUM(WildlifeStrikes[Strikes_count]), KEEPFILTERS(NOT WildlifeStrikes[Airport] IN {\"Airport not known\", \"Other airports\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes, phase known = CALCULATE(SUM(WildlifeStrikes[Strikes_count]), KEEPFILTERS(WildlifeStrikes[Phase] <> \"Not known\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes, height known = CALCULATE(SUM(WildlifeStrikes[Strikes_count]), KEEPFILTERS(WildlifeStrikes[Height_band] <> \"Not known\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikes, time known = CALCULATE(SUM(WildlifeStrikes[Strikes_count]), KEEPFILTERS(WildlifeStrikes[Time_of_day] <> \"Not known\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cost of the strike (million $) = CALCULATE(SUM(WildlifeStrikes[Cost_usd]), KEEPFILTERS(WildlifeStrikes[Costly_strike] <> \"Smaller or no cost\")) / 1000000",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14283A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C9DDEA'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
