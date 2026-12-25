@@ -1,0 +1,335 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 90,
+    "y": 180,
+    "z": 10,
+    "height": 765,
+    "width": 1740,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every wind turbine in version 9.1 of the U.S. Wind Turbine Database: 77,839 turbines with 159.6 gigawatts, 129 of them at sea. The data are a snapshot of 28 September 2026: turbines that were taken down are not in it, so the early years show only what still stands. The year is the year the project started to work; 842 turbines have none. For 5,056 turbines the power is not known, for 5,500 the height is not known, most of them very old or very new, so 2025 and 2026 are not complete. Height is measured from the ground to the tip of a blade that points up. Averages by year count turbines on land with a known height. The drawn turbines use the average hub, rotor and tip of 2001, 2008, 2016 and 2024 on land; the last one is the type used at Vineyard Wind, 247.5 metres. 500 feet are 152.4 metres. US rules treat a structure above 499 feet as an obstruction to flying, a likely reason for the line at 500 feet; the data themselves do not give a reason. Rebuilt means that big parts such as blades were changed after the start; the turbine keeps its first year. The map shows the 48 states, in squares of 30 km; Alaska, Hawaii, Puerto Rico and Guam are counted but not drawn. GE includes GE Vernova; Siemens Gamesa includes Siemens and Gamesa.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "United States Wind Turbine Database V9.1 (28 September 2026): U.S. Geological Survey, American Clean Power Association and Lawrence Berkeley National Laboratory, https://doi.org/10.5066/F7TX3DN0, retrieved on 24 December 2026. Use constraints in the metadata: none; USGS data are in the U.S. public domain. State outlines: U.S. Census Bureau, 2023. Prepared: turbines added up by project, model, height and map square, state names written out, makers joined.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(WindTurbinesUSA)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Turbines = SUM(WindTurbinesUSA[Turbines_n])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Power (GW) = DIVIDE(SUM(WindTurbinesUSA[MW_n]), 1000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average height (m) = DIVIDE(SUM(WindTurbinesUSA[Height_sum]), SUM(WindTurbinesUSA[Height_n]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share over 500 feet = DIVIDE(CALCULATE(SUM(WindTurbinesUSA[Height_n]), KEEPFILTERS(WindTurbinesUSA[Height_group] = \"Over 500 feet\")) + 0, SUM(WindTurbinesUSA[Height_n]))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rebuilt turbines = CALCULATE(SUM(WindTurbinesUSA[Turbines_n]), KEEPFILTERS(WindTurbinesUSA[Rebuilt] = \"Rebuilt with new parts\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "East = AVERAGE(WindTurbinesUSA[X_km])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "North = AVERAGE(WindTurbinesUSA[Y_km])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#16324A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7F9FA'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCE8EE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
