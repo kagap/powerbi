@@ -2,15 +2,15 @@
 
 A seven-page Power BI report on the 14,484 call-outs of the London Fire Brigade to help an animal, January 2009 to October 2026: animals, boroughs, hours, costs and the stories.
 
-The look is **a fire engine from the side: a cat on the ladder, a chequered line and the pages as lockers**. The charts are native Power BI visuals; the header is one picture for each page. A collapsible Filters pane on the right filters every page.
+The look is **a children's picture book: ink and watercolour, an animal in trouble and a firefighter on every page, and the pages as paw prints**. The charts are native Power BI visuals; each page has one drawn background picture, and the numbers drawn in it are totals that the filters do not change. A collapsible Filters pane on the right filters every page.
 
 | Page | What it shows |
 |---|---|
-| Station | Five cards, call-outs by year and animal, who needed help and what kind of rescue |
-| Animals | Animals by kind of rescue, the average cost, the trend and the place |
-| Boroughs | **A map of London drawn from the rescues**, a dot for every square kilometre, and the boroughs |
-| Hours | The day of the week by the hour, the seasons, and the year of the cat, the bird and the fox |
-| Stories | **The most expensive call-outs in the brigade's own words**, and the exact place |
+| Cat | **Call-outs by year, cats and other animals**, as chimneys on a long roof |
+| Fox | Calls for a fox by month, as the pickets of a fence, and where the fox was |
+| Pigeon | Calls for a bird by the hour of the day and the month, in a net |
+| Dog | **A map of London drawn from the rescues**, a dot for every square kilometre, in a pond, and the animals pulled out of water |
+| Horse | The average notional cost by animal, as ladders, and **the most expensive call-outs in the brigade's own words** |
 | Details | The underlying rows |
 | About | The data source, the preparation, the measures with their DAX, and how to use the report |
 
@@ -34,6 +34,6 @@ Animal rescue incidents attended by LFB, London Datastore (https://data.london.g
 
 ## Measures
 
-`Call-outs`, `Call-outs in 2025`, `Share of cats`, `Notional cost (million £)`, `Average cost (£)`, `East (km)`, `North (km)`, `Highest cost (£)`, `Hours of the engines`, `Median cost (£)` are defined, with their DAX, on the About page.
+`Call-outs`, `Calls for a cat`, `Calls for other animals`, `Share of cats`, `Notional cost (million £)`, `Average cost (£)`, `East (km)`, `North (km)`, `Highest cost (£)`, `Hours of the engines`, `Median cost (£)` are defined, with their DAX, on the About page.
 
 The project was generated with a script and every page was checked in Power BI Desktop. The tooltips, the Filters pane and the page tabs were not clicked through automatically, so try them once after opening.

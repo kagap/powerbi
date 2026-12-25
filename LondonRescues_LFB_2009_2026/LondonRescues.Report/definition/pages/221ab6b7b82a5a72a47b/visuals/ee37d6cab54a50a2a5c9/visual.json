@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "ee37d6cab54a50a2a5c9",
   "position": {
-    "x": 24.0,
-    "y": 192.0,
+    "x": 90,
+    "y": 180,
     "z": 10,
-    "height": 870.0,
-    "width": 1872.0,
+    "height": 774,
+    "width": 1740,
     "tabOrder": 10
   },
   "visual": {
@@ -19,10 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Every call-out of the London Fire Brigade to help an animal, January 2009 to October 2026: 14,484 incidents. The kind of animal is what the control room wrote down, so a kitten is counted with the cats and an animal nobody could name is 'Not recorded'. The cost is notional: the brigade multiplies the hours of the engines by a standard price that rises every year, so it is not money paid, and a rise in the average is partly a rise in that price. The position is rounded by the source, and the map counts the call-outs of a square kilometre. The descriptions are the brigade's own words; the source withholds about a fifth of them, and the report says so. 2026 has ten months only.",
+                    "value": "Every call-out of the London Fire Brigade to help an animal, January 2009 to October 2026: 14,484 incidents. The kind of animal is what the control room wrote down, so a kitten is counted with the cats and an animal nobody could name is 'Not recorded'. The cost is notional: the brigade multiplies the hours of the engines by a standard price that rises every year, so it is not money paid, and a rise in the average is partly a rise in that price. The position is rounded by the source, and the map counts the call-outs of a square kilometre. The descriptions are the brigade's own words; the source withholds about a fifth of them, and the report says so. 2026 has ten months only. The drawings are not of real incidents, and the numbers in the drawn text are totals that the filters do not change.",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -39,9 +40,10 @@
                   {
                     "value": "How to use it",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "15pt",
                       "fontWeight": "bold",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -51,8 +53,9 @@
                   {
                     "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -69,9 +72,10 @@
                   {
                     "value": "Data source",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "15pt",
                       "fontWeight": "bold",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -81,8 +85,9 @@
                   {
                     "value": "Animal rescue incidents attended by LFB, London Datastore (https://data.london.gov.uk/dataset/animal-rescue-incidents-attended-by-lfb), Open Government Licence v3.0, retrieved on 23 December 2026. Contains public sector information licensed under the Open Government Licence v3.0. Prepared: animals grouped, time bands and map squares added.",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -99,9 +104,10 @@
                   {
                     "value": "Measures",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "15pt",
                       "fontWeight": "bold",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -111,8 +117,9 @@
                   {
                     "value": "Call-out rows = COUNTROWS(LondonRescues)",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -122,8 +129,9 @@
                   {
                     "value": "Call-outs = COUNTROWS(LondonRescues)",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -131,10 +139,23 @@
               {
                 "textRuns": [
                   {
-                    "value": "Call-outs in 2025 = CALCULATE(COUNTROWS(LondonRescues), YEAR(LondonRescues[Date]) = 2025)",
+                    "value": "Calls for a cat = CALCULATE(COUNTROWS(LondonRescues), KEEPFILTERS(LondonRescues[Animal] = \"Cat\"))",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Calls for other animals = CALCULATE(COUNTROWS(LondonRescues), KEEPFILTERS(LondonRescues[Animal] <> \"Cat\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -144,8 +165,9 @@
                   {
                     "value": "Share of cats = DIVIDE(CALCULATE(COUNTROWS(LondonRescues), LondonRescues[Animal] = \"Cat\"), COUNTROWS(LondonRescues))",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -155,8 +177,9 @@
                   {
                     "value": "Notional cost (million £) = SUM(LondonRescues[Cost_gbp]) / 1000000",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -166,8 +189,9 @@
                   {
                     "value": "Average cost (£) = AVERAGE(LondonRescues[Cost_gbp])",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -177,8 +201,9 @@
                   {
                     "value": "East (km) = AVERAGE(LondonRescues[East_km])",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -188,8 +213,9 @@
                   {
                     "value": "North (km) = AVERAGE(LondonRescues[North_km])",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -199,8 +225,9 @@
                   {
                     "value": "Highest cost (£) = CALCULATE(MAX(LondonRescues[Cost_gbp]), KEEPFILTERS(LondonRescues[What_happened] <> \"(withheld by the source)\"))",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -210,8 +237,9 @@
                   {
                     "value": "Hours of the engines = SUM(LondonRescues[Engine_hours])",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -221,8 +249,9 @@
                   {
                     "value": "Median cost (£) = MEDIAN(LondonRescues[Cost_gbp])",
                     "textStyle": {
+                      "fontFamily": "Trebuchet MS",
                       "fontSize": "13pt",
-                      "color": "#1B1D22"
+                      "color": "#2E2A33"
                     }
                   }
                 ]
@@ -240,7 +269,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -249,7 +278,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#FFFBF0'"
                     }
                   }
                 }
@@ -271,7 +300,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -280,7 +309,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D2D8DE'"
+                      "Value": "'#E5D9BE'"
                     }
                   }
                 }
@@ -289,7 +318,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "5D"
+                  "Value": "0D"
                 }
               }
             },
