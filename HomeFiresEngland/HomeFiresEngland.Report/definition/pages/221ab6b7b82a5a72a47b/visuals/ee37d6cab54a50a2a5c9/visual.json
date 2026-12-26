@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 66,
+    "y": 165,
+    "z": 10,
+    "height": 855,
+    "width": 1425,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Fires in homes in England that a fire service attended from April 2010 to March 2026: 477,556. Houses, flats, caravans, houseboats and shared houses count; hotels, care homes and student halls do not. The years run from April to March. Fire officers note the room, the source and the state of the smoke alarm after the fire, and part of that is their estimate.\nMorning is 6 to 12, afternoon 12 to 18, evening 18 to 24 and night 0 to 6.\nHurt means that at least one person died, was injured or was advised to have a check-up. That was so in 69,729 fires, or 14.6%. The number of people is not in these data.\nOn the floor plan a dot stands for 200 fires. The place of a dot inside its room means nothing, and the plan is a drawing, not a real house. Elsewhere holds rooms that the source calls Other. Outside walls are fittings and structures on the outside of the building.\nIf a home had more than one alarm, the best result counts. Batteries and generators are one group in the source, so not every one of these fires is a battery. The records do not say which device it was. A new recording system started in November 2025, and Suffolk is not complete from September 2024 to March 2025, so small changes in the last two years should be read with care. The data say how many fires there were, not how risky a thing is: nobody counts how many homes use candles.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Dwelling fires dataset, Fire and rescue incident level datasets, Ministry of Housing, Communities and Local Government, https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets, published 22 July 2026, retrieved on 24 December 2026, Open Government Licence v3.0. Contains public sector information licensed under the Open Government Licence v3.0. Prepared: three files joined, fires added up by year, room, source, cause and alarm, names shortened, rare sources joined as Other source.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(HomeFiresEngland)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Home fires = CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fires that hurt someone = DIVIDE(SUM(HomeFiresEngland[Hurt_n]), SUM(HomeFiresEngland[Fires_n]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bedroom fires that hurt someone = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Hurt_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Bedroom\")), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Bedroom\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fires in the kitchen = CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Kitchen\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share that began in the kitchen = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Kitchen\")), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hurt in the bedroom = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Hurt_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Bedroom\")), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Bedroom\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hurt in the kitchen = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Hurt_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Kitchen\")), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Room] = \"Kitchen\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Chip pan fires = CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Causes\"), KEEPFILTERS(HomeFiresEngland[Cause] = \"Chip/ fat pan fires\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fires by alarm = CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Alarms\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Alarm rang, 2025/26 = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Alarms\"), KEEPFILTERS(HomeFiresEngland[Alarm] = \"1 The alarm rang and warned\"), HomeFiresEngland[Year_no] = 2025), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Alarms\"), HomeFiresEngland[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 2010/11 = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), HomeFiresEngland[Year_no] = 2025), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), HomeFiresEngland[Year_no] = 2010)) - 1",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Battery fires = CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Source_of_fire] IN {\"Batteries and generators\", \"Battery charger\"}))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Battery fires, times as many = DIVIDE(CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Source_of_fire] IN {\"Batteries and generators\", \"Battery charger\"}), HomeFiresEngland[Year_no] = 2025), CALCULATE(SUM(HomeFiresEngland[Fires_n]), KEEPFILTERS(HomeFiresEngland[Part] = \"Fires\"), KEEPFILTERS(HomeFiresEngland[Source_of_fire] IN {\"Batteries and generators\", \"Battery charger\"}), HomeFiresEngland[Year_no] = 2010))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across = AVERAGE(HomeFiresEngland[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Down = AVERAGE(HomeFiresEngland[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2418"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF8EC'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2C7A4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
