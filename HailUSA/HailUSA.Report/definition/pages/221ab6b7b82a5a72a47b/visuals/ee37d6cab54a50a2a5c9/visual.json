@@ -1,0 +1,361 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 66,
+    "y": 180,
+    "z": 10,
+    "height": 849,
+    "width": 1788,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every hail report in the severe weather database of the Storm Prediction Center, part of the National Weather Service of the USA, from 1955 to 2025: 414,347 reports. A report is one place where somebody told the weather service about hail, so one storm can give many reports, and hail that fell where nobody lives is often missing. That is why the yearly number grew from 344 in 1955 to 17,760 in 2008: the count follows people, phones and spotters as well as the weather. It must not be read as a trend in the climate. The limit for a severe hail report rose from 0.75 inch to 1 inch in 2010, so stones under 1 inch are 46% of the reports before that year and 23% after it; some smaller stones are still in the data. The size is the widest stone in the report, in inches (1 inch is 2.54 cm). It is mostly an estimate made by comparing the stone with a coin or a ball: 83% of all reports have exactly the size of a penny (0.75), a nickel (0.88), a quarter (1.00) or a golf ball (1.75). A stone between two sizes is counted with the smaller one. Seven reports before 1973 give 8 inches or more that nobody can check, among them 9.99 inches in Indiana in 1961 and 9 inches in Arkansas in 1972; the 8 inches in South Dakota on 23 July 2010 are the largest value since then. All hours are Central Standard Time, also in other time zones and in summer, so on the east coast the clock on the wall showed one or two hours more. The map has a dot for every square of 0.6 degrees with a report in the 48 connected states; the colour counts the reports of 2 inches or more. 827 rows that look like copies of another row were kept.",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Severe Weather Database, hail reports 1955 to 2025, NOAA Storm Prediction Center, https://www.spc.noaa.gov/wcm/, retrieved on 24 December 2026; public domain according to the National Weather Service disclaimer (https://www.weather.gov/disclaimer). Names of the sizes: https://www.weather.gov/boi/hailsize. Prepared: 25 files joined, reports added up by state, year, month, hour and size, names of the states written out. This report is not an official product of the National Weather Service.",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(HailUSA)",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hail reports = CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports by size = CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports of 2 inches or more = CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"), KEEPFILTERS(HailUSA[Size_group] = \"3 Of 2 inches or more\"))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of four sizes = DIVIDE(CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"), KEEPFILTERS(HailUSA[Reported_as] <> \"Another size\")), CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\")))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the reports of the state = DIVIDE(CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\")), CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"), REMOVEFILTERS(HailUSA[Month_name])))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Big stones in 2023 = CALCULATE(SUM(HailUSA[Reports_n]), KEEPFILTERS(HailUSA[Part] = \"Reports\"), KEEPFILTERS(HailUSA[Size_group] = \"3 Of 2 inches or more\"), KEEPFILTERS(HailUSA[Year_no] = 2023))",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(HailUSA[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(HailUSA[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Comic Sans MS",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111111'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
