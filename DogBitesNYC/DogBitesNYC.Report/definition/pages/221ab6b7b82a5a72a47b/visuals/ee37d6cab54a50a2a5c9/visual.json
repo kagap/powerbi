@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 60,
+    "y": 159,
+    "z": 10,
+    "height": 696,
+    "width": 1800,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every dog bite reported to the health department of New York City from 1 January 2015 to 31 December 2025: 39,082 reports. Breeds are as reported and are not a measure of danger. The department did not check the breed, age or sex of the dog, and nobody knows from this list how many dogs of each breed live in the city. A popular breed has more bites, and people often guess the breed. Only reported bites are counted. Many bites are never reported, and more reports in 2025 may mean more bites, better reporting or both. The breed is missing or unknown for 27% of the reports, and for 41% in 2025. The age is missing or unclear for 55%, the sex for 52%. The spellings of over 2,000 texts were joined into groups. Pit bull type holds every text with pit bull, Staffordshire or bully, pure or mixed. Other dogs described as mixed are in one group of their own. The city does not separate dogs that are not neutered from dogs with no information. On the map are the 25,097 bites with a zip code in the city. The other 36% have no usable code, so the rates on the map are too low, and only the comparison of areas counts. The source does not explain why area 10065 stands out. The rates of the boroughs use all bites with a borough and one estimate of the population for all years. Outside the city means that the bite took place elsewhere but was reported here.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "DOHMH Dog Bite Data, Department of Health and Mental Hygiene, NYC Open Data, https://data.cityofnewyork.us/d/rsgh-akpg, and Modified Zip Code Tabulation Areas with population estimates, https://data.cityofnewyork.us/d/pri4-ifjk, both retrieved on 24 December 2026. The pages name no licence; they are open data of the city. Prepared: spellings of breeds joined, ages turned into years, zip codes placed at the centre of their area.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(DogBitesNYC)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bites reported = SUM(DogBitesNYC[Bite_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bites a day = DIVIDE(SUM(DogBitesNYC[Bite_n]), CALCULATE(SUM(DogBitesNYC[Day_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Day\"), REMOVEFILTERS(DogBitesNYC[Borough], DogBitesNYC[Breed], DogBitesNYC[Breed_kind], DogBitesNYC[Breed_reported], DogBitesNYC[Sex], DogBitesNYC[Neutered], DogBitesNYC[Age_band], DogBitesNYC[Age_no], DogBitesNYC[Zip_area], DogBitesNYC[Zip_known], DogBitesNYC[Date])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most in one day = MAXX(CALCULATETABLE(VALUES(DogBitesNYC[Date]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\")), CALCULATE(SUM(DogBitesNYC[Bite_n])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Breed not known = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Breed_kind] = \"1 Breed not known\")), SUM(DogBitesNYC[Bite_n]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Males, if the sex is known = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Sex] = \"Male\")), CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Sex] <> \"Not known\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bites with a zip code = SUM(DogBitesNYC[Area_bites])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bites a year per 10,000 people = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\")) * 10000 / 11, CALCULATE(SUM(DogBitesNYC[People]), KEEPFILTERS(DogBitesNYC[Part] = \"Area\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the breed = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Age_band] <> \"6 Not known\")), CALCULATE(SUM(DogBitesNYC[Bite_n]), REMOVEFILTERS(DogBitesNYC[Age_band]), DogBitesNYC[Age_band] <> \"6 Not known\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(DogBitesNYC[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(DogBitesNYC[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bites in 2025 = CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Breed not known in 2025 = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Year_no] = 2025), KEEPFILTERS(DogBitesNYC[Breed_kind] = \"1 Breed not known\")), CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Year_no] = 2025)))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Age is known = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Age_band] <> \"6 Not known\")), CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Saturdays in June = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Month_name] = \"06 Jun\"), KEEPFILTERS(DogBitesNYC[Weekday] = \"6 Saturday\")), CALCULATE(SUM(DogBitesNYC[Day_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Day\"), REMOVEFILTERS(DogBitesNYC[Borough], DogBitesNYC[Breed], DogBitesNYC[Breed_kind], DogBitesNYC[Breed_reported], DogBitesNYC[Sex], DogBitesNYC[Neutered], DogBitesNYC[Age_band], DogBitesNYC[Age_no], DogBitesNYC[Zip_area], DogBitesNYC[Zip_known], DogBitesNYC[Date]), KEEPFILTERS(DogBitesNYC[Month_name] = \"06 Jun\"), KEEPFILTERS(DogBitesNYC[Weekday] = \"6 Saturday\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Thursdays in January = DIVIDE(CALCULATE(SUM(DogBitesNYC[Bite_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Bite\"), KEEPFILTERS(DogBitesNYC[Month_name] = \"01 Jan\"), KEEPFILTERS(DogBitesNYC[Weekday] = \"4 Thursday\")), CALCULATE(SUM(DogBitesNYC[Day_n]), KEEPFILTERS(DogBitesNYC[Part] = \"Day\"), REMOVEFILTERS(DogBitesNYC[Borough], DogBitesNYC[Breed], DogBitesNYC[Breed_kind], DogBitesNYC[Breed_reported], DogBitesNYC[Sex], DogBitesNYC[Neutered], DogBitesNYC[Age_band], DogBitesNYC[Age_no], DogBitesNYC[Zip_area], DogBitesNYC[Zip_known], DogBitesNYC[Date]), KEEPFILTERS(DogBitesNYC[Month_name] = \"01 Jan\"), KEEPFILTERS(DogBitesNYC[Weekday] = \"4 Thursday\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17130E"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF6E0'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF6E0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
