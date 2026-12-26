@@ -1,0 +1,481 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 66,
+    "y": 180,
+    "z": 10,
+    "height": 840,
+    "width": 1554,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Parking tickets written in Los Angeles from 1 January 2014 to 30 November 2026: 26,217,724 tickets with fines of 1,934 million dollars. December 2026 was left out because it was not complete, and so were dates before 2014 and dates in the future, which are clearly wrong. The money is the fine written in the data; 0.5% of the tickets have none. It is not what people paid: late fees, reductions and cancelled tickets are not shown. The city uses hundreds of short texts for the reasons; they were joined into groups by hand. The reason is missing for 2.9% of the tickets, most of them in 2020 to 2024, so the groups are a little too small in those years. On a few days almost nothing was recorded, for example 71 tickets on 31 January 2026 and only a few hundred a day on 10, 12 and 13 March 2026, so some tickets may be missing. In 2020 the city wrote almost no street cleaning tickets from April to September. From 2023 the text for a missing registration sticker is hardly used any more. The map uses squares of about 780 metres with 30 tickets or more, from January 2025 to November 2026; the colour shows the most common reason, not the number of tickets. A few positions lie outside the city and may be errors. The clock, the ten minutes and the cars use January 2022 to November 2026. More tickets for a make or a colour do not mean worse drivers: common cars get more tickets. The makes were read from short codes. The usual fine is the amount written most often since 2025. There are no licence plates, no car numbers and no addresses in this report.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Parking Citations, City of Los Angeles, Department of Transportation, https://data.lacity.org/d/4f5p-udkv, retrieved on 23 December 2026, licence Creative Commons CC0 1.0 Universal (public domain). Prepared: tickets added up on the server by day, time, reason, make, colour and rounded position.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(ParkingTicketsLA)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets = CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fines (million $) = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Fines_usd]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets a day = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")), CALCULATE(DISTINCTCOUNT(ParkingTicketsLA[Date]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\"), REMOVEFILTERS(ParkingTicketsLA[Reason])))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Record day = MAXX(CALCULATETABLE(VALUES(ParkingTicketsLA[Date]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")), CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Street cleaning share = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\"), KEEPFILTERS(ParkingTicketsLA[Reason] = \"Street cleaning\")), CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Street cleaning share of the day = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\"), KEEPFILTERS(ParkingTicketsLA[Reason] = \"Street cleaning\")), CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets in an hour = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_avg]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Clock\")), CALCULATE(DISTINCTCOUNT(ParkingTicketsLA[Weekday]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Clock\"), REMOVEFILTERS(ParkingTicketsLA[Reason]), REMOVEFILTERS(ParkingTicketsLA[Hour_no])))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets in ten minutes = CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Ten minutes\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fine ($) = CALCULATE(MAX(ParkingTicketsLA[Price_usd]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Offence\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets of the offence = CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Offence\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets of the make = CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Make\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets of the colour = CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Paint\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the reason = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Make and reason\")), CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Make and reason\"), REMOVEFILTERS(ParkingTicketsLA[Reason])))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tesla share of all tickets = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Make\"), KEEPFILTERS(ParkingTicketsLA[Make] = \"Tesla\")), CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Make\"), REMOVEFILTERS(ParkingTicketsLA[Make])))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(ParkingTicketsLA[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(ParkingTicketsLA[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Squares on the map = CALCULATE(COUNTROWS(ParkingTicketsLA), KEEPFILTERS(ParkingTicketsLA[Part] = \"Place\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets (million) = DIVIDE(CALCULATE(SUM(ParkingTicketsLA[Tickets_n]), KEEPFILTERS(ParkingTicketsLA[Part] = \"Day\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#33193F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF4E2'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E9CFB8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
