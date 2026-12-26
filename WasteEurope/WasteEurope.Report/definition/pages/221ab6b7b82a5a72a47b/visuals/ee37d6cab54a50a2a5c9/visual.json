@@ -1,0 +1,529 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 90,
+    "y": 264,
+    "z": 10,
+    "height": 765,
+    "width": 1740,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How much waste the people of Europe make, and what happens to it. Town waste (municipal waste) is what homes throw away, with similar waste from shops, offices and schools; waste from industry and building is not in it. In 2024 it was 513 kg a person in the EU: 253 kg were recycled or composted and 106 kg were landfilled. The recycling rate counts material recycling, composting and digestion together, as a share of the waste made. Newest means 2024, or 2023 or 2022 where a country has not sent 2024 yet: Albania, North Macedonia, Romania and Serbia for town waste, Bulgaria, Hungary and Romania for packaging, Bulgaria, Germany and Romania for food. Turkey has no rate after 2021 and has the colour of the cardboard on the map, like all land without a recent number. Countries report to Eurostat themselves and do not count alike, so small differences mean little. Many numbers are estimates or have a break in the series; the column Note on the page Details shows it. Poland changed its counting for 2023, and its rate fell from 40.9% to 27.6% in one year. The EU landfill number for 2023 is missing, so that year has no column on the page Landfill. A packaging rate can be over 100% when a country reports more recycling than waste; the table does not say why. The rules of counting for packaging changed around 2020, so rates before and after are not fully comparable. Food waste includes parts that cannot be eaten, such as bones and peel, and the table starts in 2020. The map is made of dots of 54 km and is not a statement about borders. The large printed numbers are for the whole EU, or for Lithuania on the page Climbers, and do not change with a filter.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Eurostat, tables env_wasmun, cei_wm011, env_waspac, cei_wm020 and env_wasfw, https://ec.europa.eu/eurostat/databrowser, retrieved on 24 December 2026; reuse is authorised provided the source is acknowledged. Map: Natural Earth 1:50m, naturalearthdata.com, public domain. Prepared: tables put into one, names of countries and materials written out, newest year marked, dots of the map calculated.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(WasteEurope)",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Waste a person, EU (kg) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Thrown away\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recycled in the EU = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Recycling rate\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Landfilled a person, EU (kg) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Treated\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\", WasteEurope[Treatment] = \"4 Landfilled or dumped\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Packaging a person, EU (kg) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Packaging\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\", WasteEurope[Material] = \"All packaging\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food waste a person, EU (kg) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Food\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\", WasteEurope[Food_source] = \"All sources\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recycling rate now = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Recycling rate\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recycling rate = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Recycling rate\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Points gained since 2004 = VAR a = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Recycling rate\"), WasteEurope[Year_no] = 2004) VAR b = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Recycling rate\"), WasteEurope[Year_no] = 2024) RETURN IF(NOT ISBLANK(a) && NOT ISBLANK(b), 100 * (b - a))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kg a person treated = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Treated\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kg a person treated now = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Treated\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kg a person thrown away now = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Thrown away\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Packaging waste (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Packaging\"), KEEPFILTERS(WasteEurope[Material] <> \"All packaging\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Packaging recycled = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Packaging recycled\"), KEEPFILTERS(WasteEurope[Material] <> \"All packaging\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Packaging recycled now = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Packaging recycled\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Plastic packaging (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Packaging\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), KEEPFILTERS(WasteEurope[Material] = \"Plastic\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food waste (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Food\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food waste in the EU (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Food\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food waste at home (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Food\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), KEEPFILTERS(WasteEurope[Food_source] = \"1 Homes\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map x = AVERAGE(WasteEurope[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map y = AVERAGE(WasteEurope[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Landfilled now (kg a person) = CALCULATE(SUM(WasteEurope[Kg]), KEEPFILTERS(WasteEurope[Part] = \"Treated\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), KEEPFILTERS(WasteEurope[Treatment] = \"4 Landfilled or dumped\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Packaging recycled in the EU = CALCULATE(SUM(WasteEurope[Rate]), KEEPFILTERS(WasteEurope[Part] = \"Packaging recycled\"), KEEPFILTERS(WasteEurope[Newest] = \"Yes\"), WasteEurope[Country] = \"EU (27 countries)\")",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#22160C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF6E0'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#A87B47'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
