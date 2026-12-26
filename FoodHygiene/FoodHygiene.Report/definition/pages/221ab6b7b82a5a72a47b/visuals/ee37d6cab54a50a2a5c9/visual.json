@@ -1,0 +1,385 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 90,
+    "y": 225,
+    "z": 10,
+    "height": 780,
+    "width": 1740,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Food hygiene ratings of 616,882 places on 23 December 2026. Inspectors of the local councils give a rating from 5 (hygiene standards are very good) to 0 (urgent improvement is required) in England, Wales and Northern Ireland. Scotland has another scheme with a pass or 'improvement required', so its places are counted but have no part in averages. Places that wait for the first inspection or are exempt are 'Not rated'. A rating describes the day of the inspection: a poor place may be better by now, and it says nothing about the taste of the food. Low-rated places are inspected more often, and many ask for a new visit, so few old ratings are low. The parts of the country come from the postcode; places at private addresses have none. The chains were found by words in the name, so a few branches may be missed or wrong. Single places are not named in this report. On the first page some kinds have short names: small shops are the source's 'Retailers - other', food vans are its mobile caterers. Five smaller kinds are not in that chart.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food Hygiene Rating Scheme open data, Food Standards Agency (https://ratings.food.gov.uk/open-data), 363 files, Open Government Licence v3.0, Crown copyright, retrieved on 23 December 2026. Prepared: places counted by council, kind, rating, chain and year.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hygiene rows = COUNTROWS(FoodHygiene)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places = SUM(FoodHygiene[Places_count])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average rating = DIVIDE(SUM(FoodHygiene[Rating_sum]), SUM(FoodHygiene[Rated_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Top rating = DIVIDE(SUM(FoodHygiene[Top_count]), SUM(FoodHygiene[Rated_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rated 0, 1 or 2 = DIVIDE(SUM(FoodHygiene[Bad_count]), SUM(FoodHygiene[Rated_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places rated 0 = CALCULATE(SUM(FoodHygiene[Places_count]), FoodHygiene[Rating] = \"0\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rated places = SUM(FoodHygiene[Rated_count])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Food handling (points) = DIVIDE(SUM(FoodHygiene[Hygiene_sum]), SUM(FoodHygiene[Scored_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Building and cleanliness (points) = DIVIDE(SUM(FoodHygiene[Building_sum]), SUM(FoodHygiene[Scored_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Management (points) = DIVIDE(SUM(FoodHygiene[Management_sum]), SUM(FoodHygiene[Scored_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Without the top mark = 1 - DIVIDE(SUM(FoodHygiene[Top_count]), SUM(FoodHygiene[Rated_count]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12302C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D8E4DF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
