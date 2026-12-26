@@ -1,0 +1,500 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 105,
+    "y": 144,
+    "z": 10,
+    "height": 810,
+    "width": 1710,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every meteor of 2025 whose path was worked out by the Global Meteor Network: 966,072 meteors, each filmed by at least two of its video cameras. The network does not see every meteor. Cloud, moonlight, daylight and the places of the cameras decide what is filmed, and two of three meteors here come from the northern half of the Earth. So the numbers compare what was filmed, not what fell. Cameras miss faint meteors, and a fast meteor is brighter than a slow one of the same mass. The network itself decides which shower a meteor belongs to; 710,078 meteors, 73%, have no known shower. Showers use the names in the list of the International Astronomical Union; four small showers have only a number there, so their code is shown. The Quadrantids run over the new year, so 2025 holds parts of two seasons. Days are days of universal time, so one night in America or Asia may be split between two dates. The hour is mean solar time at the place of the meteor, not the time on a clock. Speed is the speed before the pull of the Earth. A fireball here is a meteor of magnitude -4 or brighter; smaller magnitudes are brighter. The two sky maps show squares: a coloured shower square has 30 shower meteors or more and takes the colour of its strongest shower, a square without a shower has 100 or more, and a square of the map seen from the moving Earth has 40 or more. The empty part of that map lies around the Sun, where the day hides meteors. Measurements have errors, and no meteor was taken out. On the first page the sky is drawn flat around its north pole: the distance from the middle is the distance from the pole, so the southern sky is stretched. The headlines and the sentences beside the charts are for all the data and do not follow the filters.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Global Meteor Network, trajectory summary of 2025, https://globalmeteornetwork.org/data/, retrieved on 23 December 2026, licence CC BY 4.0 (Vida et al. 2020 and 2021, Monthly Notices of the Royal Astronomical Society). Names of showers: IAU Meteor Data Center, https://www.ta3.sk/IAUC22DB/MDC2007/. Prepared: 966,072 rows added up by day, shower, hour, speed and brightness; positions put into squares.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(MeteorShowers)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteors = CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] IN {\"By day\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share from a known shower = DIVIDE(CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"By day\"), KEEPFILTERS(MeteorShowers[Source] <> \"No known shower\")), [Meteors])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Known showers = CALCULATE(DISTINCTCOUNT(MeteorShowers[Shower]), KEEPFILTERS(MeteorShowers[Part] = \"By day\"), KEEPFILTERS(MeteorShowers[Source] <> \"No known shower\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Best day of the year = MAXX(CALCULATETABLE(SUMMARIZE(MeteorShowers, MeteorShowers[Month_name], MeteorShowers[Day_no]), KEEPFILTERS(MeteorShowers[Part] = \"By day\")), CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"By day\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fireballs = CALCULATE(SUM(MeteorShowers[Fireballs_n]), KEEPFILTERS(MeteorShowers[Part] = \"By day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Thousand meteors = DIVIDE([Meteors], 1000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average speed (km/s) = DIVIDE(CALCULATE(SUM(MeteorShowers[Speed_sum]), KEEPFILTERS(MeteorShowers[Part] = \"By day\")), [Meteors])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Height at the start (km) = DIVIDE(CALCULATE(SUM(MeteorShowers[Begin_sum]), KEEPFILTERS(MeteorShowers[Part] = \"By day\")), [Meteors])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Height at the end (km) = DIVIDE(CALCULATE(SUM(MeteorShowers[End_sum]), KEEPFILTERS(MeteorShowers[Part] = \"By day\")), [Meteors])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fireballs in 1,000 meteors = DIVIDE([Fireballs] * 1000, [Meteors])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteors around the peak = CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"Duel\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteors by speed and light = CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"Speed\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average seconds of light = DIVIDE(CALCULATE(SUM(MeteorShowers[Dur_sum]), KEEPFILTERS(MeteorShowers[Part] = \"Speed\")), [Meteors by speed and light])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meteors by hour = CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"Hour\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Speed without showers (km/s) = DIVIDE(CALCULATE(SUM(MeteorShowers[Speed_sum]), KEEPFILTERS(MeteorShowers[Part] = \"Hour\"), KEEPFILTERS(MeteorShowers[Source] = \"No known shower\")), CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"Hour\"), KEEPFILTERS(MeteorShowers[Source] = \"No known shower\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shower speed (km/s) = AVERAGE(MeteorShowers[V])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shower start height (km) = AVERAGE(MeteorShowers[H])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shower meteors = CALCULATE(SUM(MeteorShowers[Meteors_n]), KEEPFILTERS(MeteorShowers[Part] = \"Shower averages\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across = AVERAGE(MeteorShowers[X])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Up = AVERAGE(MeteorShowers[Y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Round the pole = AVERAGEX(MeteorShowers, (90 - MeteorShowers[Y]) * COS(MeteorShowers[X] * PI() / 180))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "From the pole = AVERAGEX(MeteorShowers, (90 - MeteorShowers[Y]) * SIN(MeteorShowers[X] * PI() / 180))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#EEF1FF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111833'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#232C52'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
