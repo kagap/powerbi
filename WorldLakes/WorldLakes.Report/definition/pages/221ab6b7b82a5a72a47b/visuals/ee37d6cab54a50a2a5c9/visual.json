@@ -1,0 +1,421 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All 1,427,688 lakes of the database HydroLAKES with a surface of at least 0.1 square kilometres (10 hectares), fresh and salt, with 6,687 reservoirs. Smaller lakes are not in the data. The outlines come from maps and satellite pictures of different years, for a large part from February 2000: lakes that shrank or grew since then have their old size, and the Large Aral Sea is shown far bigger than it is today. The maps for Canada are more detailed than those for northern Russia, so the two countries cannot be compared exactly. The water of a lake is mostly an estimate: volume and depth were reported for 6,989 lakes, among them the largest ones, and calculated by a model from the shape of the land for all others. Depth here means the average depth, not the deepest point. A lake on a border belongs to one country in the data, for example Superior to the United States and Victoria to Uganda; only the Caspian Sea was given its own label. All of Russia, with Siberia, is in Europe in the data. The height above the sea comes from an elevation model and can be some metres wrong. A lake that crosses a line of latitude is placed at the point where its water flows out. The map uses squares of three degrees, which are smaller near the poles. How winding a shore is compares its length with the shore of a round lake of the same surface.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "HydroLAKES version 1.0, Messager, M.L., Lehner, B., Grill, G., Nedeva, I., Schmitt, O. (2016): Estimating the volume and age of water stored in global lakes using a geo-statistical approach, Nature Communications 7: 13603, https://www.hydrosheds.org/products/hydrolakes, retrieved on 24 December 2026, licensed under Creative Commons Attribution (CC-BY) 4.0. Prepared: lakes added up by country, size, height and latitude; lakes of 50 square kilometres or more listed one by one; short names of countries, labels for lakes without a name and squares for the map added.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(WorldLakes)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lakes = IF(ISFILTERED(WorldLakes[Lake]), CALCULATE(SUM(WorldLakes[Lakes_n]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\")), CALCULATE(SUM(WorldLakes[Lakes_n]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Surface (km²) = IF(ISFILTERED(WorldLakes[Lake]), CALCULATE(SUM(WorldLakes[Area_km2]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\")), CALCULATE(SUM(WorldLakes[Area_km2]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Water (km³) = IF(ISFILTERED(WorldLakes[Lake]), CALCULATE(SUM(WorldLakes[Water_km3]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\")), CALCULATE(SUM(WorldLakes[Water_km3]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lakes in Canada = DIVIDE(CALCULATE(SUM(WorldLakes[Lakes_n]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\"), KEEPFILTERS(WorldLakes[Country] = \"Canada\")), CALCULATE(SUM(WorldLakes[Lakes_n]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Water in the Caspian Sea = DIVIDE(CALCULATE(SUM(WorldLakes[Water_km3]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\"), KEEPFILTERS(WorldLakes[Country] = \"Caspian Sea (shared)\")), CALCULATE(SUM(WorldLakes[Water_km3]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average size (km²) = DIVIDE(CALCULATE(SUM(WorldLakes[Area_km2]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")), CALCULATE(SUM(WorldLakes[Lakes_n]), KEEPFILTERS(WorldLakes[Part] = \"All lakes\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all lakes = SUM(WorldLakes[Share_of_all])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average depth (m) = CALCULATE(MAX(WorldLakes[Depth_m]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Times a circle = CALCULATE(MAX(WorldLakes[Winding]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shore (km) = CALCULATE(SUM(WorldLakes[Shore_km]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Height above the sea (m) = CALCULATE(MAX(WorldLakes[Elevation_m]), KEEPFILTERS(WorldLakes[Part] = \"Large lake\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WorldLakes[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WorldLakes[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12383F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#BCDAD2'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
