@@ -1,0 +1,397 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 60,
+    "y": 168,
+    "z": 10,
+    "height": 870,
+    "width": 1470,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Snow avalanches in Switzerland that caught at least one person: 4,868 known accidents from October 1970 to May 2025, with 9,167 people caught, 2,411 of them fully buried, and 1,351 deaths. A second list goes back to 1936 but holds only the 1,419 accidents with a death (2,166 deaths). A winter runs from October to September; the chart by winter uses the year in which it ends, while decades go by the year in which it starts, so the 1930s and the 2020s are not complete. The data only know reported accidents. Small ones without injuries were probably reported less often in the past, so more accidents do not have to mean more avalanches, and the share of people who died can fall for the same reason. The danger level is the forecast of the avalanche bulletin; it is known for 2,928 accidents, all since the winter of 2004/05, and nobody can read a risk from it here, because the data do not say how many days had each level or how many people were outside. Level 5 has no accident in the data. The steepness is known for 2,648 accidents. Deaths when caught alone use only accidents with one person caught, because the data do not say who of a group was buried. Accidents with an unclear date are left out of the months and weekdays. On the page Compass the direction of a dot is one of eight; the dots are spread out a little inside it. Exact dates and positions were removed: the map uses squares of about 2 km, and there are no data about persons.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "WSL Institute for Snow and Avalanche Research SLF: Avalanche accidents in Switzerland since 1970/71, and Fatal avalanche accidents in Switzerland since 1936/37 (files updated on 15 December 2025), EnviDat, https://www.envidat.ch/dataset/avalanche-accidents-in-switzerland-since-1970-71 and https://www.envidat.ch/dataset/fatal-avalanche-accidents-in-switzerland-since-1936-37, retrieved on 24 December 2026, licence CC BY 4.0. Prepared: spellings of cantons joined, bands, decades, outcomes, map squares and the compass picture added.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(SwissAvalanches)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Accidents = CALCULATE(COUNTROWS(SwissAvalanches), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People caught = CALCULATE(SUM(SwissAvalanches[Caught_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fully buried = CALCULATE(SUM(SwissAvalanches[Buried_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths = CALCULATE(SUM(SwissAvalanches[Dead_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths in 100 caught = 100 * DIVIDE(CALCULATE(SUM(SwissAvalanches[Dead_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\")), CALCULATE(SUM(SwissAvalanches[Caught_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths since 1936 = CALCULATE(SUM(SwissAvalanches[Dead_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Deadly since 1936\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Died when caught alone = DIVIDE(CALCULATE(SUM(SwissAvalanches[Dead_n]), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"), KEEPFILTERS(SwissAvalanches[Caught_n] = 1)), CALCULATE(COUNTROWS(SwissAvalanches), KEEPFILTERS(SwissAvalanches[Part] = \"Since 1970\"), KEEPFILTERS(SwissAvalanches[Caught_n] = 1)))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(SwissAvalanches[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SwissAvalanches[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "East and west = AVERAGE(SwissAvalanches[Rose_x])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "North and south = AVERAGE(SwissAvalanches[Rose_y])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
