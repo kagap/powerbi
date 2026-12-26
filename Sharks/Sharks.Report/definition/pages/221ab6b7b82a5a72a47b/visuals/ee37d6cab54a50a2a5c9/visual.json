@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 294,
+    "y": 252,
+    "z": 10,
+    "height": 789,
+    "width": 1575,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Records of 525 species of sharks in OBIS, the Ocean Biodiversity Information System of UNESCO: catches of research ships and fishing boats, sightings of divers, museum specimens and signals of electronic tags. A record is not a shark: one tagged animal can give thousands of records, and 98% of those of the bull shark come from machines. The map shows where people looked as much as where sharks live; Australia, Europe and North America are studied far better than Africa or the open sea. Rays and skates are not here. The report uses only counts, in four separate sets: by square of the sea (3,159,719), by year (3,058,816, those with a date), by depth (1,883,223, those with a depth under 5,000 m) and by surface temperature of the water. The sets cannot be crossed: a choice of year does not change the map. The depth is what the record gives and is sometimes the depth of the sea floor and not of the shark. Classes of threat are those of the IUCN Red List as OBIS gives them; species with no class of threat include safe ones, ones near to it and ones not assessed, and the class can be older than the newest Red List. English names of about 140 species were added for this report, the others keep the Latin name; the eight groups join families and orders. A few squares lie on land because of rounded or wrong positions.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "OBIS (2026) Ocean Biodiversity Information System, Intergovernmental Oceanographic Commission of UNESCO, obis.org, API v3 (checklist, statistics by year and environment, occurrence grid), taxon Selachii, retrieved on 23 December 2026. The records come from 947 datasets of many providers, each with its own licence (CC0, CC BY or CC BY-NC); only counts are used here. Prepared: English names, groups, squares of four degrees, bands of depth and temperature.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(Sharks)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records = CALCULATE(SUM(Sharks[N_count]), KEEPFILTERS(Sharks[Part] = \"Place\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records with a year = CALCULATE(SUM(Sharks[N_count]), KEEPFILTERS(Sharks[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records by depth = CALCULATE(SUM(Sharks[N_count]), KEEPFILTERS(Sharks[Part] = \"Depth\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records by water = CALCULATE(SUM(Sharks[N_count]), KEEPFILTERS(Sharks[Part] = \"Water\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Species = DISTINCTCOUNT(Sharks[Latin])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Threatened species = CALCULATE(DISTINCTCOUNT(Sharks[Latin]), KEEPFILTERS(Sharks[Red_list] IN {\"1 Critically endangered\", \"2 Endangered\", \"3 Vulnerable\"}))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share threatened = DIVIDE(CALCULATE(DISTINCTCOUNT(Sharks[Latin]), KEEPFILTERS(Sharks[Red_list] IN {\"1 Critically endangered\", \"2 Endangered\", \"3 Vulnerable\"})), DISTINCTCOUNT(Sharks[Latin]))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Squares of the sea = CALCULATE(DISTINCTCOUNT(Sharks[Cell]), KEEPFILTERS(Sharks[Part] = \"Place\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most species in one square = MAXX(CALCULATETABLE(VALUES(Sharks[Cell]), KEEPFILTERS(Sharks[Part] = \"Place\")), CALCULATE(DISTINCTCOUNT(Sharks[Latin])))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First year = CALCULATE(MIN(Sharks[Year_seen]), Sharks[Year_seen] > 0)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Last year = MAX(Sharks[Year_seen])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share by depth = DIVIDE(CALCULATE(SUM(Sharks[N_count]), KEEPFILTERS(Sharks[Part] = \"Depth\")), CALCULATE(SUM(Sharks[N_count]), Sharks[Part] = \"Depth\", ALL(Sharks[Depth_band])))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(Sharks[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(Sharks[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Critical species = CALCULATE(DISTINCTCOUNT(Sharks[Latin]), KEEPFILTERS(Sharks[Red_list] = \"1 Critically endangered\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0F1B2D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7EEDF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7EEDF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
