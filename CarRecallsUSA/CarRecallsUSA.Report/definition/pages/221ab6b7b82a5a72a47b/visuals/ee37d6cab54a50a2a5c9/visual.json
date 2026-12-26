@@ -1,0 +1,390 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every recall of vehicles in the database of the United States road safety agency NHTSA from 1966 to 18 December 2026: 26,640 recalls of cars, trucks, buses, motorhomes, trailers and motorcycles. Recalls of tires, child seats and loose equipment that were filed apart are left out. The numbers of all recalls add up to 1,027 million vehicles, but this is not a number of different cars: a car recalled three times counts three times. Each recall is counted once, whatever the number of models in it, and the number is the count of vehicles that may have the fault, not of those that have it. Every recall has one main part, given by the agency; here 42 parts are joined into 12 groups. In the drawing of the car a dot is a million vehicles, rounded for each group; its place in the car is only a picture. The largest recall, Ford in 1981 with 21 million vehicles, was a notice: owners got a sticker with a warning to put inside the car. More recalls do not have to mean worse cars, because the rules and the attention of the agency changed. Names of makers are those of today in the database, so old companies can stand under a new name, and small firms are together as another maker. Repaired with software, over the air and exploding inflators were found with keywords in the texts, so a few are wrong. The mark for parking outside first appears on a recall of 2015, so older recalls for fires do not have it. Repaired means the completion rate that makers reported, weighted by vehicles, for recalls received from 2015 to 2024; newer recalls are still running. Three impossible rates over 100% were left out.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recalls Data, National Highway Traffic Safety Administration, U.S. Department of Transportation, https://data.transportation.gov/d/6axg-epim, retrieved on 23 December 2026; licence on the page: Public Domain U.S. Government. Checked against the flat recall files of NHTSA (static.nhtsa.gov/odi/ffdd/rcl), which give the same number of vehicles for every recall that is in both. Prepared: groups of parts, makers, size bands and keyword marks added, some old titles in the list of giants written out.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(CarRecallsUSA)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recalls = CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Million vehicles = DIVIDE(CALCULATE(SUM(CarRecallsUSA[Vehicles_n]), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\")), 1000000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Vehicles = CALCULATE(SUM(CarRecallsUSA[Vehicles_n]), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median recall (vehicles) = CALCULATE(MEDIAN(CarRecallsUSA[Vehicles_n]), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recalls of a million or more = CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"), KEEPFILTERS(CarRecallsUSA[Vehicles_n] >= 1000000))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Repaired 2015-2024 = DIVIDE(CALCULATE(SUM(CarRecallsUSA[Fixed_n]), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\")), CALCULATE(SUM(CarRecallsUSA[Rated_n]), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Software share = DIVIDE(CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"), KEEPFILTERS(CarRecallsUSA[Software] = \"Fixed with software\")), CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Park outside = CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"), KEEPFILTERS(CarRecallsUSA[Park_outside] = \"Yes\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Over the air = CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"), KEEPFILTERS(CarRecallsUSA[Over_the_air] = \"Yes\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the decade = DIVIDE(CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\")), CALCULATE(COUNTROWS(CarRecallsUSA), KEEPFILTERS(CarRecallsUSA[Part] = \"Recall\"), REMOVEFILTERS(CarRecallsUSA[System])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across = AVERAGE(CarRecallsUSA[Dot_x])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Up = AVERAGE(CarRecallsUSA[Dot_y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F3EC"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#252E3A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#3C4959'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
