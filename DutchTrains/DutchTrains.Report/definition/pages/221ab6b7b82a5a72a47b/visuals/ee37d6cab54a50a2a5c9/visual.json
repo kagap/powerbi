@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 36,
+    "y": 162,
+    "z": 10,
+    "height": 810,
+    "width": 1668,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Disruptions of the railway in the Netherlands from January 2011 to December 2025, as announced to travellers and collected by the site Rijden de Treinen: 62,540 of them. Each one has a cause, a beginning and an end. The site does not say here if every kind of trouble was written down equally well in all years, so the growth from 1,846 in 2011 to 6,676 in 2025 is a growth of announcements, not proof that the railway got three times worse. The causes are the English names of the site. Small ones were joined: strikes of different companies into Strike, people on or along the track into People on the track, causes with fewer than 100 cases into Another cause. Since 2020 the source calls accidents with people collisions, so both names are together in Collision here. Length is the time between the start and the end of the message; 111 disruptions have none and 548 last longer than a day, among them works and strikes, so the pages use the median: half are shorter, half are longer. A strike lasts 19.6 hours in the median, a broken down train 27 minutes. The page Seasons compares every month with the average month of the same cause: 200% is twice as many. Months are not corrected for their number of days. The page Map counts the disruptions whose stretch of line contains the station; 14,702 of the 62,540 name no stations and are missing there. A busy junction lies on many stretches, so its number is high also when nothing broke at the station itself. The stations abroad are left out.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rijden de Treinen, open data, Train disruptions 2011 to 2025, https://www.rijdendetreinen.nl/en/open-data/disruptions, and Railway stations (September 2023), https://www.rijdendetreinen.nl/en/open-data/stations, retrieved on 24 December 2026, licence Creative Commons Attribution 4.0 (CC BY 4.0). Prepared: 15 yearly files put together, small causes joined, stations counted and placed on a flat map.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(DutchTrains)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Disruptions = CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median minutes = CALCULATE(MEDIAN(DutchTrains[Minutes]), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of broken down trains = DIVIDE(CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Broken down train\"), CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Against its average month = DIVIDE(CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\")), CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), REMOVEFILTERS(DutchTrains[Month_name])) / 12)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Slippery rails in November = DIVIDE(CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Slippery rails\", DutchTrains[Month_name] = \"11 Nov\"), CALCULATE(COUNTROWS(DutchTrains), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Slippery rails\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Broken down train, median minutes = CALCULATE(MEDIAN(DutchTrains[Minutes]), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Broken down train\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Damaged wires, median hours = DIVIDE(CALCULATE(MEDIAN(DutchTrains[Minutes]), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Damaged overhead wires\"), 60)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strike, median hours = DIVIDE(CALCULATE(MEDIAN(DutchTrains[Minutes]), KEEPFILTERS(DutchTrains[Part] = \"Disruption\"), DutchTrains[Cause] = \"Strike\"), 60)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Disruptions that touched Rotterdam = CALCULATE(SUM(DutchTrains[Station_disruptions]), DutchTrains[Station] = \"Rotterdam Centraal\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Disruptions at the station = SUM(DutchTrains[Station_disruptions])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map east = AVERAGE(DutchTrains[Map_x])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map north = AVERAGE(DutchTrains[Map_y])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7F4EA'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
