@@ -1,0 +1,385 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 78,
+    "y": 177,
+    "z": 10,
+    "height": 843,
+    "width": 1569,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Cheese that the dairies of 29 countries of Europe, Turkey included, made: 11.9 million tonnes in 2024, processed cheese not included. The figures are weights of the product, sent by each country to Eurostat. They say how much is made, not how much is eaten: imports and exports are not here. Kilos for each person divide the cheese by the people of the country on 1 January 2024. There is no total for 2024 from Finland, Iceland, Luxembourg, Malta, Montenegro, North Macedonia and the United Kingdom, so they are grey on the map, like the neighbours that are not in these data. Countries keep some kinds secret when only a few dairies make them; the part missing from the total is shown as Not published, and for Ireland that is all of it. Cheese made of the milk of several animals is under Mixed or buffalo. Germany before 1991 is the figure given by the source, which does not say here what area it covers. The figures of Romania and Slovakia before 2000 were left out because the source gives both countries the same numbers for some years. The months count only cheese of cow's milk, from countries with all 36 months, and are corrected for the length of the month. Whole milk for a kilo leaves out skimmed milk and cream, which some dairies use as well, so it is not a recipe. The dots of the map only fill the shape of the country. The wheel and the four rounds are drawn from the totals of 2024 and do not change with a filter.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Eurostat, Milk collection and dairy products (apro_mk_pobta, apro_mk_colm) and population (demo_gind), https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table, updated on 26 November and 23 December 2026, retrieved on 24 December 2026, reuse allowed with the source named (CC BY 4.0). Shapes of the countries: Natural Earth, public domain. Prepared: shares, kilos for each person, index of the months and the map of dots calculated; Eurostat is not responsible for them.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(CheeseEurope)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kilos made per person = DIVIDE(1000000 * CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Total\"), CheeseEurope[Year_no] = 2024), CALCULATE(SUM(CheeseEurope[People_n]), KEEPFILTERS(CheeseEurope[Part] = \"Total\"), CheeseEurope[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cheese in 2024 = CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Total\"), CheeseEurope[Year_no] = 2024)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cheese by firmness = CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Firmness\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cheese by animal = CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Animal\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cheese made = CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Total\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Month against the average = CALCULATE(AVERAGE(CheeseEurope[Index_no]), KEEPFILTERS(CheeseEurope[Part] = \"Month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fat in the cheese = 100 * DIVIDE(CALCULATE(SUM(CheeseEurope[Fat_k]), KEEPFILTERS(CheeseEurope[Part] = \"Recipe\")), CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Recipe\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Whole milk for a kilo = DIVIDE(CALCULATE(SUM(CheeseEurope[Milk_k]), KEEPFILTERS(CheeseEurope[Part] = \"Recipe\")), CALCULATE(SUM(CheeseEurope[Tonnes_k]), KEEPFILTERS(CheeseEurope[Part] = \"Recipe\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map x = AVERAGE(CheeseEurope[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map y = AVERAGE(CheeseEurope[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3A2210"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FBF5E6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D9C9A5'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
