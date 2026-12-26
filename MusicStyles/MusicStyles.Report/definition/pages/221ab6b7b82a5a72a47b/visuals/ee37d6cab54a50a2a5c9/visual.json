@@ -1,0 +1,469 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 495,
+    "y": 60,
+    "z": 10,
+    "height": 885,
+    "width": 1365,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every master release in Discogs, a database of recorded music that its users write: 2,619,228 works. A master stands for one work, such as an album or a single, however many versions of it were pressed; music that was entered only once as a single release has no master and is not here. So the numbers show what collectors care about and typed in, not what was sold or played. Electronic music and rock are very well covered, other kinds of music and other parts of the world less well. The year is that of the first version; 175,130 works have no usable year (three said 2027 and one 1860) and are missing from the charts over time. The last years are incomplete, because a work gets a master only when a second version appears, and 2026 ends in November. Discogs has 15 genres and 756 styles. One in four works carries several genres and is counted once in each, so the shares are shares of genre entries. The colour of a style is the genre it appears with most often. The record on the first page has 2,033 dots: each ring stands for five years and its dots are shared out by genre, so a ring shows shares and not the number of works. An artist is the first name on the cover; Various, Unknown Artist and similar entries are left out, and different artists with the same name are kept apart. For classical music the first name is mostly the composer, which is why composers lead. Words were counted once in each title, in lower case. The years after 2021 look weak partly for the reasons above.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Discogs data dumps, file discogs_20261201_masters.xml.gz of 1 December 2026, https://data.discogs.com/, retrieved on 24 December 2026; the page says that the data is made available under the CC0 No Rights Reserved license. Not made or approved by Discogs. Prepared: 2,619,228 works read, counted by year, genre, style, pair of genres, first artist and words in the title; seven names of genres shortened or made clearer, the dots of the record calculated.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows in the table = COUNTROWS(MusicStyles)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"All\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Artists = CALCULATE(SUM(MusicStyles[Works_n]), MusicStyles[Part] = \"Fact\", MusicStyles[Fact] = \"Artists\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Styles = CALCULATE(SUM(MusicStyles[Works_n]), MusicStyles[Part] = \"Fact\", MusicStyles[Fact] = \"Styles\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works by Mozart = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Artist\"), MusicStyles[Artist] = \"Wolfgang Amadeus Mozart\")",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In two genres or more = DIVIDE(CALCULATE(SUM(MusicStyles[Works_n]), MusicStyles[Part] = \"Fact\", MusicStyles[Fact] = \"Several genres\"), CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"All\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works in the genre = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Genre\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the decade = DIVIDE(CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Genre\")), CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Genre\"), REMOVEFILTERS(MusicStyles[Genre])))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works in the style = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Style\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works in 1,000 = DIVIDE(CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Style\")), CALCULATE(SUM(MusicStyles[Works_n]), REMOVEFILTERS(MusicStyles[Style]), MusicStyles[Part] = \"All\")) * 1000",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works since 1950 = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Peak\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share from 2016 to 2025 = DIVIDE(CALCULATE(SUM(MusicStyles[Late_n]), KEEPFILTERS(MusicStyles[Part] = \"Peak\")), CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Peak\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Best year = MAX(MusicStyles[Peak_year])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works in both genres = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Pair name\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Works by artist = CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Artist\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In 1,000 titles = DIVIDE(CALCULATE(SUM(MusicStyles[Works_n]), KEEPFILTERS(MusicStyles[Part] = \"Word\")), CALCULATE(SUM(MusicStyles[Base_n]), KEEPFILTERS(MusicStyles[Part] = \"Word\"))) * 1000",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across = AVERAGE(MusicStyles[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Up = AVERAGE(MusicStyles[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#14120F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4EBD8'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4EBD8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
