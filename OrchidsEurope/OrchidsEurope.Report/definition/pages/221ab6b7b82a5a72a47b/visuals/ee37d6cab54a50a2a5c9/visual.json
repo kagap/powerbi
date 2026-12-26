@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Records of wild orchids (the family Orchidaceae) in Europe from 1990 to 2026 in GBIF, the open store of nature observations, only those under the licences CC0 and CC BY. A record is one report of a species at a place and time, not one plant, and reports that a species was looked for and not found are left out. The numbers follow the people who look and the countries that share: half of the records come from France, so neither the countries nor the years should be read as numbers of orchids, and countries whose records carry other licences look poorer than they are. A few garden plants and wrong places may remain. The groups are genera under short names: marsh orchids Dactylorhiza, bee orchids Ophrys, helleborines Epipactis, white helleborines Cephalanthera, twayblades Neottia, pyramidal orchids Anacamptis, fragrant orchids Gymnadenia, butterfly orchids Platanthera, lizard orchids Himantoglossum, and Orchis. The report shows one by one the 102 species with 500 records or more; the names of species follow GBIF, which joins many of the small kinds of bee orchids that other authors keep apart. The months and the middle day of the year (the day by which half of the records of a species were made) say when orchids are found, mostly in flower, but some are also recorded by their leaves or fruits. For them two kinds of dates are left out: 1 January, which often stands for a year without a day, and one large French data set in which day and month are exchanged in many records. On the maps a dot is a square of one degree of latitude and longitude, about 111 km high and 35 to 90 km wide, on purpose: exact places of rare orchids are not shown. A species counts in a square from three records. Average latitude is the average over the records, so it also leans towards the countries with the most records. The source was asked for counts only, and species by country, by month and by year are separate counts, so a choice of a month does not change the charts of countries, and the other way round. English names come from GBIF, 14 were set by hand, and a species without one keeps its Latin name.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GBIF.org occurrence search (https://www.gbif.org), counts retrieved on 23 December 2026 through the GBIF API: family Orchidaceae, continent Europe, years 1990 to 2026, status present, licences CC0 1.0 and CC BY 4.0, without living collections. The records come from many data publishers, listed at GBIF. Prepared: counts joined into one table, English names, squares of one degree, middle day of the year.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(OrchidsEurope)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records = CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, country\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records by year = CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, year\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records (million) = DIVIDE(CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, country\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Species with 500 records = CALCULATE(DISTINCTCOUNT(OrchidsEurope[Latin]), KEEPFILTERS(OrchidsEurope[Part] = \"Species\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(OrchidsEurope[Country]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, country\"), KEEPFILTERS(OrchidsEurope[Country] <> \"Not clear\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share from France = DIVIDE(CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, country\"), KEEPFILTERS(OrchidsEurope[Country] = \"France\")), CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, country\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records by month = CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of May and June = DIVIDE(CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, month\"), KEEPFILTERS(OrchidsEurope[Month_name] IN {\"05 May\", \"06 Jun\"})), CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Genus, month\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records of the species = CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Species\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of its year = DIVIDE(CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Species, month\")), CALCULATE(SUM(OrchidsEurope[N_count]), KEEPFILTERS(OrchidsEurope[Part] = \"Species, month\"), REMOVEFILTERS(OrchidsEurope[Month_name])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle day of the year = AVERAGE(OrchidsEurope[Middle_day])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average latitude = AVERAGE(OrchidsEurope[Mean_lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Squares with the species = SUM(OrchidsEurope[Squares_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(OrchidsEurope[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(OrchidsEurope[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2E1A3D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DDC9E8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
