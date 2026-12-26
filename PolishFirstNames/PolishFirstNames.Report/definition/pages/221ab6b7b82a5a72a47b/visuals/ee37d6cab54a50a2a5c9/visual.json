@@ -1,0 +1,529 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 285,
+    "y": 183,
+    "z": 10,
+    "height": 843,
+    "width": 1560,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "First names of children born in Poland from 2000 to 2025, as written in the PESEL register: only the first of the given names, one count for each child. Rare names are missing: up to 2012 the lists leave out names given to fewer than five children in a year, from 2013 those given to one child. So the number of children is a little lower than the number of births, and the jump in the number of different names in 2013 is only a change of the rule. A spelling is a name of its own: Kuba and Jakub, Nikola and Nicola, Sofiia and Zofia are counted apart. Shares per 1,000 divide by all girls or all boys in the list of the year. In the table of details the year before a name (Best_year_and_name) is the year between 2000 and 2025 when its share was highest. The lists say nothing about why parents choose a name. The jump of Karol in 2005 falls in the year when Pope John Paul II, born Karol Wojtyła, died. The regions are those where the birth was registered, for 2023 to 2025 together; names given to one child in a region are missing there, and children without a region (1,124 in 2024 and 2025) are left out. Local favourites are names with at least 60 children in the region and at least 2.15 times the average share. The dots of the voivodeships were placed by hand and are approximate.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Imiona nadawane dzieciom w Polsce (first names given to children in Poland), Ministry of Digital Affairs, PESEL register, dane.gov.pl, https://dane.gov.pl/pl/dataset/219, retrieved on 23 December 2026, licence CC0 1.0. Prepared: 19 files joined (13 for Poland, 6 for the regions), capital letters turned into normal writing, shares, ranks, letters and lengths calculated.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Name rows = COUNTROWS(PolishFirstNames)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children counted = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Different names = CALCULATE(DISTINCTCOUNT(PolishFirstNames[First_name]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children in 2000 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2000))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children in 2025 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Top ten share, girls 2025 = DIVIDE(CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2025), KEEPFILTERS(PolishFirstNames[Place_in_list] = \"Top ten\")), CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2025)))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Per 1,000 children = DIVIDE(CALCULATE(SUM(PolishFirstNames[Per_1000]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\")), CALCULATE(DISTINCTCOUNT(PolishFirstNames[Year_no]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Girls born in 2000 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2000))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Girls born in 2025 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boys born in 2000 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Boys\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2000))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boys born in 2025 = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Boys\"), KEEPFILTERS(PolishFirstNames[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the top ten names = DIVIDE(CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Place_in_list] = \"Top ten\")), CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average letters in a name = DIVIDE(CALCULATE(SUM(PolishFirstNames[Letters_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\")), CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Girls whose name does not end in a = DIVIDE(CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), KEEPFILTERS(PolishFirstNames[Ending] = \"Other ending\")), CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Poland\"), KEEPFILTERS(PolishFirstNames[Sex] = \"Girls\"), REMOVEFILTERS(PolishFirstNames[Ending])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Per 1,000 in 2000 to 2002 = AVERAGE(PolishFirstNames[Early])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Per 1,000 in 2023 to 2025 = AVERAGE(PolishFirstNames[Late])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children in the region = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Region\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Children with the name = CALCULATE(SUM(PolishFirstNames[Children_n]), KEEPFILTERS(PolishFirstNames[Part] = \"Region\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Per 1,000 in the region = CALCULATE(SUM(PolishFirstNames[Per_1000]), KEEPFILTERS(PolishFirstNames[Part] = \"Region\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Times the Polish average = AVERAGE(PolishFirstNames[Times_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(PolishFirstNames[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(PolishFirstNames[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#231A1C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4ECD9'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D8CBAF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
