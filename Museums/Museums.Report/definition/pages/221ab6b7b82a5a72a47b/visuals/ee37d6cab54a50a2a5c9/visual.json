@@ -1,0 +1,517 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Visitors of the museums that carry the official label Musée de France, as each museum reported them to the Ministry of Culture. 884 museums gave a number above zero for 2024, together 71,192,245 visits. A visit is not a person: people who come twice count twice. Museums without the label are not here. Another 156 museums in the list for 2024 have a zero or no number, for example because they were closed, and they are left out of that year. The number of reporting museums changes from year to year (from 884 to 1,031), so the totals are not strictly comparable; the bars for winners and losers use only museums with a number in both 2019 and 2024. These 826 museums together had 7.9% more visits in 2024 than in 2019. A very large rise or fall can come from a closure or from a new way of counting, and the charts show only museums with at least 40,000 visits in 2019 and 100,000 in one of the two years. The middle museum is the median. Paid and free entries are shown as reported: for 2024 several museums, among them the natural history museum in Paris and the Musée Carnavalet, give no free entries at all, so the fall of the free share in 2024 is not certain. The share of young adults uses only the 164 to 269 museums a year that counted them. Some branches report together with their main museum. Themes come from the official register of museums; one museum can have several. The map leaves out the overseas museums and 11 mainland museums for which no single position was found.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Two data sets of the French Ministry of Culture on data.gouv.fr, retrieved on 24 December 2026: Fréquentation des Musées de France (https://www.data.gouv.fr/datasets/frequentation-des-musees-de-france-1/, Licence Ouverte) and Répertoire des Musées de France: base Muséofile (https://www.data.gouv.fr/datasets/musees-de-france-base-museofile/, Licence Ouverte 2.0). Prepared: 2001 to 2013 taken from the older file and 2014 to 2024 from the newer one, two double rows removed, names of themes translated and joined, size classes added.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows in the table = COUNTROWS(Museums)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Visitors = CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Visitors in 2024 = CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Museums in 2024 = CALCULATE(COUNTROWS(Museums), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle museum = CALCULATE(MEDIAN(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle museum in 2024 = CALCULATE(MEDIAN(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the nine largest = DIVIDE(CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024), KEEPFILTERS(Museums[Size_band] = \"5 Over 1 million\")), CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024)))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Louvre and Versailles = DIVIDE(CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024), KEEPFILTERS(Museums[Museum] IN {\"Musée du Louvre, Paris\", \"Musée national des châteaux de Versailles et de Trianon\"})), CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), KEEPFILTERS(Museums[Year_no] = 2024)))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the museums = DIVIDE(CALCULATE(COUNTROWS(Museums), KEEPFILTERS(Museums[Part] = \"Year\")), CALCULATE(COUNTROWS(Museums), KEEPFILTERS(Museums[Part] = \"Year\"), REMOVEFILTERS(Museums[Size_band])))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the visitors = DIVIDE(CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\")), CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\"), REMOVEFILTERS(Museums[Size_band])))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Visitors against 2019 = DIVIDE(CALCULATE(SUM(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Year\")), CALCULATE(SUM(Museums[Visitors_n]), Museums[Part] = \"Year\", Museums[Year_no] = 2019))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "2024 against 2019 = DIVIDE(SUM(Museums[V_2024]), SUM(Museums[V_2019]))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Museums with the theme = CALCULATE(COUNTROWS(Museums), KEEPFILTERS(Museums[Part] = \"Theme\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle museum of the theme = CALCULATE(MEDIAN(Museums[Visitors_n]), KEEPFILTERS(Museums[Part] = \"Theme\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the region = DIVIDE(CALCULATE(DISTINCTCOUNT(Museums[Museum]), KEEPFILTERS(Museums[Part] = \"Theme\")), CALCULATE(DISTINCTCOUNT(Museums[Museum]), KEEPFILTERS(Museums[Part] = \"Theme\"), REMOVEFILTERS(Museums[Theme])))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Paid entries = CALCULATE(SUM(Museums[Paid_n]), KEEPFILTERS(Museums[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Free entries = CALCULATE(SUM(Museums[Free_n]), KEEPFILTERS(Museums[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Free share = DIVIDE(CALCULATE(SUM(Museums[Free_n]), KEEPFILTERS(Museums[Part] = \"Year\")), CALCULATE(SUM(Museums[Free_n]) + SUM(Museums[Paid_n]), KEEPFILTERS(Museums[Part] = \"Year\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pupils in school groups = CALCULATE(SUM(Museums[Schools_n]), KEEPFILTERS(Museums[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share aged 18 to 25 = DIVIDE(CALCULATE(SUM(Museums[Young_n]), KEEPFILTERS(Museums[Part] = \"Year\")), CALCULATE(SUM(Museums[Young_base]), KEEPFILTERS(Museums[Part] = \"Year\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(Museums[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(Museums[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#33201A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2CFA8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
