@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports that owners, vets and companies sent to the Food and Drug Administration of the United States about medicines for animals, from January 1987 to June 2026: 1,378,854. A report does not prove that the medicine caused the problem. The animal may have been ill before, may have had several medicines, or the same thing would have happened without any. The numbers do not say how dangerous a medicine, a substance or a breed is: a medicine that many animals take gets many reports, a new or much discussed one gets more, and nobody knows here how many animals took it. Please do not stop or choose a treatment because of this report; ask a vet. One report may be about one animal or a whole herd, and each counts once. 148,574 reports, nearly all of them about faults of a product such as a broken package, name no animal. A report that names two substances, classes or signs counts under both, so these do not add up. Spellings were joined by hand: vomiting and emesis are one sign, and a substance is found by its name inside the text of the source; the classes come from the ATCvet code. Shares by sign use only reports about side effects, those that also say the medicine did not work included. Age is that given in the report, breeds are dogs of one breed only. Between animals, ages and breeds the medicines differ, and so do the signs. The dots of the paw only count; the place of a dot has no meaning. The year 2026 ends in June.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "openFDA, Animal and Veterinary Drug Adverse Events, U.S. Food and Drug Administration, https://open.fda.gov/apis/animalandveterinary/event/, files of 21 December 2026, retrieved on 24 December 2026, public domain (CC0 1.0). The FDA does not endorse this report and asks not to use the data for decisions on medical care. Prepared: 159 files read, reports counted by year, animal, substance, class, sign, breed and age, similar terms joined.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(PetMedicines)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Dogs among the animals = DIVIDE(CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Animal] = \"1 Dogs\")), CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Animal] <> \"7 Not given\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports of side effects = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Kind] IN {\"1 Side effect\", \"3 Both\"}))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports that it did not work = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Kind] IN {\"2 Did not work\", \"3 Both\"}))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports about people = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Animal] = \"5 People\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Paw x = AVERAGE(PetMedicines[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Paw y = AVERAGE(PetMedicines[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports by class = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Class\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports with the substance = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Substance\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the reports of the year = DIVIDE(CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Substance\")), CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), REMOVEFILTERS(PetMedicines[Substance])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports with the sign = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Sign\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share with the sign = DIVIDE(CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Sign\"), KEEPFILTERS(PetMedicines[Kind] IN {\"1 Side effect\", \"3 Both\"})), CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Report\"), KEEPFILTERS(PetMedicines[Kind] IN {\"1 Side effect\", \"3 Both\"}), REMOVEFILTERS(PetMedicines[Sign])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share at this age = DIVIDE(CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Age sign\")), CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Age\"), REMOVEFILTERS(PetMedicines[Sign])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reports of the breed = CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Breed\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share in the breed = DIVIDE(CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Breed sign\")), CALCULATE(SUM(PetMedicines[N]), KEEPFILTERS(PetMedicines[Part] = \"Breed\"), REMOVEFILTERS(PetMedicines[Sign])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#17383D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B9DDD3'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
