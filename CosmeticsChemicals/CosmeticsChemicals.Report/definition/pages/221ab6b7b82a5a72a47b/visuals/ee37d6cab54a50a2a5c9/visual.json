@@ -1,0 +1,397 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Companies that sell cosmetics in California must tell the state which products contain an ingredient that is known or suspected to cause cancer, birth defects or other harm to reproduction. This report counts the 36,972 products in that public file, each product once, first reported from 17 June 2009 to 23 June 2020. The file has no newer reports. An entry does not mean that a product is unsafe, that it breaks a rule or that it is above a limit. The file has no amounts, and some chemicals are listed for a certain form only, for example titanium dioxide as fine dust in the air. A brand with many entries may simply sell many products or report with care, and a missing brand proves nothing: only companies with cosmetic sales of one million dollars or more must report, and the programme says that some do not. Spellings and forms of the same chemical were joined; vitamin A forms are retinol and its esters. Trade secret means that the company reported a chemical but asked to keep its name hidden. A product with several shades counts once. A product listed in two groups counts in the first one; in the chart of kinds it counts in each kind. A chemical counts as removed when all its entries for the product have a removal date; the file does not say why, and such products stay in the totals. Dates of removal with an impossible year are left out of the chart by year. Reported as discontinued is what companies told the state, so many products without a date may also be gone. Letters lost in the source are shown as a question mark.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Chemicals in Cosmetics, California Safe Cosmetics Program, California Department of Public Health, https://data.chhs.ca.gov/dataset/chemicals-in-cosmetics, retrieved on 23 December 2026, licence Creative Commons Attribution (on data.ca.gov). Prepared: 114,635 rows joined into products, spellings of chemicals and brands joined, shares and the picture calculated.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Report rows = COUNTROWS(CosmeticsChemicals)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Products = DISTINCTCOUNT(CosmeticsChemicals[Product_id])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Brands = CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Brand]), KEEPFILTERS(CosmeticsChemicals[Brand] <> \"Not given\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reported chemicals = CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Chemical]), KEEPFILTERS(CosmeticsChemicals[Chemical] <> \"Trade secret\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "With titanium dioxide = DIVIDE(CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), KEEPFILTERS(CosmeticsChemicals[Titanium] = 1)), DISTINCTCOUNT(CosmeticsChemicals[Product_id]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reported as discontinued = DIVIDE(CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), KEEPFILTERS(CosmeticsChemicals[On_sale] = \"Reported as discontinued\")), DISTINCTCOUNT(CosmeticsChemicals[Product_id]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the group = DIVIDE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), REMOVEFILTERS(CosmeticsChemicals[Chemical])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kinds of products = DISTINCTCOUNT(CosmeticsChemicals[Kind])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Products with a chemical removed = CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), KEEPFILTERS(CosmeticsChemicals[Status] = \"Removed\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share removed later = DIVIDE(CALCULATE(DISTINCTCOUNT(CosmeticsChemicals[Product_id]), KEEPFILTERS(CosmeticsChemicals[Status] = \"Removed\")), DISTINCTCOUNT(CosmeticsChemicals[Product_id]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lipstick x = AVERAGE(CosmeticsChemicals[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lipstick y = AVERAGE(CosmeticsChemicals[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B1530"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6C9DA'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
