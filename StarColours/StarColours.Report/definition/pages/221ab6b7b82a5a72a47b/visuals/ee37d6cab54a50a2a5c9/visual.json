@@ -1,0 +1,434 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 90,
+    "y": 180,
+    "z": 10,
+    "height": 780,
+    "width": 1740,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The stars that people can see without a telescope, or almost: 8,835 stars with a number in the Bright Star Catalogue, which goes down to a magnitude of about 6.5. A few are fainter, down to 8. Magnitude runs backwards: a low number is a bright star. The colour comes from the spectral type, which depends on the heat of the surface: O and B are the hottest and blue, M the coolest and red. The colours of the dots are stronger than what the eye sees. This is not a fair sample of all stars. Faint stars are missing even when they are close, so giants that shine far are common here and only two red dwarfs are on the list. Distances come from the parallax. For 195 stars it is missing or its error is over 20%, and they are left out of the numbers on distance and light. The light in Suns is visible light only. Dust between the stars was not corrected, so far stars shine more than shown. The year when the light left is 2026 less the distance in light-years. The colour index is the blue magnitude less the visual one: under 0 is blue, over 1.5 is red. Variable stars were measured at different times, so some values are rough. On the diagram a dot is a small square of colour and light and shows the most common colour in it. The page Constellations ranks only those with 40 stars or more. 32 stars have no constellation in the source. The first page shows the seven main classes; 43 stars have another class or none.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Wikidata (www.wikidata.org), items with an HR number in the property catalogue code, read with the Wikidata Query Service on 23 December 2026. Structured data of Wikidata are available under the Creative Commons CC0 licence. Prepared: supernovae, objects that are not stars and stars fainter than magnitude 8 left out, one item for each number, colour and size classes read from the spectral type, distance, light and place along the Milky Way calculated.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Star rows = COUNTROWS(StarColours)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stars = COUNTROWS(StarColours)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Constellations = CALCULATE(DISTINCTCOUNT(StarColours[Constellation]), KEEPFILTERS(StarColours[Constellation] <> \"Not given\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share brighter than the Sun = DIVIDE(CALCULATE(COUNTROWS(StarColours), KEEPFILTERS(StarColours[Suns] > 1)), CALCULATE(COUNTROWS(StarColours), KEEPFILTERS(StarColours[Suns] > 0)))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median distance (light-years) = MEDIAN(StarColours[Distance_ly])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red dwarfs = CALCULATE(COUNTROWS(StarColours), KEEPFILTERS(StarColours[Colour_class] = \"7 M red\"), KEEPFILTERS(StarColours[Size_class] = \"5 Dwarf\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of blue stars = DIVIDE(CALCULATE(COUNTROWS(StarColours), KEEPFILTERS(StarColours[Colour_class] IN {\"1 O violet-blue\", \"2 B blue\"})) + 0, COUNTROWS(StarColours))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of orange and red stars = DIVIDE(CALCULATE(COUNTROWS(StarColours), KEEPFILTERS(StarColours[Colour_class] IN {\"6 K orange\", \"7 M red\"})) + 0, COUNTROWS(StarColours))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the constellation = DIVIDE(COUNTROWS(StarColours), CALCULATE(COUNTROWS(StarColours), REMOVEFILTERS(StarColours[Colour_class])))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median light (Suns) = MEDIAN(StarColours[Suns])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Light in Suns = MAX(StarColours[Suns])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Distance (light-years) = MAX(StarColours[Distance_ly])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Magnitude (low is bright) = MIN(StarColours[Magnitude])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Along the Milky Way = AVERAGE(StarColours[Sky_x])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Above or below it = AVERAGE(StarColours[Sky_y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Colour index = AVERAGE(StarColours[HR_x])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Light (log scale) = AVERAGE(StarColours[HR_y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F2F4F8"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#07080C'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B1E27'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
