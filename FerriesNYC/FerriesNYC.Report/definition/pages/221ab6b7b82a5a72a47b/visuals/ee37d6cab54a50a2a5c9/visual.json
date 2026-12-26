@@ -1,0 +1,457 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 240,
+    "y": 174,
+    "z": 10,
+    "height": 732,
+    "width": 1476,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Everybody who boarded a boat of the NYC Ferry from 1 July 2017 to 31 October 2026: 55,707,990 boardings on ten routes at 25 landings. A boarding is not a passenger: people who change boats count twice, and the city also counts children who ride free and crew who are off duty. Only boarding is counted, so nothing is known about where people got off. The big orange Staten Island Ferry is another service and is not here. Averages of a day divide by the days with rows in the data; there are none for 1 February 2021 and for 29 January to 10 February 2026, and on three days in the winter of 2022 and 2026 all counts are zero. 2017 starts in July and 2026 ends in October. In 2020 and 2021 the pandemic kept people at home. Routes changed: the Lower East Side route ran from 2018 to 2020, St. George opened in 2021, and in December 2025 Rockaway and Soundview were joined into one route, so their numbers are not comparable over time. Piers a few steps apart in Dumbo, on Governors Island and in Midtown West were joined into one landing each. The page Clock and the share before 10:00 use the years 2022 to 2026. The dots of the landings were placed by hand and are approximate.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NYC Ferry Ridership, New York City Economic Development Corporation, NYC Open Data, https://data.cityofnewyork.us/d/t5n6-gx8c, retrieved on 23 December 2026; the page names no licence. Prepared: 3,101,082 hourly rows added up on the server by day, hour, route and landing, names of routes written out, boroughs and positions added.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(FerriesNYC)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boardings = CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Landings = CALCULATE(DISTINCTCOUNT(FerriesNYC[Landing]), KEEPFILTERS(FerriesNYC[Part] = \"Landing\"), KEEPFILTERS(FerriesNYC[Landing] <> \"Not given\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boardings a day = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\")), CALCULATE(DISTINCTCOUNT(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Busiest day = MAXX(CALCULATETABLE(VALUES(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\")), CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Summer day = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), FerriesNYC[Season] = \"Summer\"), CALCULATE(DISTINCTCOUNT(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), FerriesNYC[Season] = \"Summer\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Winter day = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), FerriesNYC[Season] = \"Winter\"), CALCULATE(DISTINCTCOUNT(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), FerriesNYC[Season] = \"Winter\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weekend day against a weekday = DIVIDE(DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), KEEPFILTERS(FerriesNYC[Week_part] = \"Weekend\")), CALCULATE(DISTINCTCOUNT(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), KEEPFILTERS(FerriesNYC[Week_part] = \"Weekend\"))), DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), KEEPFILTERS(FerriesNYC[Week_part] = \"Monday to Friday\")), CALCULATE(DISTINCTCOUNT(FerriesNYC[Date]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), KEEPFILTERS(FerriesNYC[Week_part] = \"Monday to Friday\"))))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boardings by landing = CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share boarding before 10 on weekdays = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing hours\"), KEEPFILTERS(FerriesNYC[Schedule] = \"Weekday\"), KEEPFILTERS(FerriesNYC[Hour_no] < 10)), CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing hours\"), KEEPFILTERS(FerriesNYC[Schedule] = \"Weekday\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boardings in an hour = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_avg]), KEEPFILTERS(FerriesNYC[Part] = \"Rhythm\")), CALCULATE(DISTINCTCOUNT(FerriesNYC[Weekday]), KEEPFILTERS(FerriesNYC[Part] = \"Rhythm\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Boardings in a day = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_avg]), KEEPFILTERS(FerriesNYC[Part] = \"Rhythm\")), CALCULATE(DISTINCTCOUNT(FerriesNYC[Weekday]), KEEPFILTERS(FerriesNYC[Part] = \"Rhythm\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(FerriesNYC[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(FerriesNYC[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the East River route = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\"), KEEPFILTERS(FerriesNYC[Route] = \"East River\")), CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Wall Street share = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing\"), KEEPFILTERS(FerriesNYC[Landing] = \"Wall Street\")), CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ferry Point Park before 10 = DIVIDE(CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing hours\"), KEEPFILTERS(FerriesNYC[Schedule] = \"Weekday\"), KEEPFILTERS(FerriesNYC[Landing] = \"Ferry Point Park\"), KEEPFILTERS(FerriesNYC[Hour_no] < 10)), CALCULATE(SUM(FerriesNYC[Boardings_n]), KEEPFILTERS(FerriesNYC[Part] = \"Landing hours\"), KEEPFILTERS(FerriesNYC[Schedule] = \"Weekday\"), KEEPFILTERS(FerriesNYC[Landing] = \"Ferry Point Park\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0B0B0F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
