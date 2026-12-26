@@ -1,0 +1,390 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How many people get on and off trains at Swiss railway stations on an average day, for the years 2018, 2022, 2023, 2024 and 2025. People who change trains count twice, once off and once on, so the numbers are not travellers. Trams, buses and people who only walk through are left out, and some railways are missing at some stations; Bern, for example, is without the trains of RBS. At Basel SBB and Genève people to and from abroad are only partly counted. In 2025 the data hold 1,095 stations and 4.22 million people on and off a day; two railways around Montreux and Gstaad (MOB and MVR) are missing in that year, so growth is measured only for the 1,068 stations with numbers in all five years. A jump can also come from a change in what is counted: Renens VD nearly doubled in one year, and the data do not say why. The numbers are rounded, and the smallest stops all have the value 49. Free days are Saturdays, Sundays and holidays; the weekend type divides an average free day by an average working day, for stations with 200 people or more a day. Three stations abroad have no position and are not on the map. The page Hours counts everybody in 28 big stations, also shoppers, and shows 2025 only, because in the weekday file of 2024 the names of several stations in Zürich and Zug seem to be mixed up. The line since 2015 adds the 18 stations with a number in every year.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "SBB Open Data, https://data.sbb.ch: data sets passagierfrequenz, anzahl-sbb-bahnhofbenutzer, anzahl-sbb-bahnhofbenutzer-wochentag and anzahl-sbb-bahnhofbenutzer-tagesverlauf, retrieved on 24 December 2026. The terms (data.sbb.ch/page/licence) say that the data can be processed, analysed and published if data.sbb.ch is cited. Prepared: one name for each station, canton names written out, weekend types and size classes added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(SwissStations)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "On and off a day = CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stations in 2025 = CALCULATE(DISTINCTCOUNT(SwissStations[Station]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "At Zürich HB a day = CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Year_no] = 2025), KEEPFILTERS(SwissStations[Station] = \"Zürich HB\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Growth since 2018 = DIVIDE(CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025), KEEPFILTERS(SwissStations[Same] = \"In all five years\")), CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2018), KEEPFILTERS(SwissStations[Same] = \"In all five years\"))) - 1",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stations busier at the weekend = CALCULATE(DISTINCTCOUNT(SwissStations[Station]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025), KEEPFILTERS(SwissStations[Weekend_type] = \"4 Leisure trains: weekend over 100%\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all passengers = DIVIDE(CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025)), CALCULATE(SUM(SwissStations[Day_n]), ALL(SwissStations), SwissStations[Part] = \"Station\", SwissStations[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Same stations a day = CALCULATE(SUM(SwissStations[Day_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Same] = \"In all five years\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Free day against a working day = DIVIDE(CALCULATE(SUM(SwissStations[Free_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025)), CALCULATE(SUM(SwissStations[Work_n]), KEEPFILTERS(SwissStations[Part] = \"Station\"), KEEPFILTERS(SwissStations[Year_no] = 2025)))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the day = CALCULATE(AVERAGE(SwissStations[Share]), KEEPFILTERS(SwissStations[Part] = \"Hours\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People in 18 big stations = CALCULATE(SUM(SwissStations[Users_n]), KEEPFILTERS(SwissStations[Part] = \"Users\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(SwissStations[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SwissStations[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D2B3A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C3D6B8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
