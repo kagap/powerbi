@@ -1,0 +1,481 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 255,
+    "y": 162,
+    "z": 10,
+    "height": 726,
+    "width": 1380,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How often the French high speed trains (TGV) come on time. A train is on time when it reaches its last station less than 5 minutes late on a trip of under 1.5 hours, less than 10 minutes on a trip of 1.5 to 3 hours, and less than 15 minutes on a longer trip. A train left on time when it left its first station less than 1 minute late. The figures of the country and of the six groups (axes) run from January 2015 to September 2026; Ouigo starts in December 2015 and has no figure for April 2020. For a year we show the plain average of its months, not weighted by the number of trains. The figures of the lines start in January 2018. One train can count on several lines, so the lines must not be added up to a figure for the country, and we do not do that. Late is the share of trains that were not on time. The pages Star and Long or late show the lines from October 2025 to September 2026. A cancelled train is not a late train. We left out 73 of 12,907 monthly rows of lines, because no train ran or the numbers do not fit together, most of them in the lockdown of April 2020. The numbers of delays of 15, 30 and 60 minutes are wrong in the source for early 2025, so they are not used. Causes: the source gives the share of each cause for each line and month; we weighted the shares with the number of late trains. In May 2026 the shares jump: tracks and traffic control fall from about 20% to about 5% each and station work rises. This looks like a new way of counting, so the page Causes ends in April 2026. On the map the lines are straight, not the real tracks, and the line to Italy ends in Milan.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Régularité mensuelle TGV globale, par axe and par liaisons (AQST), SNCF Open Data, https://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/, retrieved on 24 December 2026. Licence: Open Database License (ODbL). Positions of the French stations: Gares de voyageurs, SNCF, ODbL. Prepared: names of stations shortened, groups and causes translated, causes weighted, dots along the lines computed. The table in this report is offered under the ODbL too.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(FastTrainsFrance)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "On time = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\")), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Left on time = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[Left_on_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\")), CALCULATE(AVERAGE(FastTrainsFrance[Left_on_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "On time in 2026 = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026)), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026)))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "On time in 2025, same months = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2025), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\")), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2025), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "On time, January to September = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\")), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Left on time in 2026 = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[Left_on_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026)), CALCULATE(AVERAGE(FastTrainsFrance[Left_on_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026)))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Worst month = CALCULATE(MIN(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lines in the last 12 months = CALCULATE(DISTINCTCOUNT(FastTrainsFrance[Line]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\"), KEEPFILTERS(FastTrainsFrance[Period] = \"Last 12 months\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Late on the line = DIVIDE(CALCULATE(SUM(FastTrainsFrance[Late_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\")), CALCULATE(SUM(FastTrainsFrance[Run_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Trains that ran = CALCULATE(SUM(FastTrainsFrance[Run_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Trip in minutes = DIVIDE(CALCULATE(SUM(FastTrainsFrance[Minutes_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\")), CALCULATE(SUM(FastTrainsFrance[Run_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Line\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Late trains by cause = CALCULATE(SUM(FastTrainsFrance[Cause_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Cause\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the cause = DIVIDE(CALCULATE(SUM(FastTrainsFrance[Cause_n]), KEEPFILTERS(FastTrainsFrance[Part] = \"Cause\")), CALCULATE(SUM(FastTrainsFrance[Cause_n]), REMOVEFILTERS(FastTrainsFrance[Cause]), KEEPFILTERS(FastTrainsFrance[Part] = \"Cause\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(FastTrainsFrance[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(FastTrainsFrance[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Late = VAR p = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\")), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"))) RETURN IF(ISBLANK(p), BLANK(), 1 - p)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Late, January to September = VAR p = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\")), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Month_name] <= \"09 Sep\"))) RETURN IF(ISBLANK(p), BLANK(), 1 - p)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Late in 2026 = VAR p = IF(HASONEVALUE(FastTrainsFrance[Axis]) && SELECTEDVALUE(FastTrainsFrance[Axis]) <> \"(all)\", CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Axis\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026)), CALCULATE(AVERAGE(FastTrainsFrance[On_time]), KEEPFILTERS(FastTrainsFrance[Part] = \"Country\"), KEEPFILTERS(FastTrainsFrance[Year_no] = 2026))) RETURN IF(ISBLANK(p), BLANK(), 1 - p)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#0C2340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F5EAD6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#93A9B4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
