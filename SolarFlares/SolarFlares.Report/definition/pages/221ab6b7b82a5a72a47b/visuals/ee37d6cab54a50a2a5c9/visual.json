@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 195,
+    "y": 195,
+    "z": 10,
+    "height": 840,
+    "width": 1665,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every flare of the Sun in the science flare report of the US weather agency NOAA, from 3 January 1995 to 13 December 2026: 82,345 flares, seen by twelve GOES satellites as a jump in the X-ray light of the Sun. The letter is the strength at the peak: A, B, C, M and X, each ten times stronger than the one before; X2 is twice X1. Values differ from old news: NOAA removed an old scaling, so classes before 2017 are about 1.4 times higher than first reported. The flare of 28 October 2003 was X17.2 in the first list and is X24.6 here. Four flares, all of 2001 to 2005, were too strong for the detector, so their true strength is higher. Energy is the X-ray energy per square metre from start to end at the satellite, not all energy of the flare; it is missing for 10,870 flares without an end time. Weak flares are undercounted when the Sun is active, because its steady glow hides them. Positions exist only for a part of the flares and come from telescopes on the ground, from other satellites and since 2017 from the X-ray sensor itself; the page Belts uses flares of class C and higher within 45 degrees of the equator. The number of the active region is missing for 1,161 of the 6,073 M and X flares, among them most of September 2017. Solar cycles start in August 1996, December 2008 and December 2019, the usual dates of the minima. Times are UTC.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GOES XRS L2 flare report, science quality, version 1-0-1, NOAA National Centers for Environmental Information, https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/, retrieved on 24 December 2026; licence in the file: these data may be redistributed and used without restriction. Prepared: class letter split off, solar cycle, quarter and band of 2 degrees added, positions of two sources joined.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Flares = COUNTROWS(SolarFlares)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "X flares = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] = \"X\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M and X flares = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"}))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "B flares = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] = \"B\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M and X flares, cycle 23 = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"}), KEEPFILTERS(SolarFlares[Cycle] = \"Cycle 23\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M and X flares, cycle 24 = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"}), KEEPFILTERS(SolarFlares[Cycle] = \"Cycle 24\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M and X flares, cycle 25 = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"}), KEEPFILTERS(SolarFlares[Cycle] = \"Cycle 25 (so far)\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M and X flares in a month = CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"})) + 0",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Time = AVERAGE(SolarFlares[Year_pos])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strength = MAX(SolarFlares[Strength_x])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Quarter = AVERAGE(SolarFlares[Cell_x])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SolarFlares[Cell_y])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle distance 2010 = CALCULATE(MEDIANX(FILTER(SolarFlares, SolarFlares[Belt] <> \"(none)\"), ABS(SolarFlares[Latitude_deg])), KEEPFILTERS(SolarFlares[Year_no] = 2010))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle distance 2017 = CALCULATE(MEDIANX(FILTER(SolarFlares, SolarFlares[Belt] <> \"(none)\"), ABS(SolarFlares[Latitude_deg])), KEEPFILTERS(SolarFlares[Year_no] = 2017))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Glow before a flare = DIVIDE(MEDIAN(SolarFlares[Quiet_glow]), 0.000001)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most big flares of one region = MAXX(FILTER(VALUES(SolarFlares[Region]), SolarFlares[Region] <> \"(not given)\"), CALCULATE(COUNTROWS(SolarFlares), KEEPFILTERS(SolarFlares[Class] IN {\"M\", \"X\"})))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2C0A4A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1C0433'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
