@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 213,
+    "y": 156,
+    "z": 10,
+    "height": 729,
+    "width": 1668,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All 624,193 bridges on public roads in the USA, with Puerto Rico and the US Virgin Islands, in the National Bridge Inventory as of 20 June 2025. A bridge here is longer than about 6 metres (20 feet); large culverts, which carry water under a road, count as bridges and are nearly a quarter of the list. A bridge with two decks or two separate roadways can be two records, and a bridge between two states can be listed by both. The condition comes from inspectors: it is poor when the deck, the upper part, the supports or the culvert gets 4 or less out of 9. Poor does not mean unsafe: 19,602 bridges in poor condition are open without a limit. Only bridges that still exist are listed, so the old ones are those that lasted, and the list says nothing about how many were built in a decade. The oldest years are what the owners wrote down, and some are guesses. Fifty years or older means built in 1975 or before. The traffic is an average day from counts or estimates of different years, with some clear errors, so it is used only in broad groups. The map has a dot for each square of half a degree in the 48 joined states; squares with fewer than 10 bridges are blue-grey, and bridges without a good position are left out. The state bars show the ten highest and the five lowest shares among areas with at least 500 bridges. The chart of spans shows only suspension and cable-stayed bridges; the names of the giants were added by hand, the figures are those of the inventory, and roadways side by side are shown once.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "National Bridge Inventory, Federal Highway Administration, in the National Transportation Atlas Database of the Bureau of Transportation Statistics, US Department of Transportation, https://services.arcgis.com/xOi1kZaI0eWDREZv/ArcGIS/rest/services/NTAD_National_Bridge_Inventory/FeatureServer, retrieved on 24 December 2026; licence as stated: a work of the United States government, not protected by any US copyrights, available for unrestricted public use. Prepared: codes written out and joined into groups, bridges added up by group and by square.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Table rows = COUNTROWS(BridgesUSA)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bridges = IF(HASONEVALUE(BridgesUSA[Part]), CALCULATE(SUM(BridgesUSA[Bridges_n])), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In poor condition = IF(HASONEVALUE(BridgesUSA[Part]), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Condition] = \"3 Poor\")), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"), KEEPFILTERS(BridgesUSA[Condition] = \"3 Poor\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share in poor condition = DIVIDE(IF(HASONEVALUE(BridgesUSA[Part]), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Condition] = \"3 Poor\")), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"), KEEPFILTERS(BridgesUSA[Condition] = \"3 Poor\"))), IF(HASONEVALUE(BridgesUSA[Part]), CALCULATE(SUM(BridgesUSA[Bridges_n])), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"))))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "50 years or older = DIVIDE(CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"), KEEPFILTERS(BridgesUSA[Age] = \"50 years or older\")), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Closed to traffic = CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Use\"), KEEPFILTERS(BridgesUSA[Status] = \"Closed\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longest span (m) = MAX(BridgesUSA[Metres_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Length (m) = MAX(BridgesUSA[Metres_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Year built = MIN(BridgesUSA[Year_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(BridgesUSA[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(BridgesUSA[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Trusses in poor condition = DIVIDE(CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"), KEEPFILTERS(BridgesUSA[Design] = \"Truss\"), KEEPFILTERS(BridgesUSA[Condition] = \"3 Poor\")), CALCULATE(SUM(BridgesUSA[Bridges_n]), KEEPFILTERS(BridgesUSA[Part] = \"Build\"), KEEPFILTERS(BridgesUSA[Design] = \"Truss\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longest bridge (km) = CALCULATE(MAX(BridgesUSA[Metres_n]), KEEPFILTERS(BridgesUSA[Record_list] = \"Longest bridge\")) / 1000",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2529"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF6DF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFF6DF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
