@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 60,
+    "y": 225,
+    "z": 10,
+    "height": 795,
+    "width": 1560,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How people use the London Underground: 1,587,169,741 rides in 2025. A ride is one boarding of a line, so a trip with a change counts twice, and all of these numbers are estimates of Transport for London, made from tickets and gates. The Circle line and the Hammersmith & City line are counted together. The years of the lines are financial years as the source gives them. The day is a typical day in autumn 2025 without strikes, big events or closures, so it is busier than the average of the year; it starts at 5:00, and the chart leaves out the hours after midnight. People at a station are entries and exits added up over the year; people who only change trains are not in them. Stations that share their gates with the Elizabeth line, such as Farringdon, or with the railway can include passengers of those trains. Kensington (Olympia) has no count for 2025. Home or work: from 7:00 to 10:00, Tuesday to Thursday, blue stations have over 60% of their people going in, red ones under 40%, yellow ones are between. The Squeeze divides the people on a stretch of track in an hour by the trains planned in that hour. It is an average, single trains are fuller or emptier. The highest value is 635, from Euston to Warren Street between 8:00 and 9:00.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Powered by TfL Open Data. NUMBAT 2025, annualised boarders 2016 to 2025 and Annual Station Counts 2017 to 2025, https://crowding.data.tfl.gov.uk, positions of stations from https://api.tfl.gov.uk, retrieved on 24 December 2026. Licence: TfL Transport Data Service terms, based on version 2.0 of the Open Government Licence, https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]. This report is not made or endorsed by TfL. Prepared: names of stations shortened, quarter hours added up, stations grouped by the morning, people divided by trains.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(TubeLondon)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rides = CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Line and year\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People entering = CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Entries by quarter hour\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People in the busiest 15 minutes = MAXX(CALCULATETABLE(VALUES(TubeLondon[Quarter]), KEEPFILTERS(TubeLondon[Part] = \"Entries by quarter hour\")), CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Entries by quarter hour\"), TubeLondon[Day_type] = \"2 Tuesday to Thursday\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People in a year = CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Station\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Waterloo, average day = DIVIDE(CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Station\"), TubeLondon[Station] = \"Waterloo\"), 365)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Roding Valley, whole year = CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Station\"), TubeLondon[Station] = \"Roding Valley\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 2019 = DIVIDE(CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Station and year\"), TubeLondon[Year_no] = 2025), CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Station and year\"), TubeLondon[Year_no] = 2019)) - 1",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rides in 2025 = CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Line and year\"), TubeLondon[Year_no] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Victoria line, people on a train = DIVIDE(CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Stretch and hour\"), KEEPFILTERS(TubeLondon[Line_name] = \"Victoria\"), KEEPFILTERS(TubeLondon[Way] = \"SB\")), CALCULATE(SUM(TubeLondon[Trains]), KEEPFILTERS(TubeLondon[Part] = \"Stretch and hour\"), KEEPFILTERS(TubeLondon[Line_name] = \"Victoria\"), KEEPFILTERS(TubeLondon[Way] = \"SB\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People on a train = DIVIDE(CALCULATE(SUM(TubeLondon[People]), KEEPFILTERS(TubeLondon[Part] = \"Stretch and hour\")), CALCULATE(SUM(TubeLondon[Trains]), KEEPFILTERS(TubeLondon[Part] = \"Stretch and hour\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(TubeLondon[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(TubeLondon[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#14203F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FBF5E6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4EAD2'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
