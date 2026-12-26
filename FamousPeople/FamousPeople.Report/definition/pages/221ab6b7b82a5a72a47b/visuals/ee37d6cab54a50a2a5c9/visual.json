@@ -1,0 +1,361 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 378,
+    "y": 183,
+    "z": 10,
+    "height": 849,
+    "width": 1485,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The dead among the famous people of Pantheon, edition 2025: 56,208 persons. Pantheon collects people who have pages in many language editions of Wikipedia; half of the persons here have 22 or more. So the list shows whom Wikipedia remembers, and Wikipedia is written mostly in rich countries and in our time. It is no measure of merit. The column Languages counts the language editions with a page. Only people whom Pantheon marks as dead are here, plus 7 persons born before 1900 whom it marks as living by mistake; 455 persons without a year of death who were born after 1900, or whose birth is not known, are left out because they could be alive. Few people born after 1950 are here, as most of them live. Early dates are rough and some persons of the old scriptures are legends; a few dates and professions in the source are plainly wrong. Each person has one profession, given by Pantheon; the five fields were joined by the author. Companion is the label of Pantheon for people known mainly as the partner or relative of somebody else. Gender comes from the source, which knows only women and men here; 10 persons have none. A century begins with the year 0, so the column 1800 holds births from 1800 to 1899. Birthplaces are known for 51,287 persons; countries are those of today and continents were found from the position. The page Cradle and grave uses 38,368 persons who died in 1800 or later with both places known, and takes the names of cities as they stand: Hollywood, Beverly Hills, Brooklyn or a district of London count on their own, only Constantinople was joined with Istanbul. The masthead is invented for this report.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pantheon by Datawheel, 2025 Person Dataset, https://pantheon.world/data/datasets, retrieved on 24 December 2026, Creative Commons Attribution-ShareAlike 4.0; the prepared data of this report are under the same licence. Continents: Natural Earth 1:50m, naturalearthdata.com, public domain. Prepared: the dead selected, professions joined into five fields, periods, continents, births and deaths by city and dots of the map calculated.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(FamousPeople)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lives = CALCULATE(COUNTROWS(FamousPeople), KEEPFILTERS(FamousPeople[Part] = \"A life\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Languages = CALCULATE(MAX(FamousPeople[Languages_n]), KEEPFILTERS(FamousPeople[Part] = \"A life\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Born there = CALCULATE(SUM(FamousPeople[Born_n]), KEEPFILTERS(FamousPeople[Part] = \"City\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Died there = CALCULATE(SUM(FamousPeople[Died_n]), KEEPFILTERS(FamousPeople[Part] = \"City\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of women = DIVIDE(CALCULATE(COUNTROWS(FamousPeople), KEEPFILTERS(FamousPeople[Part] = \"A life\"), KEEPFILTERS(FamousPeople[Gender] = \"Woman\")), CALCULATE(COUNTROWS(FamousPeople), KEEPFILTERS(FamousPeople[Part] = \"A life\"), KEEPFILTERS(FamousPeople[Gender] <> \"Not given\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Born in Europe = DIVIDE(CALCULATE(COUNTROWS(FamousPeople), KEEPFILTERS(FamousPeople[Part] = \"A life\"), KEEPFILTERS(FamousPeople[Continent] = \"Europe\")), CALCULATE(COUNTROWS(FamousPeople), KEEPFILTERS(FamousPeople[Part] = \"A life\"), KEEPFILTERS(FamousPeople[Continent] <> \"Not given\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(FamousPeople[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(FamousPeople[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#1A1815"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6F1E6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EFE9DB'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
