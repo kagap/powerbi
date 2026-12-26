@@ -1,0 +1,456 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Stadiums that hold 40,000 people or more, as they stand in Wikipedia's lists of stadiums by capacity: 608 stadiums in 98 countries. Such lists are written by volunteers. They can be out of date or miss a stadium, and capacities differ: for one match or another, with or without standing places, before or after a rebuild. If lists disagree, the general list of stadiums comes first. One stadium with several names or spellings was joined into one row, partly by rules and partly by hand; a few doubles or wrong joins may remain. The main sport is the first sport that the lists name; many stadiums have more than one, and 31 have none given. The page Sports also uses smaller venues from the lists of each sport for its chart of the 20 biggest, where a venue counts in every sport that is named for it. Smaller venues are not complete, so they are not counted anywhere else. Race tracks are shown only for comparison; their numbers may include places to stand. The map puts each stadium in the middle of its town, not at its true spot; stadiums of one town are moved apart, and five have no position. The page Small towns divides the capacity by the people of the place that the list names. This place can be a small village or suburb inside a big city area, so a high number does not mean an empty stadium. Districts of cities are left out where they could be seen. The list of closed stadiums names 244, of any size, and is far from complete. Of the 247 plans, 107 give no opening year, and many plans never become a building.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Wikipedia (en.wikipedia.org), 18 lists of stadiums by capacity, among them https://en.wikipedia.org/wiki/List_of_stadiums_by_capacity, by the Wikipedia contributors, licence CC BY-SA 4.0; this data keeps that licence. Towns, positions and populations: GeoNames, https://www.geonames.org, licence CC BY 4.0. Both retrieved on 24 December 2026. Prepared: tables read from the text of the pages, names of one stadium joined, countries and sports put under one name, towns matched with GeoNames, bands of size added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(Stadiums)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Big stadiums = CALCULATE(COUNTROWS(Stadiums), KEEPFILTERS(Stadiums[Part] = \"In use\"), KEEPFILTERS(Stadiums[Big] = 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(Stadiums[Country]), KEEPFILTERS(Stadiums[Part] = \"In use\"), KEEPFILTERS(Stadiums[Big] = 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places for people = CALCULATE(SUM(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"In use\"), KEEPFILTERS(Stadiums[Big] = 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Holding 100,000 or more = CALCULATE(COUNTROWS(Stadiums), KEEPFILTERS(Stadiums[Part] = \"In use\"), KEEPFILTERS(Stadiums[Capacity] >= 100000))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average capacity = CALCULATE(AVERAGE(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"In use\"), KEEPFILTERS(Stadiums[Big] = 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Capacity of the stadium = CALCULATE(MAX(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"In use\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Race track capacity = CALCULATE(MAX(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"Race track\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average of the 20 biggest = CALCULATE(AVERAGE(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"Sport\"), KEEPFILTERS(Stadiums[Sport_rank] <= 20), KEEPFILTERS(Stadiums[Sport_rank] > 0))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People living there = CALCULATE(MAX(Stadiums[Population]), KEEPFILTERS(Stadiums[Part] = \"In use\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places per inhabitant = CALCULATE(MAX(Stadiums[Town_ratio]), KEEPFILTERS(Stadiums[Part] = \"In use\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Closed stadiums = CALCULATE(COUNTROWS(Stadiums), KEEPFILTERS(Stadiums[Part] = \"Closed\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Capacity then = CALCULATE(MAX(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"Closed\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Closed in = CALCULATE(MAX(Stadiums[Year_no]), KEEPFILTERS(Stadiums[Part] = \"Closed\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Planned stadiums = CALCULATE(COUNTROWS(Stadiums), KEEPFILTERS(Stadiums[Part] = \"Planned\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Planned capacity = CALCULATE(MAX(Stadiums[Capacity]), KEEPFILTERS(Stadiums[Part] = \"Planned\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Planned opening = CALCULATE(MAX(Stadiums[Year_no]), KEEPFILTERS(Stadiums[Part] = \"Planned\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(Stadiums[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(Stadiums[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F4F7FF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#17224A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2F3E78'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
