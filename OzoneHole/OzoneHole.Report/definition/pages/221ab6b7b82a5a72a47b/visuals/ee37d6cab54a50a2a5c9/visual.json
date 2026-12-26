@@ -1,0 +1,478 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The ozone layer over the south of the Earth, measured by satellites on 16,574 days from 1 January 1979 to 21 December 2026. The hole is the area south of 40 degrees south where the ozone column is under 220 Dobson units; 100 units would be a layer of pure ozone one millimetre thick. NASA has no data for the spring of 1995, and few days for 1993 and 1994, so their counts of days are too low. Gaps in the pictures of the satellites are filled for the area, never for the lowest value. The average size is the mean of the days from 7 September to 13 October. In the calendar every dot is three days. The hole grew until about 2000 and has not grown since, but it changes a lot with the weather: 2002 and 2019 were small because warm air broke the hole early, and 2026 had the largest average since 2015. The average size was 22.5 million km² in 1996 to 2005 and 20.2 in 2016 to 2025, but the large hole of 2026 shows that this is not yet a sure recovery. The lowest value of a spring is taken from September to December. The satellites measure only in sunlight, so in the dark months the values of the two polar zones lean towards the lower latitudes. Chlorine and bromine reach the ozone layer years after they leave the ground: the index of NOAA, 100 at its peak in 2001 and 2002, was 71.6 in 2024, its latest year here. Bromine counts more in it than chlorine because it destroys more ozone. CFC-113 ends in 2025, and the values of 2026 are averages of January to June. All numbers can be revised by NASA and NOAA.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NASA Ozone Watch, NASA Goddard Space Flight Center, https://ozonewatch.gsfc.nasa.gov, text files of the page Meteorology (hole area, minimum ozone, ozone by latitude; satellites TOMS, OMI and OMPS); NASA says that its content is generally not subject to copyright in the United States and asks to be named as the source. NOAA Global Monitoring Laboratory, https://gml.noaa.gov: Dutton, G. S. et al. (2026), combined CFC-11 (https://doi.org/10.15138/BVQ6-2S69), CFC-12 and CFC-113 data, version of June 2026, and the table of the Ozone Depleting Gas Index 2024, https://gml.noaa.gov/odgi/; made freely available to the public. All retrieved on 24 December 2026. Prepared: averages by season, decade and zone, days counted.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(OzoneHole)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Largest day (million km²) = CALCULATE(MAX(OzoneHole[Area_mkm2]), KEEPFILTERS(OzoneHole[Part] = \"Day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lowest ozone (DU) = CALCULATE(MIN(OzoneHole[Lowest_DU]), KEEPFILTERS(OzoneHole[Part] = \"Day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Largest day of 2026 = CALCULATE(MAX(OzoneHole[Area_mkm2]), KEEPFILTERS(OzoneHole[Part] = \"Day\"), KEEPFILTERS(OzoneHole[Year_no] = 2026))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Days over 20 in 2026 = CALCULATE(SUM(OzoneHole[Days20]), KEEPFILTERS(OzoneHole[Part] = \"Year\"), KEEPFILTERS(OzoneHole[Year_no] = 2026))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Gas index 2024 (peak: 100) = CALCULATE(SUM(OzoneHole[Odgi]), KEEPFILTERS(OzoneHole[Part] = \"Index\"), KEEPFILTERS(OzoneHole[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Month of the year = AVERAGE(OzoneHole[Month_pos])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Calendar year = AVERAGE(OzoneHole[Year_no])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Largest day = CALCULATE(MAX(OzoneHole[Largest]), KEEPFILTERS(OzoneHole[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average size = CALCULATE(AVERAGE(OzoneHole[Season_mean]), KEEPFILTERS(OzoneHole[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Days over 20 = CALCULATE(SUM(OzoneHole[Days20]), KEEPFILTERS(OzoneHole[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Days over 10 = CALCULATE(SUM(OzoneHole[Days10]), KEEPFILTERS(OzoneHole[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Thinnest ozone = CALCULATE(MIN(OzoneHole[Thinnest]), KEEPFILTERS(OzoneHole[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average ozone (DU) = CALCULATE(AVERAGE(OzoneHole[Ozone_DU]), KEEPFILTERS(OzoneHole[Part] = \"Zone\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "October ozone (DU) = CALCULATE(AVERAGE(OzoneHole[Ozone_DU]), KEEPFILTERS(OzoneHole[Part] = \"Zone\"), KEEPFILTERS(OzoneHole[Month_name] = \"10 Oct\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Size (million km²) = CALCULATE(AVERAGE(OzoneHole[Area_mkm2]), KEEPFILTERS(OzoneHole[Part] = \"Curve\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lowest ozone in the season (DU) = CALCULATE(AVERAGE(OzoneHole[Lowest_DU]), KEEPFILTERS(OzoneHole[Part] = \"Curve\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In the air (ppt) = CALCULATE(AVERAGE(OzoneHole[Ppt]), KEEPFILTERS(OzoneHole[Part] = \"Air\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Chlorine and bromine (ppt) = CALCULATE(SUM(OzoneHole[Halogen_ppt]), KEEPFILTERS(OzoneHole[Part] = \"Halogen\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 1994 = DIVIDE(CALCULATE(SUM(OzoneHole[Halogen_ppt]), KEEPFILTERS(OzoneHole[Part] = \"Halogen\"), OzoneHole[Year_no] = 2024), CALCULATE(SUM(OzoneHole[Halogen_ppt]), KEEPFILTERS(OzoneHole[Part] = \"Halogen\"), OzoneHole[Year_no] = 1994)) - 1",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ozone-depleting gas index = CALCULATE(AVERAGE(OzoneHole[Odgi]), KEEPFILTERS(OzoneHole[Part] = \"Index\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1B1B4B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1D9A6'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
