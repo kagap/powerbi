@@ -1,0 +1,469 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 84,
+    "y": 180,
+    "z": 10,
+    "height": 840,
+    "width": 1605,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Litter that people counted on beaches of the North-East Atlantic, from Greenland to Madeira, in the monitoring of OSPAR. A survey is one walk over a fixed stretch of 100 metres, several times a year on most beaches. The table holds 4,768 surveys from 2010 to October 2023; the pages use the 2,825 surveys of 201 beaches from 2018 to 2023, unless a title says otherwise. The typical beach is the median, the middle survey: 218 pieces. The European threshold for a coast in good state is 20 pieces; about 95 of 100 surveys found more. The threshold is meant for the median of a whole coast, not for one survey. The percentages on the first page say in how many surveys a thing turned up at least once. Shopping bags, bottles and so on follow the list of OSPAR, so some kinds are mixed: cutlery includes trays and straws, and toys include party poppers. Edsvik in Sweden is a special case. Its counts reach 216,271 pieces, but they are estimates: notes from 2016 to 2020 say that small pieces were counted in strips of 1 to 10 metres and multiplied. No note explains the count of 2022. The page Top finds leaves Edsvik out, because it holds 34% of all pieces since 2018. The page Sticks follows the 92 beaches that were surveyed in each year from 2018 to 2023. Many kinds of litter fell in 2021, not only the banned ones, so the ban is not proven as the cause. Beaches are chosen by the countries and are not a random sample; people and methods differ, so countries are compared with care. Wax, oil and remarks are left out. The map leaves out 34 beaches in Greenland, Svalbard, the Azores and Madeira.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "OSPAR Commission, Marine Litter Beach Monitoring, 100 metre surveys 2015 to 2023 and the snapshot of 16 February 2016 for earlier years, ODIMS, https://odims.ospar.org, retrieved on 24 December 2026. Licence: Creative Commons Zero (CC0), as the data policy of ODIMS says. EU threshold as given in the OSPAR file on the Quality Status Report 2023. Map: Natural Earth 1:50m, public domain. Prepared: yearly files put together, repeated surveys removed, kinds that were later split in two joined again, kinds named in plain words, positions of beaches turned into a map.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows of data = COUNTROWS(BeachLitter)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pieces on a typical 100 metres = CALCULATE(MEDIAN(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Survey\"), KEEPFILTERS(BeachLitter[Year_no] >= 2018))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Caps and lids: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Caps and lids\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Caps and lids\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Crisp and sweet packets, lolly sticks: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Crisp and sweet packets, lolly sticks\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Crisp and sweet packets, lolly sticks\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Drink bottles: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Drink bottles\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Drink bottles\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cutlery, trays and straws: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Cutlery, trays and straws\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Cutlery, trays and straws\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shotgun cartridges: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Shotgun cartridges\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Shotgun cartridges\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cotton bud sticks: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Cotton bud sticks\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Cotton bud sticks\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Toys and party poppers: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Toys and party poppers\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Toys and party poppers\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Plastic shoes and sandals: found = DIVIDE(CALCULATE(SUM(BeachLitter[Found_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Plastic shoes and sandals\"), CALCULATE(SUM(BeachLitter[Surveys_n]), BeachLitter[Part] = \"Item\", BeachLitter[Item] = \"Plastic shoes and sandals\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the pieces = DIVIDE(CALCULATE(SUM(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Item\"), KEEPFILTERS(BeachLitter[Place] = \"Other beaches\")), CALCULATE(SUM(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Item\"), KEEPFILTERS(BeachLitter[Place] = \"Other beaches\"), REMOVEFILTERS(BeachLitter[Item])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Plastic share = DIVIDE(CALCULATE(SUM(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Item\"), KEEPFILTERS(BeachLitter[Place] = \"Other beaches\"), BeachLitter[Material] = \"Plastic\"), CALCULATE(SUM(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Item\"), KEEPFILTERS(BeachLitter[Place] = \"Other beaches\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Edsvik in April 2022 = CALCULATE(MAX(BeachLitter[Pieces]), BeachLitter[Part] = \"Survey\", BeachLitter[Beach] = \"Edsvik\", BeachLitter[Year_no] = 2022)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Largest survey of the year = CALCULATE(MAX(BeachLitter[Pieces]), KEEPFILTERS(BeachLitter[Part] = \"Survey\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pieces on the same beaches = CALCULATE(SUM(BeachLitter[Per_100m]), KEEPFILTERS(BeachLitter[Part] = \"Same beaches\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cotton bud sticks, change = DIVIDE(CALCULATE(SUM(BeachLitter[Per_100m]), BeachLitter[Part] = \"Same beaches\", BeachLitter[Item] = \"Cotton bud sticks\", BeachLitter[Year_no] = 2023), CALCULATE(SUM(BeachLitter[Per_100m]), BeachLitter[Part] = \"Same beaches\", BeachLitter[Item] = \"Cotton bud sticks\", BeachLitter[Year_no] = 2018)) - 1",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map x = AVERAGE(BeachLitter[Map_e])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map y = AVERAGE(BeachLitter[Map_n])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#22303C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFBF1'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFBF1'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
