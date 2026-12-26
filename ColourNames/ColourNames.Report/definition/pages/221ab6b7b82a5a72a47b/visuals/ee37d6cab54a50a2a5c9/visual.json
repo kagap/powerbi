@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 54,
+    "y": 192,
+    "z": 10,
+    "height": 840,
+    "width": 1575,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "In 2010 the web comic xkcd showed people random screen colours and asked them to type a name. The report uses 3,251,447 answers by 139,687 people. 5,353 people with a high spam score in the data were left out: most of what they typed was not a colour. The text was free, so only names on the cleaned list of the author of the survey are shown, and only if at least 100 people gave them: 860 names. Rude names on that list were removed. The other answers count in the totals but are not shown; they are 11.9% of all. Gray counts as grey, blue-green as blue green, and common misspellings were joined with the word that was meant. Every colour of the screen was equally likely, so a common name is a name for many colours, not a favourite one. For the agreement, the colours were cut into 4,096 small cubes; the best agreement of a name is its share of all answers in the cube where it is strongest, among names given by at least 2,000 people. The maps show strong colours only, with a saturation of 50% or more. A family is the last plain colour word in a name; names without one, such as teal, go to the plain word most used for the same colours. Bars are painted with the colour that the survey found for the name. The survey asked about the Y chromosome and colour blindness; people answered for themselves and some did not answer. The people were readers of a comic, mostly English speakers, on their own screens, so they do not stand for everybody. The spelling charts count the most common wrong forms only, and some of them are words of other languages.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "xkcd Color Survey by Randall Munroe, 2010: raw answers https://xkcd.com/color/colorsurvey.tar.gz, posted by the author for anyone who wants to analyse the results further (https://blog.xkcd.com/2010/05/03/color-survey-results/); no licence is named for this file. List of names and colours https://xkcd.com/color/rgb.txt, licence CC0 1.0. Retrieved on 23 December 2026. Prepared: names cleaned and joined, families, hue, lightness and agreement calculated, only totals kept.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(ColourNames)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers = CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Everything\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People = CALCULATE(SUM(ColourNames[People_n]), KEEPFILTERS(ColourNames[Part] = \"Everything\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Names in the report = CALCULATE(COUNTROWS(ColourNames), KEEPFILTERS(ColourNames[Part] = \"Name\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers with a name = CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Name\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the five top names = DIVIDE(CALCULATE(SUM(ColourNames[Answers_n]), ColourNames[Part] = \"Name\", ColourNames[Name] IN {\"green\", \"blue\", \"purple\", \"pink\", \"brown\"}), CALCULATE(SUM(ColourNames[Answers_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] = \"Everything\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers in plain words = DIVIDE(CALCULATE(SUM(ColourNames[Answers_n]), ColourNames[Part] = \"Name\", ColourNames[Name] IN {\"green\", \"blue\", \"purple\", \"pink\", \"brown\", \"red\", \"orange\", \"yellow\", \"grey\", \"black\", \"white\"}), CALCULATE(SUM(ColourNames[Answers_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] = \"Everything\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hue (degrees) = AVERAGE(ColourNames[Hue])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lightness (%) = AVERAGE(ColourNames[Light])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers with the pair = CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Modifier\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers at the hue = CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Slice\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of rare names = DIVIDE(CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Slice\"), KEEPFILTERS(ColourNames[Slice_name] = \"other names\")), CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Slice\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Best agreement = CALCULATE(MAX(ColourNames[Peak_share]), KEEPFILTERS(ColourNames[Part] = \"Name\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Use without a Y chromosome = DIVIDE(DIVIDE(CALCULATE(SUM(ColourNames[No_n]), KEEPFILTERS(ColourNames[Part] = \"Name\")), CALCULATE(SUM(ColourNames[No_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] IN {\"Name\", \"Other answer\"})), DIVIDE(CALCULATE(SUM(ColourNames[Yes_n]), KEEPFILTERS(ColourNames[Part] = \"Name\")), CALCULATE(SUM(ColourNames[Yes_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] IN {\"Name\", \"Other answer\"})))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Use with a Y chromosome = DIVIDE(DIVIDE(CALCULATE(SUM(ColourNames[Yes_n]), KEEPFILTERS(ColourNames[Part] = \"Name\")), CALCULATE(SUM(ColourNames[Yes_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] IN {\"Name\", \"Other answer\"})), DIVIDE(CALCULATE(SUM(ColourNames[No_n]), KEEPFILTERS(ColourNames[Part] = \"Name\")), CALCULATE(SUM(ColourNames[No_n]), REMOVEFILTERS(ColourNames), ColourNames[Part] IN {\"Name\", \"Other answer\"})))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answers by spelling = CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] IN {\"Spelling\", \"Fuchsia\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In the leading family = DIVIDE(CALCULATE(SUM(ColourNames[Hits_n]), KEEPFILTERS(ColourNames[Part] = \"Group\")), CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Group\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Plain words = DIVIDE(CALCULATE(SUM(ColourNames[Plain_n]), KEEPFILTERS(ColourNames[Part] = \"Group\")), CALCULATE(SUM(ColourNames[Answers_n]), KEEPFILTERS(ColourNames[Part] = \"Group\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#1D1D1F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7F7F5'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
