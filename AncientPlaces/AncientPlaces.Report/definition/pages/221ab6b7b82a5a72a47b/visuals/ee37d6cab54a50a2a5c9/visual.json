@@ -1,0 +1,373 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 84,
+    "y": 192,
+    "z": 10,
+    "height": 822,
+    "width": 1614,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every place in Pleiades, an open gazetteer of the ancient world kept by historians: 42,573 entries on 24 December 2026. A place can be a town, a villa, a river, a people or a single building, so the entries are not equal in size. The list grew out of an atlas of the Greek and Roman world, so the lands around the Mediterranean are dense and India, Arabia and Africa south of the Sahara are thin: an empty part of the map means that few places are in the list, not that nobody lived there. The ages: an entry has an earliest and a latest year, mostly the borders of a period (750, 550, 330 and 30 BC, AD 300 and 640). The page Ages counts the places whose earliest and latest year enclose the year, also when there is a gap between them; 2,787 places have no date and are left out there. A place that begins in 30 BC may in truth be a little older or younger. The map shows 30,165 dated places that begin before AD 640 between 11 degrees west and 62 degrees east; a few places in the Sahara under the title plate are left out. A stone takes the age that is most common among its places. Kinds: 65 types of Pleiades were joined into 20 kinds; a place with several types counts in each kind, and 9,717 places have no kind here, most of them because their type is not known. Lost places are the 7,606 entries without any position. Countries are the countries of today on the map of Natural Earth and say nothing about ancient borders; a place in the sea takes the nearest land within half a degree.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pleiades, a gazetteer of past places, Ancient World Mapping Center and Institute for the Study of the Ancient World, https://pleiades.stoa.org/downloads, daily export of 24 December 2026, retrieved on 24 December 2026, Creative Commons Attribution 3.0. Countries and coast: Natural Earth 1:50m, naturalearthdata.com, public domain. Prepared: 65 types joined into 20 kinds, the country of today found from the position, map squares and places in use by year counted.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(AncientPlaces)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places = CALCULATE(COUNTROWS(AncientPlaces), KEEPFILTERS(AncientPlaces[Part] = \"A place\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lost places = CALCULATE(COUNTROWS(AncientPlaces), KEEPFILTERS(AncientPlaces[Part] = \"A place\"), KEEPFILTERS(AncientPlaces[Known] = \"Place lost\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places of the kind = CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Kind\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all places of the kind = DIVIDE(CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Kind\")), CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Kind\"), REMOVEFILTERS(AncientPlaces[Country])))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share lost = DIVIDE(CALCULATE(SUM(AncientPlaces[Lost_n]), KEEPFILTERS(AncientPlaces[Part] = \"Kind\")), CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Kind\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places in use = CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "In use around AD 110 = CALCULATE(SUM(AncientPlaces[Places_n]), KEEPFILTERS(AncientPlaces[Part] = \"Year\"), KEEPFILTERS(AncientPlaces[Year_no] = 110))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(AncientPlaces[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(AncientPlaces[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#2A2522"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6EEDC'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EFE4CB'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
