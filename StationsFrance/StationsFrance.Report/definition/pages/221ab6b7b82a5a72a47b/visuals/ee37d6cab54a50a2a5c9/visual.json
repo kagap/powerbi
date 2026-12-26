@@ -1,0 +1,481 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every railway station of SNCF Gares & Connexions with trains for passengers, and how many people used it. A passenger here is one boarding or one arrival: a person who travels there and back counts four times, and since 2025 a change of trains counts twice. The map, Giants and Quiet stops use 2025: 2,998 stations. The page Ten years uses the older series, 2015 to 2024. SNCF changed its sources and its method in 2025 and says that the two must not be compared, so we never put them in one chart. In the older series tickets sold by other companies are missing, some places changed how they count, and a few stations opened or got new lines, so a big growth is not always more travellers. In the Paris region the numbers are estimates from counts made every few years. The metro of Paris (RATP) is not included, also not its part of the RER. Non-travellers in the stations are left out. A station with no passengers in 2025 can be closed or have no trains. Passengers a day are the passengers of the year divided by 365. Cleaning: SNCF and its cleaning firms check floors, windows, signs and platforms; a check failed when the spot was not clean enough. SNCF wants at least 90% good checks. These are the checks of the company itself, not opinions of travellers, and not every station is checked in every month; 2021 to November 2026. Big stations are those with more than 3 million passengers in 2025. Regions come from the postcode; Monaco is with Provence and Riviera. One tiny stop has no position and is not on the map.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fréquentation en gares (2025), Fréquentation en gares 2015 - 2024 [Archive], Contrôles de propreté en gare, Gares de voyageurs and Liste des gares, SNCF Open Data, https://ressources.data.sncf.com/explore/dataset/frequentation-gares/, retrieved on 24 December 2026. Licence: Open Database License (ODbL). Prepared: regions from postcodes, kinds of stations translated, stations put into bands by passengers a day, position of Monaco put in by hand. The table in this report is offered under the ODbL too.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(StationsFrance)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers in 2025 = CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Station\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stations = CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the ten busiest = DIVIDE(CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Station\"), KEEPFILTERS(StationsFrance[Top] = \"Ten busiest\")), CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Station\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stations with under 10 a day = CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\"), KEEPFILTERS(StationsFrance[Size_band] IN {\"2 Under 10 a day\"}))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Stations without passengers = CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\"), KEEPFILTERS(StationsFrance[Size_band] IN {\"1 None\"}))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share under 10 a day = DIVIDE(CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\"), KEEPFILTERS(StationsFrance[Size_band] IN {\"1 None\", \"2 Under 10 a day\"})), CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers per station = DIVIDE(CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Station\")), CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all stations = DIVIDE(CALCULATE(COUNTROWS(StationsFrance), KEEPFILTERS(StationsFrance[Part] = \"Station\")), CALCULATE(COUNTROWS(StationsFrance), REMOVEFILTERS(StationsFrance[Size_band]), KEEPFILTERS(StationsFrance[Part] = \"Station\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all passengers = DIVIDE(CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Station\")), CALCULATE(SUM(StationsFrance[Passengers_n]), REMOVEFILTERS(StationsFrance[Size_band]), KEEPFILTERS(StationsFrance[Part] = \"Station\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers by year = CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers in 2019 = CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\"), KEEPFILTERS(StationsFrance[Year_no] = 2019))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers in 2024 = CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\"), KEEPFILTERS(StationsFrance[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 2019 = DIVIDE(CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\"), KEEPFILTERS(StationsFrance[Year_no] = 2024)), CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\"), KEEPFILTERS(StationsFrance[Year_no] = 2019))) - 1",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Against 2019 = DIVIDE(CALCULATE(SUM(StationsFrance[Passengers_n]), KEEPFILTERS(StationsFrance[Part] = \"Year\")), CALCULATE(SUM(StationsFrance[Passengers_n]), REMOVEFILTERS(StationsFrance[Year_no]), StationsFrance[Year_no] = 2019, KEEPFILTERS(StationsFrance[Part] = \"Year\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Checks failed = DIVIDE(CALCULATE(SUM(StationsFrance[Failed_n]), KEEPFILTERS(StationsFrance[Part] = \"Cleaning\")), CALCULATE(SUM(StationsFrance[Checks_n]), KEEPFILTERS(StationsFrance[Part] = \"Cleaning\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Checks failed since 2025 = DIVIDE(CALCULATE(SUM(StationsFrance[Failed_n]), KEEPFILTERS(StationsFrance[Part] = \"Cleaning\"), KEEPFILTERS(StationsFrance[Year_no] >= 2025)), CALCULATE(SUM(StationsFrance[Checks_n]), KEEPFILTERS(StationsFrance[Part] = \"Cleaning\"), KEEPFILTERS(StationsFrance[Year_no] >= 2025)))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(StationsFrance[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(StationsFrance[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#3B2318"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E5CFA9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
