@@ -1,0 +1,357 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 72,
+    "y": 144,
+    "z": 10,
+    "height": 795,
+    "width": 1776,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Counts of six species of penguins at breeding places south of 60 degrees south: 4,768 records of counts from the season of 1892 to February 2022 (160 of them found no birds, 18 have no number), collected from papers, reports and expeditions by the Antarctic Penguin Biogeography Project. There are 716 places where penguins were found at least once, and 906 colonies, when each species at a place counts as one. Nests, chicks and adult birds are three different counts and are never added together here. Nests of different years are not added either, so there is no total for the continent. A nest stands for a breeding pair. A season runs over the new year and carries the year in which it began: a count of January 2015 belongs to 2014. For 1,386 counts only the year is known, and it is used as given, so it can be one season off. If a colony was counted more than once in a season, the most exact count is used, and the median if several are equally exact. The pages Two coasts and Swap use only nests. A watched colony has 8 counted seasons or more over at least 15 years, and 100 nests or more at the start or the end; counts of the roughest class are left out of Two coasts. The change compares the average of the last three counted seasons with the first three, and these years differ between colonies. There are 91 watched colonies. All but two lie on the Peninsula, on its islands or in the Ross Sea, so they do not speak for all colonies: the huge Adélie colonies on Heroina Island and Beagle Island, for example, were counted too seldom. The newest seasons have few counts. The word for exactness classes 1 and 5 follows the source, the words for 2 to 4 are ours. The dots of the coast only help to find the way. The change of a colony does not say why it changed. The small drawn penguins and the numbers cut from ice stand for the whole data and do not move with a filter.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Che-Castaldo, Humphries, Lynch and Van de Putte (2023), Antarctic Penguin Biogeography Project: Database of abundance and distribution for the Adélie, chinstrap, gentoo, emperor, macaroni, and king penguin south of 60 S, version 2.3, SCAR-AntOBIS, https://doi.org/10.48361/zftxkr, found through GBIF.org, retrieved on 23 December 2026, licence CC BY 4.0. Coast: Natural Earth, public domain. Prepared: seasons, one number for a colony and season, trends, areas and positions around the pole.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Table rows = COUNTROWS(PenguinsAntarctica)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Places with penguins = CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Site\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Counts = CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"All counts\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Colonies = CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Colony\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Nests in the season = IF(CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Series\")) = 1, CALCULATE(MAX(PenguinsAntarctica[Nests_n]), KEEPFILTERS(PenguinsAntarctica[Part] = \"Series\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latest nests = IF(CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Latest\")) = 1, CALCULATE(MAX(PenguinsAntarctica[Latest_n]), KEEPFILTERS(PenguinsAntarctica[Part] = \"Latest\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Watched colonies = CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Trend\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change of nests = IF(CALCULATE(COUNTROWS(PenguinsAntarctica), KEEPFILTERS(PenguinsAntarctica[Part] = \"Trend\")) = 1, CALCULATE(MAX(PenguinsAntarctica[Change_n]), KEEPFILTERS(PenguinsAntarctica[Part] = \"Trend\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across (km) = AVERAGE(PenguinsAntarctica[X])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Up (km) = AVERAGE(PenguinsAntarctica[Y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#14202B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
