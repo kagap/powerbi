@@ -2,15 +2,15 @@
 
 A seven-page Power BI report on 363,477 collisions of aircraft with birds and other animals reported to the FAA: species, airports, phase and height of the flight, damage and cost.
 
-The look is **the sky over an airfield: an aeroplane, a V of birds and the pages as clouds**. The charts are native Power BI visuals; the header is one picture for each page. A collapsible Filters pane on the right filters every page.
+The look is **an airfield seen straight from above: a runway at another angle on every page with the key number painted on it, birds with their shadows, and the pages as taxiway signs**. The charts are native Power BI visuals; each page has one drawn background picture, and the numbers drawn in it are totals that the filters do not change. A collapsible Filters pane on the right filters every page.
 
 | Page | What it shows |
 |---|---|
-| Overview | Five cards, strikes by year, by calendar month and time of day, and the animals hit most often |
-| Species | **How often each species is hit and how often it does damage**, and the most expensive species |
-| Airports | The airports with the most strikes, and a heat table of airport by calendar month |
-| In flight | Strikes by phase and height, and the share with damage by height, phase and time of day |
-| Damage | The most expensive strikes, the share with damage and the reported cost by year |
+| Strikes | All 363,477 strikes as the runway number, and the reports by year |
+| Species | The animals hit most often, and **the species that do damage most often** |
+| Airports | A heat table of the twelve airports with the most reports by calendar month |
+| Height | Strikes by height above the ground, and the share with damage by height |
+| Damage | The most expensive strikes, and the share of reports with damage by year |
 | Details | The underlying rows |
 | About | The data source, the preparation, the measures with their DAX, and how to use the report |
 
