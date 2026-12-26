@@ -1,0 +1,397 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 105,
+    "y": 144,
+    "z": 10,
+    "height": 780,
+    "width": 1710,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every wildfire in California whose outline is in the state's database of fire perimeters, from 1878 to 2025: 23,257 fires and 44.6 million acres (an acre is 0.4 hectares). The list is not complete, and the state itself asks for care with statistics: old records were lost, and small fires were often not drawn. So the number of fires in the past cannot be compared with today, and the rising count of small fires is mostly better record keeping. The area is safer, because big fires make most of it: 778 fires of 10,000 acres or more burned 69% of all acres. Still, outlines of old fires are rough, and land that burned twice counts twice. The 2020s have only six seasons, 2020 to 2025. A few fires crossed into neighbouring states and are counted whole. The cause is not known or listed as miscellaneous for 60% of the fires. The month is missing for 5,308 fires, mostly old ones, and the day of containment for more than half. On the map a dot is a square of 0.15 degrees at the centre of the fires in it. 77 fires without a year were left out. Giant fires means 100,000 acres or more.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "California Fire Perimeters (all), version firep25_1 of April 2026, CAL FIRE, Fire and Resource Assessment Program, with the US Forest Service, the Bureau of Land Management, the National Park Service and others, https://www.arcgis.com/home/item.html?id=c3c10388e3b24cec8a954ba10458039d, retrieved on 23 December 2026; the page names no licence, only a disclaimer: the state gives no warranty for the accuracy of the data. Prepared: attributes and the centre of every fire, without the outlines.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fires = COUNTROWS(CaliforniaFires)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Burned acres = SUM(CaliforniaFires[Acres])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Million acres burned = DIVIDE(SUM(CaliforniaFires[Acres]), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Million acres since 2020 = DIVIDE(CALCULATE(SUM(CaliforniaFires[Acres]), KEEPFILTERS(CaliforniaFires[Year_burned] >= 2020)), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Giant fires = CALCULATE(COUNTROWS(CaliforniaFires), KEEPFILTERS(CaliforniaFires[Acres] >= 100000))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Giant fires since 2020 = CALCULATE(COUNTROWS(CaliforniaFires), KEEPFILTERS(CaliforniaFires[Acres] >= 100000), KEEPFILTERS(CaliforniaFires[Year_burned] >= 2020))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Acres in an average fire = DIVIDE(SUM(CaliforniaFires[Acres]), COUNTROWS(CaliforniaFires))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of all burned area = DIVIDE(SUM(CaliforniaFires[Acres]), CALCULATE(SUM(CaliforniaFires[Acres]), REMOVEFILTERS(CaliforniaFires[Size_band])))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median days until contained = MEDIAN(CaliforniaFires[Days_burning])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(CaliforniaFires[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(CaliforniaFires[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Acres, average power line fire = CALCULATE(AVERAGE(CaliforniaFires[Acres]), KEEPFILTERS(CaliforniaFires[Cause] = \"Power lines\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Book",
+                      "fontSize": "13pt",
+                      "color": "#1D1016"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FBEFD8'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D9A877'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
