@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 60,
+    "y": 300,
+    "z": 10,
+    "height": 735,
+    "width": 1500,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Downhill skiing as volunteers have drawn it on OpenStreetMap: 99,005 pistes with 54,375 km, 25,003 working lifts in ski areas and 5,642 downhill ski areas that are marked as open. The map is not complete and not equal everywhere: a country with keen mappers looks bigger, and some closed places may still be marked as open. A piste here is a line on the map with downhill use; wide pistes drawn only as areas have no length and are left out. Marked off-piste routes are in the total (3,123 km). Kilometres are measured along the slope by OpenSkiMap and can differ from the numbers that resorts advertise. Pistes and lifts that cross a border count in the world but not in a country. The colour is given by OpenSkiMap from the difficulty and the custom of the region: Europe has green, blue, red and black, North America green, blue and black, Japan green, red and black. Off piste or extreme joins free routes and the hardest runs. Large ski regions such as Dolomiti Superski are counted next to the smaller areas inside them, so the kilometres of ski areas must not be added up. The middle ski area is the median of the areas with a mapped piste, or with a mapped lift. Mountain railways and funiculars are not in the lifts. Cross-country trails: 113,495 km, also from lines only. The dots of the world show the middle or an edge point of a ski area, put into squares of 1.25 by 1 degree.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "OpenSkiMap, https://openskimap.org, files ski_areas.geojson, runs.csv and lifts.csv from https://tiles.openskimap.org, state of 24 December 2026, retrieved on 24 December 2026. © OpenStreetMap contributors, data available under the Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright; some ski areas come from Skimap.org. The prepared table is a derived database under the same licence. Prepared: open downhill areas, downhill pistes and working lifts chosen, long names shortened, types of lifts joined, squares counted.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(SkiPistes)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Km of pistes = CALCULATE(SUM(SkiPistes[Km]), KEEPFILTERS(SkiPistes[Part] = \"Piste\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pistes = CALCULATE(COUNTROWS(SkiPistes), KEEPFILTERS(SkiPistes[Part] = \"Piste\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lifts = CALCULATE(COUNTROWS(SkiPistes), KEEPFILTERS(SkiPistes[Part] = \"Lift\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ski areas = CALCULATE(COUNTROWS(SkiPistes), KEEPFILTERS(SkiPistes[Part] = \"Ski area\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Nordic trails, km = CALCULATE(SUM(SkiPistes[Km]), KEEPFILTERS(SkiPistes[Part] = \"Nordic trails\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Km in the ski area = CALCULATE(SUM(SkiPistes[Km]), KEEPFILTERS(SkiPistes[Part] = \"Ski area\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle ski area, km = CALCULATE(MEDIAN(SkiPistes[Km]), KEEPFILTERS(SkiPistes[Part] = \"Ski area\"), KEEPFILTERS(SkiPistes[Km] > 0))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Middle ski area, lifts = CALCULATE(MEDIAN(SkiPistes[Lifts_n]), KEEPFILTERS(SkiPistes[Part] = \"Ski area\"), KEEPFILTERS(SkiPistes[Lifts_n] > 0))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the lifts = DIVIDE(CALCULATE(COUNTROWS(SkiPistes), KEEPFILTERS(SkiPistes[Part] = \"Lift\")), CALCULATE(COUNTROWS(SkiPistes), KEEPFILTERS(SkiPistes[Part] = \"Lift\"), REMOVEFILTERS(SkiPistes[Lift_type])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Climb of all lifts, km = DIVIDE(CALCULATE(SUM(SkiPistes[Drop_m]), KEEPFILTERS(SkiPistes[Part] = \"Lift\")), 1000)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(SkiPistes[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SkiPistes[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#12263F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7FAFE'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F7FAFE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
