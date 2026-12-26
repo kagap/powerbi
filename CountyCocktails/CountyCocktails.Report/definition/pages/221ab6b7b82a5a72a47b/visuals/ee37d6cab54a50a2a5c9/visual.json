@@ -1,0 +1,457 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 294,
+    "y": 192,
+    "z": 10,
+    "height": 822,
+    "width": 1560,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Montgomery County in Maryland, next to Washington, sells alcohol itself: the county runs the shops for spirits and is the wholesaler for the bars, restaurants and private shops with a licence. The data count cases that left the county stores and cases sold to these businesses. They are cases, not litres or dollars: a case can be 24 cans of beer, 12 bottles of wine or six big bottles, so cases of different drinks should not be read as amounts of alcohol. Returns are counted below zero and lower the sums. The data hold only 29 months: June 2017 to February 2018, January to November 2019, four months of 2020 and June to September and November 2026. To be fair, years are compared by the same five months, June to September and November, of 2017, 2019 and 2026; nothing is known about the years between. The county sorts goods into beer, wine, spirits, kegs and other things. The rest was read from the names of the products with fixed word lists: the kind, the brand, the size of the bottle, and ready cocktails, which are cans and bottled mixes from the spirits group and a few from the wine group, such as Surfside, High Noon, Cutwater and BuzzBallz Chillers. Some products are surely in the wrong kind, and names without a known word are in Other. Hard seltzers and teas such as White Claw are brewed and stay with beer. Rose stands for rosé and pink zinfandel. Deposits, empty kegs, coupons and shop supplies were left out. A brand is shown in the colour of the drink it sells most in 2026.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Warehouse and Retail Sales, Montgomery County, MD, https://data.montgomerycountymd.gov/d/v76h-r7br, retrieved on 24 December 2026; the page names the licence Public Domain. Prepared: 364,038 monthly rows of products added up, kinds, brands and sizes read from the names, five equal months marked, dots of the glasses calculated.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(CountyCocktails)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases, five months of 2026 = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 2019 = DIVIDE(CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\"), CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2019, five months\")) - 1",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Canned cocktails, 2019 = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2019, five months\", CountyCocktails[Kind] = \"Canned cocktails\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Canned cocktails, 2026 = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\", CountyCocktails[Kind] = \"Canned cocktails\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Spirits sold in county stores = DIVIDE(CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\", CountyCocktails[Drink] = \"Spirits\", CountyCocktails[Channel] = \"County stores\"), CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\", CountyCocktails[Drink] = \"Spirits\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ready cocktail cases = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Drink] = \"Ready cocktails\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases, same five months = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), KEEPFILTERS(CountyCocktails[Compare] <> \"(other months)\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases in 2026 = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases gained = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\") - CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2019, five months\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases lost = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2019, five months\") - CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), CountyCocktails[Compare] = \"2026, five months\")",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases of the product in 2026 = CALCULATE(SUM(CountyCocktails[Cases_2026]), KEEPFILTERS(CountyCocktails[Part] = \"Product\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases in county stores = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), KEEPFILTERS(CountyCocktails[Channel] = \"County stores\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cases = CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Against an average month of 2019 = DIVIDE(CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), KEEPFILTERS(CountyCocktails[Year_no] = 2019)), DIVIDE(CALCULATE(SUM(CountyCocktails[Cases_n]), KEEPFILTERS(CountyCocktails[Part] = \"Sales\"), KEEPFILTERS(CountyCocktails[Year_no] = 2019), REMOVEFILTERS(CountyCocktails[Month_name])), 11))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Glass x = AVERAGE(CountyCocktails[Dot_x])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Glass y = AVERAGE(CountyCocktails[Dot_y])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#F8EBD8"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0B4537'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2F7560'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
