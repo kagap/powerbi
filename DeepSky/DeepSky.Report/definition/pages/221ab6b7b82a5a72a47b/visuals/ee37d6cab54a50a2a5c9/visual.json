@@ -1,0 +1,423 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Volunteers of the project Galaxy Zoo looked at pictures from the Sloan Digital Sky Survey and voted on the shape of each galaxy. The report uses the 660,521 galaxies with votes and a reliable distance; objects that turned out to be stars or quasars are left out. A shape is clear only when 80% of the corrected votes agree, so 62% of the galaxies have no clear answer. That does not mean they are strange: far galaxies are small and blurred. The survey sees only bright galaxies at large distances, and these are mostly red, so changes with distance are partly an effect of the camera. Colour is the difference between ultraviolet and red light, in ten steps. Distances come from the redshift, with a flat universe, a Hubble constant of 70 and 30% matter. The cosmic web shows one slice of the sky, four degrees thick, up to 1.4 billion light years away: a dot is a square of 20 million light years with at least three galaxies and 25% more of them than an average square at the same distance. The 1,521 dots hold 17,607 of the 22,263 galaxies of the slice, and the colour is their average colour. Empty places on the chart are not quite empty. On the page Arms the answers come from Galaxy Zoo 2, which asked more about 243,500 bright galaxies; only clear answers are counted. The difference between clockwise and anticlockwise is known to come from the human eye, not from the universe. Neighbours are galaxies of similar brightness in a cube with sides of about 33 million light years, for 94,385 bright galaxies not far from us. The page Deep time counts all 3.4 million galaxies and quasars with a good spectrum up to a redshift of 5; the peaks show what the survey looked for, not how many there are.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sloan Digital Sky Survey, Data Release 18, SkyServer, https://skyserver.sdss.org/dr18, tables zooSpec, zoo2MainSpecz, SpecObj and PhotoObj, retrieved on 24 December 2026. The survey says that all data in its public releases are in the public domain (https://www.sdss.org/collaboration/). Votes: Galaxy Zoo, Lintott and others 2011, Willett and others 2013. Prepared: distances, colour steps, squares of the slice and neighbours calculated, rows added up.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(DeepSky)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Galaxies = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Votes of volunteers = CALCULATE(SUM(DeepSky[Votes]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Clear spirals = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"), KEEPFILTERS(DeepSky[Kind] = \"Spiral\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Clear ellipticals = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"), KEEPFILTERS(DeepSky[Kind] = \"Elliptical\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "No clear answer = DIVIDE(CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"), KEEPFILTERS(DeepSky[Kind] = \"Not certain\")), CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Elliptical share = DIVIDE(CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"), KEEPFILTERS(DeepSky[Kind] = \"Elliptical\")), CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Galaxies\"), KEEPFILTERS(DeepSky[Kind] IN {\"Spiral\", \"Elliptical\"})))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Galaxies with the answer = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Question\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share with a bar = DIVIDE(CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Question\"), KEEPFILTERS(DeepSky[Question] = \"Bar\"), KEEPFILTERS(DeepSky[Answer] = \"Bar\")), CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Question\"), KEEPFILTERS(DeepSky[Question] = \"Bar\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ellipticals by neighbours = DIVIDE(CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Neighbours\"), KEEPFILTERS(DeepSky[Kind] = \"Elliptical\")), CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Neighbours\"), KEEPFILTERS(DeepSky[Kind] IN {\"Spiral\", \"Elliptical\"})))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red by neighbours = DIVIDE(CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Neighbours\"), KEEPFILTERS(DeepSky[Red] = \"Red\")), CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Neighbours\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bright galaxies nearby = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Neighbours\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Spectra = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Spectrum\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Quasars = CALCULATE(SUM(DeepSky[N]), KEEPFILTERS(DeepSky[Part] = \"Spectrum\"), KEEPFILTERS(DeepSky[Object] = \"Quasar\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across = AVERAGE(DeepSky[X])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Away = AVERAGE(DeepSky[Y])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F6F1FF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#211446'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#49317F'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
