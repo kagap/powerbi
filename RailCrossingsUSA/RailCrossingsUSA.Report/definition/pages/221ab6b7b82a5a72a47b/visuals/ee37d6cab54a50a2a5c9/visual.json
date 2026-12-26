@@ -1,0 +1,373 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 105,
+    "y": 138,
+    "z": 10,
+    "height": 765,
+    "width": 1710,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every collision between a train and a road user at a level crossing in the USA that the railways reported to the Federal Railroad Administration, from January 1975 to September 2026: 251,926 reports, 25,523 people killed and 93,394 injured, in road vehicles, on foot and on the trains. The total of killed on the form has typing errors in the 1970s (60 for 6), so the killed and injured are added up from the separate boxes for road users, railway staff and passengers. When two railways reported the same accident it can be here twice; about 2,150 groups of reports share the crossing, the day and the minute. Since 2011 the form also marks suicides and attempted suicides; 669 reports have this mark and they are included. Pick-ups and vans have their own code only since 1997 and were in other groups before, so their totals are too low. The main warning is the first one on the form; a crossing can have several. The map has a dot for each square of half a degree and shows the 230,552 accidents of the 48 joined states whose crossing has a position in today's inventory; no dot means no accident with a known position. Accidents per 1,000 crossings divide the yearly average of 2021 to 2025 by the crossings on one level that are open in the inventory now, for states with 1,000 or more; they do not count the traffic. Speeds are often estimates. Only counts are shown, nothing about single persons.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highway-Rail Grade Crossing Incident Data (Form 57), https://data.transportation.gov/d/7wn6-i5b9, and Crossing Inventory Data (Form 71) - Current, https://data.transportation.gov/d/m2f8-22s6, Federal Railroad Administration, US Department of Transportation, retrieved on 24 December 2026; licence as stated: Public Domain. Prepared: reports added up on the server, groups joined and renamed, positions of the crossings taken from the inventory and rounded to squares.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Table rows = COUNTROWS(RailCrossingsUSA)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Accidents = IF(HASONEVALUE(RailCrossingsUSA[Part]), SUM(RailCrossingsUSA[Accidents_n]), CALCULATE(SUM(RailCrossingsUSA[Accidents_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People killed = IF(HASONEVALUE(RailCrossingsUSA[Part]), SUM(RailCrossingsUSA[Killed_n]), CALCULATE(SUM(RailCrossingsUSA[Killed_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People injured = IF(HASONEVALUE(RailCrossingsUSA[Part]), SUM(RailCrossingsUSA[Injured_n]), CALCULATE(SUM(RailCrossingsUSA[Injured_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Accidents in 1978 = CALCULATE(SUM(RailCrossingsUSA[Accidents_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\"), KEEPFILTERS(RailCrossingsUSA[Year_no] = 1978))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Accidents in 2025 = CALCULATE(SUM(RailCrossingsUSA[Accidents_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\"), KEEPFILTERS(RailCrossingsUSA[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Killed per 100 accidents = DIVIDE(IF(HASONEVALUE(RailCrossingsUSA[Part]), SUM(RailCrossingsUSA[Killed_n]), CALCULATE(SUM(RailCrossingsUSA[Killed_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\"))), IF(HASONEVALUE(RailCrossingsUSA[Part]), SUM(RailCrossingsUSA[Accidents_n]), CALCULATE(SUM(RailCrossingsUSA[Accidents_n]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Main\")))) * 100",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yearly accidents per 1,000 crossings = DIVIDE(CALCULATE(SUM(RailCrossingsUSA[Accidents_5y]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Crossings\")) / 5, CALCULATE(SUM(RailCrossingsUSA[Open_crossings]), KEEPFILTERS(RailCrossingsUSA[Part] = \"Crossings\"))) * 1000",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(RailCrossingsUSA[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(RailCrossingsUSA[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#17161F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6F5EF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C9C6BA'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
