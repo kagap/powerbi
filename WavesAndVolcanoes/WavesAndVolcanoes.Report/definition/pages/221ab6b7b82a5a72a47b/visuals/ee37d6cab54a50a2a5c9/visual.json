@@ -1,0 +1,433 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 66,
+    "y": 225,
+    "z": 10,
+    "height": 780,
+    "width": 1650,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Tsunamis and significant volcanic eruptions in the historical databases of the US National Centers for Environmental Information, from about 4360 BC to 2026. The volcano list is not every eruption: it holds those that killed people, did damage of about a million dollars, had an explosivity (VEI) of 6 or more, or caused a tsunami or an earthquake. Tsunamis that the source calls erroneous were left out; the doubtful ones are in, with their certainty as a filter. The deaths are those of the wave or of the eruption itself where the source separates them, and are known for only 282 tsunamis and 455 eruptions, so the sums are a lower limit; old numbers are estimates. An eruption that caused a tsunami is in both lists, with its own number of deaths in each. The wave is the highest point that the water reached, which in a narrow bay after a landslide can be hundreds of metres. The rise over time comes from better records. The country is where the source of the event was. Some entries look odd (a 500 m wave at Krakatau in 1930, for example) and are shown as the source gives them. The strength of an eruption is known for 746 of the 903. The numbers in the drawn lettering are totals of the whole table and do not follow a filter.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NCEI/WDS Global Historical Tsunami Database (doi:10.7289/V5PN93H7) and Global Significant Volcanic Eruptions Database (doi:10.7289/V5JW8BSH), National Geophysical Data Center / World Data Service, NOAA National Centers for Environmental Information, retrieved on 23 December 2026. Prepared: both lists joined, codes turned into words, periods and bands added.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Event rows = COUNTROWS(WavesAndVolcanoes)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Events = COUNTROWS(WavesAndVolcanoes)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tsunamis = CALCULATE(COUNTROWS(WavesAndVolcanoes), WavesAndVolcanoes[Kind] = \"Tsunami\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Eruptions = CALCULATE(COUNTROWS(WavesAndVolcanoes), WavesAndVolcanoes[Kind] = \"Volcanic eruption\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths = SUM(WavesAndVolcanoes[Deaths_count])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths in tsunamis = CALCULATE(SUM(WavesAndVolcanoes[Deaths_count]), WavesAndVolcanoes[Kind] = \"Tsunami\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deaths in eruptions = CALCULATE(SUM(WavesAndVolcanoes[Deaths_count]), WavesAndVolcanoes[Kind] = \"Volcanic eruption\")",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest wave (m) = MAX(WavesAndVolcanoes[Wave_m])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Wave (m) = MAX(WavesAndVolcanoes[Wave_m])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median wave (m) = MEDIAN(WavesAndVolcanoes[Wave_m])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Magnitude = MAX(WavesAndVolcanoes[Quake_magnitude])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Explosivity (VEI) = MAX(WavesAndVolcanoes[Vei])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WavesAndVolcanoes[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WavesAndVolcanoes[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude from the Atlantic = AVERAGEX(WavesAndVolcanoes, IF(WavesAndVolcanoes[Lon] < -30, WavesAndVolcanoes[Lon] + 360, WavesAndVolcanoes[Lon]))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#1C2B93"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6F0E1'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6F0E1'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
