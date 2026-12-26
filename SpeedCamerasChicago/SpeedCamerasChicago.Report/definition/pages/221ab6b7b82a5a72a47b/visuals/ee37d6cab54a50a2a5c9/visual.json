@@ -1,0 +1,401 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations recorded by the speed cameras and the red light cameras of Chicago: 21,650,574 for speed from 1 July 2014 to 28 October 2026, and 7,305,274 for red lights from 1 July 2014 to 10 December 2026. The newest days are not complete: after 22 October 2026 only some speed cameras have data. A violation is not always a ticket: the city lists all violations that were checked, also when no ticket was sent. It is not the number of cars or drivers, and nothing is known about how fast they were or how much traffic passed. From 1 March 2021 the city fined drivers from 6 miles an hour over the limit in the safety zones. The number of violations jumped on that day, so years before and after cannot be compared. Speed cameras stand near schools and parks. Those at schools work only on school days from 7:00 to 19:00, so fewer cameras report at weekends, in holidays and in 2020. Violations per camera and day divide by the days on which a camera has a row in the data. New cameras are speed cameras with first data in 2023 or 2025; their first month is left out, and only 10 to 18 cameras (2023) or 24 to 49 cameras (2025) stand behind each point. The line of 2025 rises again because the first cameras of that year reached their second summer, and speeding is highest in summer. Fewer violations at a camera do not prove that drivers slow down elsewhere. The first year of a camera is the first year in this data, and older cameras show 2014. 295 violations have no camera number and are missing in the pages by camera. The colour of a dot on the maps is the average since March 2021; 66 cameras without data since then and 6 without a position are not on the maps.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Speed Camera Violations, https://data.cityofchicago.org/d/hhkd-xvj4, Red Light Camera Violations, https://data.cityofchicago.org/d/spqx-js37, and the boundaries of the community areas, https://data.cityofchicago.org/d/igwz-8jzy, City of Chicago; the rule of 2021 from the page of the city on the Children's Safety Zone Program. Retrieved on 24 December 2026. Licence: see terms of use, https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html, which allow applications with this notice: This site provides applications using data that has been modified for use from its original source, www.cityofchicago.org, the official website of the City of Chicago. The City of Chicago makes no claims as to the content, accuracy, timeliness, or completeness of any of the data provided at this site. The data provided at this site is subject to change at any time. It is understood that the data provided at this site is being used at one's own risk. Prepared: 1,696,051 daily rows added up on the server by day, camera and month; community areas found from the positions.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sum rows = COUNTROWS(SpeedCamerasChicago)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations = CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Speed violations = CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Day\"), KEEPFILTERS(SpeedCamerasChicago[Kind] = \"Speed camera\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red light violations = CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Day\"), KEEPFILTERS(SpeedCamerasChicago[Kind] = \"Red light camera\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Speed cameras = CALCULATE(COUNTROWS(SpeedCamerasChicago), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera\"), KEEPFILTERS(SpeedCamerasChicago[Kind] = \"Speed camera\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red light cameras = CALCULATE(COUNTROWS(SpeedCamerasChicago), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera\"), KEEPFILTERS(SpeedCamerasChicago[Kind] = \"Red light camera\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most by one camera in a day = CALCULATE(MAX(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Record day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations by camera = CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera month\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations per camera a day = DIVIDE(CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera month\")), CALCULATE(SUM(SpeedCamerasChicago[Camera_days]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera month\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations a day = DIVIDE(CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Day\")), CALCULATE(DISTINCTCOUNT(SpeedCamerasChicago[Date]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Day\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Violations on the day = CALCULATE(SUM(SpeedCamerasChicago[Violations_n]), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Record day\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cameras by first year = CALCULATE(COUNTROWS(SpeedCamerasChicago), KEEPFILTERS(SpeedCamerasChicago[Part] = \"Camera\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(SpeedCamerasChicago[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SpeedCamerasChicago[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#F5F7FF"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1C2550'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#3A4785'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
