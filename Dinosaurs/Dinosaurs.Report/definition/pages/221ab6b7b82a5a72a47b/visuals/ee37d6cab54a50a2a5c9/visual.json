@@ -1,0 +1,368 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 54,
+    "y": 264,
+    "z": 10,
+    "height": 780,
+    "width": 1635,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Finds of dinosaurs from the Mesozoic in the Paleobiology Database: one row for each kind of dinosaur that scientists reported from one place, 21,285 in all from 10,856 sites. A find is not one animal: it can be a single tooth or a whole bonebed. Birds, their closest relatives (Avialae) and everything younger than the end of the Cretaceous were left out. The database is typed in from publications, so it shows where people dug and published as much as where dinosaurs lived: North America and Europe are covered far better than Africa. 11,901 finds were never named to a genus, so names cover 44% of the finds. Tracks and eggs carry names of their own (Grallator is a footprint, Megaloolithus an egg), because it is rarely known who left them. The age is the middle of the range that the source gives, and that range can span millions of years. Groups follow the classification of the database; ornithischians that fit none of the five big groups, early dinosaurs and doubtful finds are under other or uncertain. The map uses today's coordinates, not those of the ancient continents. The last age band is shorter than the others: it ends 66 million years ago.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The Paleobiology Database (paleobiodb.org), occurrences of Dinosauria downloaded on 23 December 2026, licence CC0 1.0. Prepared: birds and finds outside the Mesozoic removed, groups joined from the classification of the database, periods, age bands and map squares added.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Find rows = COUNTROWS(Dinosaurs)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Finds = COUNTROWS(Dinosaurs)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sites = DISTINCTCOUNT(Dinosaurs[Site_no])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Named genera = CALCULATE(DISTINCTCOUNT(Dinosaurs[Dinosaur]), KEEPFILTERS(Dinosaurs[Genus_flag] = 1))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(Dinosaurs[Country]), KEEPFILTERS(Dinosaurs[Country] <> \"Not known\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share named to genus = DIVIDE(SUM(Dinosaurs[Genus_flag]), COUNTROWS(Dinosaurs))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(Dinosaurs[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(Dinosaurs[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Finds of bones = CALCULATE(COUNTROWS(Dinosaurs), KEEPFILTERS(Dinosaurs[Evidence] = \"Bones and teeth\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Oldest (mln years) = MAX(Dinosaurs[Oldest_ma])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Youngest (mln years) = MIN(Dinosaurs[Youngest_ma])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2A1B12"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EFE3C8'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C9B68C'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
