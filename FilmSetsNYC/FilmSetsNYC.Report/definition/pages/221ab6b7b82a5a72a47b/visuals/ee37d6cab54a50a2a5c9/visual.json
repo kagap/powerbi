@@ -1,0 +1,397 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 90,
+    "y": 156,
+    "z": 10,
+    "height": 810,
+    "width": 1740,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Permits of the Mayor's Office of Media and Entertainment that start between 1 January 2023 and 23 September 2026: 20,665 of them. A permit is needed when a crew wants a street, a pavement or a park for itself. Work in a studio, or with a hand-held camera and no blocked street, needs none, so this is not all filming in the city. One production has many permits, one for each place and day, and the names of the productions are not published. A fifth of the permits are for theatres that move scenery in and out, not for a camera; permits to shoot leave them out, and rigging too. The writers' strike lasted from 2 May to 27 September 2023 and the actors' strike from 14 July to 9 November 2023; the dates are added here, the data only shows fewer permits. In the source 439 permits have no start and ten rows are damaged; both are left out. A permit can cover several streets and districts and then counts once in each, so these add up to more than the number of permits. The district is the community board and its short name was added here. Only the 250 busiest streets are kept. The hours are those on the permit: crews arrive then, the cameras may roll later. The numbers written on the notices and lit by the lamps are totals that the filters do not change.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Film Permits, Mayor's Office of Media and Entertainment, NYC Open Data (data.cityofnewyork.us, tg4x-b46p), retrieved on 23 December 2026; the page names no licence, NYC Open Data is open to everyone to use. Prepared: streets and community boards split, hours, weekdays and lengths added.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Permit rows = COUNTROWS(FilmSetsNYC)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Permits = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Permits to shoot = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Television share = DIVIDE(CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\"), KEEPFILTERS(FilmSetsNYC[Category] = \"Television\")), CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Brooklyn share = DIVIDE(CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\"), KEEPFILTERS(FilmSetsNYC[Borough] = \"Brooklyn\")), CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Start from 4 to 8 am = DIVIDE(CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\"), KEEPFILTERS(FilmSetsNYC[Start_hour] IN {\"04h\", \"05h\", \"06h\", \"07h\"})), CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit\"), KEEPFILTERS(FilmSetsNYC[Permit_type] = \"Shooting\")))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Permits on the street = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit: street\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Television on the street = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit: street\"), KEEPFILTERS(FilmSetsNYC[Category] = \"Television\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Films on the street = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit: street\"), KEEPFILTERS(FilmSetsNYC[Category] = \"Film\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Adverts on the street = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit: street\"), KEEPFILTERS(FilmSetsNYC[Category] = \"Commercial\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Permits in the district = CALCULATE(COUNTROWS(FilmSetsNYC), KEEPFILTERS(FilmSetsNYC[Set_name] = \"Permit: district\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average length (hours) = AVERAGE(FilmSetsNYC[Hours_long])",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#F1EEE4"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#171C27'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2A3140'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
