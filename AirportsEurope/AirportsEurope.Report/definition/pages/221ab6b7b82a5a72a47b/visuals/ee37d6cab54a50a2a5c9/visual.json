@@ -1,0 +1,445 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 84,
+    "y": 177,
+    "z": 10,
+    "height": 828,
+    "width": 1554,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers carried by the airports of Europe, as the countries report them to Eurostat: people who arrive and people who depart, so one person who flies from Rome to Paris is counted once in each airport. People who only pass through on the same plane are in the number. The newest full year is 2025, with 411 airports of 35 countries. The United Kingdom stopped reporting after 2019, so London Heathrow, with 80.9 million passengers in 2019, is missing. Türkiye is in the table since 2023 and has no figure for 2019. Small airports often do not report. Against 2019: 349 airports have both years, 215 of them carry more passengers than in 2019 and 134 fewer. Berlin 2019 is Tegel and the old Schönefeld together, because both were replaced by the new airport. Basel-Mulhouse is the sum of the Swiss and the French part. The page Winners shows airports with 8 million passengers or more in 2019. The map shows the airports with a known place; every dot is one airport, large or small; the Canary Islands, the Azores, Madeira and the overseas airports lie outside its frame. The page The season shows 17 airports that were chosen as examples, from winter to summer; a row adds up to 100% of 2025. Reus, near Barcelona, reported 10 passengers in February 2025 and 231,290 in August. The page The stop adds the airports of the 30 countries that reported every month from 2010 to 2025; Türkiye, the United Kingdom, Bosnia and Herzegovina, Montenegro, North Macedonia, Serbia and Kosovo are not in it. In April 2020 they had 1.6 million passengers, against 135.1 million in April 2019.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Eurostat, table avia_paoa (air passenger transport by main airports in each reporting country), https://ec.europa.eu/eurostat/databrowser/view/avia_paoa, and the GISCO file Airports 2013 for codes and places, https://ec.europa.eu/eurostat/web/gisco, both retrieved on 24 December 2026. Eurostat authorises the reuse of its statistical data for commercial or non-commercial purposes provided the source is acknowledged. Prepared: passengers carried taken out of the full table, places turned into a flat map, nine missing or old airport codes and the approximate place of the new Istanbul airport put in by hand.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(AirportsEurope)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers in 2025 = CALCULATE(SUM(AirportsEurope[Passengers_n]), KEEPFILTERS(AirportsEurope[Part] = \"Airport\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Million passengers 2025 = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), KEEPFILTERS(AirportsEurope[Part] = \"Airport\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Passengers in Istanbul 2025 = CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"Airport\", AirportsEurope[Code] = \"IST\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Change since 2019 = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), KEEPFILTERS(AirportsEurope[Part] = \"Airport\"), KEEPFILTERS(AirportsEurope[Passengers_2019] > 0)), CALCULATE(SUM(AirportsEurope[Passengers_2019]), KEEPFILTERS(AirportsEurope[Part] = \"Airport\"), KEEPFILTERS(AirportsEurope[Passengers_2019] > 0))) - 1",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Krakow since 2019 = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"Airport\", AirportsEurope[Code] = \"KRK\"), CALCULATE(SUM(AirportsEurope[Passengers_2019]), AirportsEurope[Part] = \"Airport\", AirportsEurope[Code] = \"KRK\")) - 1",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Berlin since 2019 = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"Airport\", AirportsEurope[Code] = \"BER\"), CALCULATE(SUM(AirportsEurope[Passengers_2019]), AirportsEurope[Part] = \"Airport\", AirportsEurope[Code] = \"BER\")) - 1",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Airports above 2019 = CALCULATE(COUNTROWS(AirportsEurope), KEEPFILTERS(AirportsEurope[Against_2019] = \"1 More passengers than in 2019\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Airports below 2019 = CALCULATE(COUNTROWS(AirportsEurope), KEEPFILTERS(AirportsEurope[Against_2019] = \"2 Fewer passengers than in 2019\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the year = CALCULATE(SUM(AirportsEurope[Share_of_year]), KEEPFILTERS(AirportsEurope[Part] = \"Month 2025\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reus in February 2025 = CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"Month 2025\", AirportsEurope[Code] = \"REU\", AirportsEurope[Month_name] = \"02 Feb\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reus in August 2025 = CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"Month 2025\", AirportsEurope[Code] = \"REU\", AirportsEurope[Month_name] = \"08 Aug\")",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Million passengers a month = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), KEEPFILTERS(AirportsEurope[Part] = \"All airports by month\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "April 2020 against April 2019 = DIVIDE(CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"All airports by month\", AirportsEurope[Year_no] = 2020, AirportsEurope[Month_name] = \"04 Apr\"), CALCULATE(SUM(AirportsEurope[Passengers_n]), AirportsEurope[Part] = \"All airports by month\", AirportsEurope[Year_no] = 2019, AirportsEurope[Month_name] = \"04 Apr\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map east = AVERAGE(AirportsEurope[Map_x])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Map north = AVERAGE(AirportsEurope[Map_y])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#14213D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FBF4E2'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
