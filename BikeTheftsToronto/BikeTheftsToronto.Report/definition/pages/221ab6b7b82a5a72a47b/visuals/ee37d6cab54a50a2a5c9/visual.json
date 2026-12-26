@@ -1,0 +1,373 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 96,
+    "y": 138,
+    "z": 10,
+    "height": 780,
+    "width": 1728,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Every bicycle in the public list of the Toronto Police Service whose theft was reported from 1 January 2014 to 30 September 2026: 41,411 bikes. One row is one bike, and one report can hold several. Only thefts that somebody reported are here. Many people never report a stolen bike, so the real number is higher, and a falling number of reports does not prove that fewer bikes are stolen. The police says that the data are preliminary and may not be verified. Years are the year of the report; months, weekdays and hours are those of the theft. The hour is often a guess: midnight and noon stand out because they are used when the time is not known. The police moves every place to the nearest crossing to protect people, so the map and the counts by neighbourhood are approximate; here the crossings were also joined into squares of about 360 metres. 369 bikes have no place. Prices are what the owner said, in Canadian dollars; 4,627 are missing, zero or below zero and are left out. Only 407 bikes carry the status recovered, about 1%; 654 are marked unknown, and it is not said how the status is kept up to date. The make is missing for 41% of the bikes. The colour is the first one named. Electric means the types electric and scooter; scooter also covers mobility scooters and kick scooters. Some rows look exactly alike and were kept as published. The report is not a work of the police and not approved by it. The numbers in the drawn headlines count all rows, so the filters do not change them. The notices are drawn, no real bike or owner is shown.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bicycle Thefts Open Data, Toronto Police Service, Public Safety Data Portal (data.tps.ca), https://www.arcgis.com/home/item.html?id=a89d10d5e28444ceb0c8d1d4c0ee39cc, state of 8 October 2026, retrieved on 23 December 2026. Contains information licensed under the Open Government Licence - Ontario, https://www.ontario.ca/page/open-government-licence-ontario. Prepared: codes written out with the code sheet of the police, 48 kinds of place joined into 11, colours and makes joined, price bands and map squares added.",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bikes = COUNTROWS(BikeTheftsToronto)",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Recovered = DIVIDE(CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(BikeTheftsToronto[Status] = \"Recovered\")), COUNTROWS(BikeTheftsToronto))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Taken at home = DIVIDE(CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(BikeTheftsToronto[At_home] = \"At home\")), COUNTROWS(BikeTheftsToronto))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Median price ($) = MEDIAN(BikeTheftsToronto[Price])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bikes in 2025 = CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(BikeTheftsToronto[Year_no] = 2025))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bikes recovered = CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(BikeTheftsToronto[Status] = \"Recovered\"))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Electric share = DIVIDE(CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(LEFT(BikeTheftsToronto[Motor], 8) = \"Electric\")), COUNTROWS(BikeTheftsToronto))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Between midnight and 6:00 = DIVIDE(CALCULATE(COUNTROWS(BikeTheftsToronto), KEEPFILTERS(BikeTheftsToronto[Hour_no] < 6)), COUNTROWS(BikeTheftsToronto))",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(BikeTheftsToronto[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(BikeTheftsToronto[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Consolas",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4F1E8'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CFC8B4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
