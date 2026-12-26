@@ -1,0 +1,385 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All languages of Glottolog 5.4, a catalogue kept by linguists: 8,243 languages, of which 7,685 are spoken languages of the usual kind. The catalogue counts every language that is known well enough to be told apart, extinct ones too, so this is not the number of languages spoken today, and it does not say how many people speak them. Where a language ends and a dialect begins is a judgement, and other catalogues count differently. A family is the largest group whose common origin Glottolog accepts; a language without relatives is a family of one and is shown apart. Sign languages, pidgins, mixed and artificial languages and those that cannot be classified stand outside the families. A dot marks one central point of each language and not its whole area; 162 languages have no point. A language is counted once in every country in which Glottolog places it, so the countries add up to more than the total. Dialects are those listed in the catalogue: well studied languages have more of them. Papunesia is the name Glottolog gives to New Guinea and the islands of South East Asia and the Pacific.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin and Bank, Sebastian. 2026. Glottolog 5.4. Leipzig: Max Planck Institute for Evolutionary Anthropology, https://doi.org/10.5281/zenodo.18840935, licence CC BY 4.0, retrieved on 23 December 2026. Country names: GBIF list of countries. Prepared: one row for each language and country, families coloured, bands added.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Language and country rows = COUNTROWS(WorldLanguages)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Languages = DISTINCTCOUNT(WorldLanguages[Id])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Families = CALCULATE(DISTINCTCOUNT(WorldLanguages[Family]), KEEPFILTERS(WorldLanguages[Kind] = \"Spoken language\"), KEEPFILTERS(WorldLanguages[Family] <> \"Isolate\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Languages without relatives = CALCULATE(DISTINCTCOUNT(WorldLanguages[Id]), KEEPFILTERS(WorldLanguages[Family] = \"Isolate\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sign languages = CALCULATE(DISTINCTCOUNT(WorldLanguages[Id]), KEEPFILTERS(WorldLanguages[Kind] = \"Sign language\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(WorldLanguages[Country]), KEEPFILTERS(WorldLanguages[Country] <> \"Not stated\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Dialects = SUMX(VALUES(WorldLanguages[Id]), CALCULATE(MAX(WorldLanguages[Dialects_count])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Dialects in the list = MAX(WorldLanguages[Dialects_count])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries it lives in = MAX(WorldLanguages[Countries_count])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WorldLanguages[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WorldLanguages[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#241A3D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F0DDBB'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

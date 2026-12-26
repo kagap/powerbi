@@ -1,6 +1,6 @@
 # 📊 Power BI Portfolio
 
-A collection of ninety-four Power BI projects built on public and open datasets: cost of living, military spending, e-commerce, video games, pop culture, food prices, how people spend their time, social media activity and Formula 1 (a Microsoft Fabric lakehouse project). Most folders are self-contained mini-projects with a `.pbix` report and the raw data behind it; the exceptions are noted below (`F1_Fabric` has a notebook and a PDF instead of a `.pbix`, `HarryPotterMoviesAll` has only the data, `OlistEcommerce_BrazilianMarketplace` has only the report).
+A collection of ninety-five Power BI projects built on public and open datasets: cost of living, military spending, e-commerce, video games, pop culture, food prices, how people spend their time, social media activity and Formula 1 (a Microsoft Fabric lakehouse project). Most folders are self-contained mini-projects with a `.pbix` report and the raw data behind it; the exceptions are noted below (`F1_Fabric` has a notebook and a PDF instead of a `.pbix`, `HarryPotterMoviesAll` has only the data, `OlistEcommerce_BrazilianMarketplace` has only the report).
 
 ## 📌 What's Inside
 
@@ -97,6 +97,7 @@ A collection of ninety-four Power BI projects built on public and open datasets:
 - **WorldDemography_UNProspects2024/** — Power BI project (`WorldDemography.pbip`, seven pages, UN blue and navy with the pages as folder tabs hanging on a thick rule) on 237 countries and areas from 1950 to 2100: population by region, a bubble chart of fertility against life expectancy that plays through the years, ageing, the countries that grow and shrink most and longer lives. Data is stored in the model; see the folder's [README](WorldDemography_UNProspects2024/README.md) (United Nations World Population Prospects 2024, medium variant).
 - **WorldFarming_FAOSTAT_1961_2024/** — Power BI project (`Harvest.pbip`, seven pages, **a field: a wheat-coloured header with three furrows of soil under it**, crop green and earth brown) on the FAOSTAT crops and livestock products, the 47 largest items by country and year 1961 to 2024: staples and yields, producers, regions and growth
 - **WorldHeritage_UNESCO_1978_2026/** — Power BI project (`WorldHeritage.pbip`, seven pages, **an aqueduct at dusk: every arch is a page and the open one is lit, cobalt and terracotta**) on the 1,273 UNESCO World Heritage sites in 174 countries: a map of dots, countries, a timeline, the ten criteria and the sites in danger
+- **WorldLanguages/** — Power BI project (`WorldLanguages.pbip`, seven pages): **8,243 Languages of the World**. One language in five belongs to Papua New Guinea or Indonesia, and three in four lie between the tropics. The whole Glottolog catalogue on a map coloured by family, with the 183 languages that have no known relative.
 - **WorldWars_UCDP_1989_2025/** — Power BI project (`WorldWars.pbip`, seven pages, **a staff map: contour lines in the margins and the pages as typed strips pinned to the left edge**) on 4.26 million deaths in organised violence, 1989 to 2025, from the Uppsala Conflict Data Program: a map, countries, conflicts and civilians
 
 ## 🚀 Getting Started
