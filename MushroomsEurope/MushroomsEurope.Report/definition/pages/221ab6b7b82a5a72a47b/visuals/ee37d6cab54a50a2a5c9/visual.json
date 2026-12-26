@@ -1,0 +1,433 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Records of mushrooms and their relatives (the class Agaricomycetes: gilled mushrooms, boletes, brackets, crusts, jelly fungi) in Europe from 1990 to 2026 in GBIF, the open store of nature observations, only those under the licences CC0 and CC BY. A record is one report of a species at a place and time, not one mushroom. The numbers follow the people who look: Scandinavia and the other countries with large open databases give most records, so neither the countries nor the years should be read as numbers of mushrooms, and countries whose records carry other licences look poorer than they are. The 54 countries include a few territories. In Italy, Latvia and Lithuania a few big surveys decide which month looks best. Later years are still filling up. The groups are orders of the class under English names; the smaller orders are together under other orders. GBIF holds names of about 10,500 species for this selection; one by one the report shows the 600 most recorded. The source was asked for counts only: a species by country, by month and by year are separate counts, so a choice of a month does not change the charts of countries and species, and the other way round. Records without a month are missing from the monthly charts. English names come from GBIF and some 70 were set by hand; a species without one keeps its Latin name. The basket compares sixteen well-known species and is not a guide: never eat a mushroom because of a chart, some of the poisonous ones look like the loved ones.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "GBIF.org occurrence search (https://www.gbif.org), counts retrieved on 23 December 2026 through the GBIF API: class Agaricomycetes, continent Europe, years 1990 to 2026, licences CC0 1.0 and CC BY 4.0. The records come from many data publishers, listed at GBIF. Prepared: counts joined into one table, groups and countries in English, busiest month added.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(MushroomsEurope)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records = CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records (million) = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\")), 1000000)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(MushroomsEurope[Country]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\"), KEEPFILTERS(MushroomsEurope[Country] <> \"Not clear\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records by month = CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share from August to October = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, month\"), KEEPFILTERS(MushroomsEurope[Month_name] IN {\"08 Aug\", \"09 Sep\", \"10 Oct\"})), CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, month\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of gilled mushrooms = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\"), KEEPFILTERS(MushroomsEurope[Group] = \"Gilled mushrooms\")), CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share since 2015 = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\"), KEEPFILTERS(MushroomsEurope[Year_no] >= 2015)), CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, year\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records of species = CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, year\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records since 2020 = CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, year\"), KEEPFILTERS(MushroomsEurope[Year_no] >= 2020))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Records in countries = CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, country\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Species shown = CALCULATE(DISTINCTCOUNT(MushroomsEurope[Latin]), KEEPFILTERS(MushroomsEurope[Latin] <> \"Not in this row\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries of the species = CALCULATE(DISTINCTCOUNT(MushroomsEurope[Country]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, country\"), KEEPFILTERS(MushroomsEurope[Country] <> \"Not clear\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of its year = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, month\")), CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Species, month\"), REMOVEFILTERS(MushroomsEurope[Month_name])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of the year here = DIVIDE(CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, month\")), CALCULATE(SUM(MushroomsEurope[N_count]), KEEPFILTERS(MushroomsEurope[Part] = \"Group, month\"), REMOVEFILTERS(MushroomsEurope[Month_name])))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#38233F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EBD5C8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
