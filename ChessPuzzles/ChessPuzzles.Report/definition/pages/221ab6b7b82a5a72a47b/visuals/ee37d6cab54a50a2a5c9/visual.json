@@ -1,0 +1,457 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 225,
+    "y": 177,
+    "z": 10,
+    "height": 855,
+    "width": 1440,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All 6,217,718 puzzles in the open database of Lichess, the free chess server. The puzzles are made by a computer from positions in real games, so they show where players of the site go wrong, not chess at its best. In a puzzle the opponent makes the first move and the solver answers; first move here means the first move of the solver. The rating of a puzzle works like the rating of a player: it goes up when people fail and down when they solve it, so it depends on who tries it. Times played is the number of attempts, successful or not. The report counts, it does not hold the positions: the data was added up by rating, piece, theme, opening and square before it was loaded, so the filters of one group do not cut the charts of another. The themes are tags of Lichess set by a program and by votes of players; a puzzle can have many, so they add up to more than all puzzles. The opening is known only for puzzles from an early part of the game, and only the forty most common are kept. Castling counts as a move of the king. On the board White starts at the bottom (ranks 1 and 2) and Black at the top.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lichess puzzle database (database.lichess.org, lichess_db_puzzle.csv.zst), released into the public domain under Creative Commons CC0, retrieved on 23 December 2026. Prepared: counted by rating, theme, opening and square; the piece that moves was read from the position of each puzzle.",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(ChessPuzzles)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Puzzles = CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Times played (bn) = DIVIDE(CALCULATE(SUM(ChessPuzzles[Plays_sum]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\")), 1000000000)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average rating = DIVIDE(CALCULATE(SUM(ChessPuzzles[Rating_sum]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Checkmate share = DIVIDE(CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\"), KEEPFILTERS(ChessPuzzles[Goal] = \"Checkmate\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Endgame share = DIVIDE(CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\"), KEEPFILTERS(ChessPuzzles[Phase] = \"Endgame\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Puzzle\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First moves = CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Square\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mates in one = CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Mate in one\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First moves (thousands) = DIVIDE(CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Square\")), 1000)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mates in one (thousands) = DIVIDE(CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Mate in one\")), 1000)",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Puzzles with the theme = CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Theme\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rating of the theme = DIVIDE(CALCULATE(SUM(ChessPuzzles[Rating_sum]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Theme\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Theme\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Puzzles from the opening = CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Opening\"))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rating of the opening = DIVIDE(CALCULATE(SUM(ChessPuzzles[Rating_sum]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Opening\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Opening\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "White has the move = DIVIDE(CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Opening\"), KEEPFILTERS(ChessPuzzles[Solver] = \"White\")), CALCULATE(SUM(ChessPuzzles[N]), KEEPFILTERS(ChessPuzzles[Set_name] = \"Opening\")))",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Column = AVERAGE(ChessPuzzles[Column_no])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Row = AVERAGE(ChessPuzzles[Row_no])",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "13pt",
+                      "color": "#0A0A0A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
