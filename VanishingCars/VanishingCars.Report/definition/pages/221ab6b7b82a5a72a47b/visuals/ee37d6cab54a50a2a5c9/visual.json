@@ -1,0 +1,397 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 264,
+    "y": 192,
+    "z": 10,
+    "height": 744,
+    "width": 1392,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Cars registered in Great Britain by model at the end of every year from 1994 to 2025, and at the end of June 2026. 'On the road' means licensed; 'off the road' means a statutory off-road notification (SORN), a car that its owner declared as not used on public roads. A car that was scrapped, exported or lost its registration is in neither. The off-road declarations are in the data from 2007. The records start in 1994, so a model that had its best year before that, such as the Austin Metro or the Ford Cortina, had more cars once than the peak shown here, and even less of it is left. Models are the source's generic models, which join all generations and engines: every Ford Fiesta since 1976 is one model. Models that never reached 2,000 cars, and cars whose model the source does not know, are 'Rarer models'. Hybrids include plug-in hybrids.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Vehicle licensing statistics data files, df_VEH0120_GB, Department for Transport and DVLA (https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files), Open Government Licence v3.0, retrieved on 23 December 2026. Contains public sector information licensed under the Open Government Licence v3.0. Prepared: cars only, the last quarter of every year, summed by generic model.",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Car rows = COUNTROWS(VanishingCars)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cars on the road = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cars off the road (SORN) = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"Off the road (SORN)\", VanishingCars[Year] = y)",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most ever on the road = CALCULATE(MAX(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Year]))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Peak year = CALCULATE(MAX(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Year]))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share left = IF(SELECTEDVALUE(VanishingCars[Model], \"Rarer models\") <> \"Rarer models\", VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN DIVIDE(CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y) + 0, CALCULATE(MAX(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Year]))))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Models = CALCULATE(DISTINCTCOUNT(VanishingCars[Model]), KEEPFILTERS(VanishingCars[Model] <> \"Rarer models\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Models with under 1% left = CALCULATE(DISTINCTCOUNT(VanishingCars[Model]), VanishingCars[Fate] = \"1 Under 1% left\")",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Electric share = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN DIVIDE(CALCULATE(CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y), VanishingCars[Fuel] = \"Electric\"), CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Diesel share = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN DIVIDE(CALCULATE(CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y), VanishingCars[Fuel] = \"Diesel\"), CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cars of the model = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN CALCULATE(CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y), KEEPFILTERS(VanishingCars[Model] <> \"Rarer models\"))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Off the road for each 100 on it = VAR y = CALCULATE(MAX(VanishingCars[Year]), REMOVEFILTERS(VanishingCars[Make]), REMOVEFILTERS(VanishingCars[Model]), REMOVEFILTERS(VanishingCars[Fuel]), REMOVEFILTERS(VanishingCars[Status]), REMOVEFILTERS(VanishingCars[Fate]), REMOVEFILTERS(VanishingCars[Peak_year]), REMOVEFILTERS(VanishingCars[Peak_cars]), REMOVEFILTERS(VanishingCars[Cars_count])) RETURN VAR a = CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"On the road\", VanishingCars[Year] = y) RETURN IF(CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"Off the road (SORN)\", VanishingCars[Year] = y) >= 1000, DIVIDE(100 * CALCULATE(SUM(VanishingCars[Cars_count]), VanishingCars[Status] = \"Off the road (SORN)\", VanishingCars[Year] = y), a))",
+                    "textStyle": {
+                      "fontFamily": "Bahnschrift",
+                      "fontSize": "13pt",
+                      "color": "#231A17"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F3E9D2'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CDBE9C'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
