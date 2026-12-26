@@ -1,0 +1,409 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 66,
+    "y": 195,
+    "z": 10,
+    "height": 840,
+    "width": 1590,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The cinemas of France and the tickets they sell, from the CNC, the national centre of cinema. Three parts. Cinema: the 2,060 cinemas of mainland France and Corsica that were active in 2025, with screens, seats, shows, tickets and position; 115 of them travel from town to town and appear as one dot. Year: tickets of all cinemas from 1938 to 2025; there is no number for 1941, and shows are counted only from 1980. Month: tickets by month from 1980. The three parts overlap, so do not add them up. The sum of the single cinemas for 2025 is 156,134,321 tickets, the national figure is 156,151,628. A ticket is one visit, not one person. Tickets for each show means tickets divided by shows, an average that hides full Saturday nights and empty Monday afternoons. A multiplex is what the CNC marks as one. Before 1980 the CNC counted in another table, so small breaks are possible. In 2020 and 2021 cinemas were closed for months. The overseas departments are not in the list of cinemas. The region Paris region is Ile-de-France.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Centre national du cinéma et de l'image animée (CNC): list of active cinemas and attendance of cinemas, https://www.data.gouv.fr/datasets/5437eb4e88ee387cb58f5e86 and https://www.data.gouv.fr/datasets/54340f3688ee387369b698a1, Licence Ouverte; positions and tickets of each cinema from the map file on https://www.cnc.fr, which allows reuse with the source named. Files updated on 11 May 2026, retrieved on 24 December 2026. Prepared: names of regions and sizes in English, sizes grouped, addresses and owners left out.",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows of data = COUNTROWS(CinemasFrance)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets for each show = DIVIDE(CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Year\"), KEEPFILTERS(CinemasFrance[Year_no] >= 1980)), CALCULATE(SUM(CinemasFrance[Shows_n]), KEEPFILTERS(CinemasFrance[Part] = \"Year\")))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets in the year = CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets in 2025 = CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Year\"), CinemasFrance[Year_no] = 2025)",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets in the month = CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Month\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tickets by cinema = CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Screens = CALCULATE(SUM(CinemasFrance[Screens_n]), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seats = CALCULATE(SUM(CinemasFrance[Seats_n]), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cinemas = CALCULATE(COUNTROWS(CinemasFrance), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of cinemas = DIVIDE(CALCULATE(COUNTROWS(CinemasFrance), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\")), CALCULATE(COUNTROWS(CinemasFrance), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"), REMOVEFILTERS(CinemasFrance[Size])))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of tickets = DIVIDE(CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\")), CALCULATE(SUM(CinemasFrance[Tickets_n]), KEEPFILTERS(CinemasFrance[Part] = \"Cinema\"), REMOVEFILTERS(CinemasFrance[Size])))",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(CinemasFrance[Lon])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(CinemasFrance[Lat])",
+                    "textStyle": {
+                      "fontFamily": "Franklin Gothic Medium",
+                      "fontSize": "13pt",
+                      "color": "#0C0B0B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F5F1E8'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F5F1E8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
