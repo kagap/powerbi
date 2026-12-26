@@ -1,0 +1,481 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 96,
+    "y": 180,
+    "z": 10,
+    "height": 750,
+    "width": 1770,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Oceanic Nino Index (ONI) is the temperature of the sea in the middle of the Pacific (region Nino 3.4) against the normal of its time, in degrees C, as an average of three months; DJF is December to February, and a season stands under the year of its middle month. An episode here is at least five seasons in a row at +0.5 or more (El Nino) or at -0.5 or less (La Nina). The two-decimal values of the file are used, so the list can differ a little from the tables of NOAA. There are 922 seasons, from December 1949 to November 2026, with 23 El Ninos and 20 La Ninas; the first La Nina had begun before the data start and the last El Nino is still going. In 2026 the index stood at 2.73 in September to November, more than the 2.59 of 2015. NOAA now uses another index for its official statements, the Relative ONI, which takes out the warming of the whole tropics; there 2026 has reached 2.15 so far, less than 1982-83, 1997-98 and 2015-16. The four regions come from another data set (OISST, monthly from 1982 and weekly to the week of 16 December 2026) with the normal of 1991 to 2020, so their numbers are not equal to the ONI. The Southern Oscillation Index compares the air pressure of Tahiti and Darwin; here it is the average of three months, from 1951. What came after an episode counts the next one if it began within twelve months. On the left edge of the cloth each row is a year, 1950 on top, in the colour of its average index; it is drawn and does not follow filters, and the same is true of the big woven numbers. The colours, strength names (weak under 1, moderate under 1.5, strong under 2) and bands are only for reading. This is not a forecast and not an official product of NOAA.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOAA National Weather Service, Climate Prediction Center, index files oni.ascii.txt, RONI.ascii.txt, sstoi.indices, wksst9120.for and soi, https://www.cpc.ncep.noaa.gov/data/indices/, retrieved on 24 December 2026. Licence: NWS web pages are in the public domain unless noted otherwise (https://www.weather.gov/disclaimer). Prepared: episodes found by rule, seasons grouped into bands, three-month averages of the air pressure index.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data rows = COUNTROWS(ElNino)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latest index = CALCULATE(SUM(ElNino[Oni]), KEEPFILTERS(ElNino[Part] = \"Season\"), KEEPFILTERS(ElNino[Cell] = \"2026 SON\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Record before 2026 = CALCULATE(MAX(ElNino[Oni]), KEEPFILTERS(ElNino[Part] = \"Season\"), KEEPFILTERS(ElNino[Year_no] < 2026))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "El Nino episodes = CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Episode\"), KEEPFILTERS(ElNino[Phase] = \"El Nino\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "La Nina episodes = CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Episode\"), KEEPFILTERS(ElNino[Phase] = \"La Nina\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Time in an episode = DIVIDE(CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Season\"), KEEPFILTERS(ElNino[Phase] <> \"Neutral\")), CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Season\")))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seasons = CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Season\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Episodes = CALCULATE(COUNTROWS(ElNino), KEEPFILTERS(ElNino[Part] = \"Episode\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Peak index = CALCULATE(AVERAGE(ElNino[Oni]), KEEPFILTERS(ElNino[Part] = \"Episode\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Peak of the relative index = CALCULATE(AVERAGE(ElNino[Roni]), KEEPFILTERS(ElNino[Part] = \"Episode\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Index in the race = CALCULATE(AVERAGE(ElNino[Oni]), KEEPFILTERS(ElNino[Part] = \"Race\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weekly anomaly = CALCULATE(AVERAGE(ElNino[Anom]), KEEPFILTERS(ElNino[Part] = \"Week\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hottest month = CALCULATE(MAX(ElNino[Anom]), KEEPFILTERS(ElNino[Part] = \"Region month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Coldest month = CALCULATE(MIN(ElNino[Anom]), KEEPFILTERS(ElNino[Part] = \"Region month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Yearly anomaly = CALCULATE(AVERAGE(ElNino[Anom]), KEEPFILTERS(ElNino[Part] = \"Region month\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ocean index = CALCULATE(AVERAGE(ElNino[Oni]), KEEPFILTERS(ElNino[Part] = \"Season\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Air pressure index = CALCULATE(AVERAGE(ElNino[Soi]), KEEPFILTERS(ElNino[Part] = \"Season\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Year = CALCULATE(AVERAGE(ElNino[Year_no]), KEEPFILTERS(ElNino[Part] = \"Season\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Month = CALCULATE(AVERAGE(ElNino[Month_no]), KEEPFILTERS(ElNino[Part] = \"Season\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1613"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F5EAD0'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D9C294'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
