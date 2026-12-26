@@ -1,0 +1,457 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 60,
+    "y": 150,
+    "z": 10,
+    "height": 705,
+    "width": 1800,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All 789 people who flew higher than 80 kilometres from 12 April 1961 to 8 December 2026, on 413 flights. The limit of 80 kilometres is that of the source; with the limit of 100 kilometres, used by many others, the X-15 and some tourist flights would not count. A seat is one person on one launch, so a person with three flights has three seats: 1,610 in all. The three people of the Challenger flight of 1986 who had never flown before are not counted, because the ship did not reach space. Ten people were in space when the list was made; their days are counted up to 8 December 2026. The country is the citizenship at the last flight, and the source does not always separate Russia from the Soviet Union, so the two are one here. East Germany and Czechoslovakia are counted as countries of their own; the citizenship of one person is not certain. Women is the number in the source; the share is their share of seats. Time outside is measured in the same way for all countries, from an empty airlock to a filled one, so it differs a little from the numbers of the space agencies; it includes walks on the Moon and work in an open airlock, and two people outside for an hour make two hours. The ship Short hops means SpaceShipOne, SpaceShipTwo and New Shepard. Passengers and crew who only made short hops with a private company are counted but not named. Ages are shown only in groups; for five seats the age is not known. 2026 is not complete. The dials on the page Nations divide the days of a country by its people. The Earth and the astronaut in the windows are drawings, not photographs.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Jonathan McDowell, Human Spaceflight lists, https://planet4589.org/space/astro/web/, version of 8 December 2026, retrieved on 24 December 2026: lists of travellers, missions, rides and spacewalks. The pages of these lists name no licence of their own; the General Catalog of Artificial Space Objects on the same site is under CC BY 4.0 (https://planet4589.org/space/gcat). Data from J. McDowell, planet4589.org. Prepared: names of countries, groups of ships and places, people in space on an average day calculated.",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(Astronauts)",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People = CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Person\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Flights = CALCULATE(DISTINCTCOUNT(Astronauts[Flight_id]), KEEPFILTERS(Astronauts[Part] = \"Seat\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries = CALCULATE(DISTINCTCOUNT(Astronauts[Country]), KEEPFILTERS(Astronauts[Part] = \"Person\"), KEEPFILTERS(Astronauts[Country] <> \"Not certain\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Women = CALCULATE(SUM(Astronauts[Woman]), KEEPFILTERS(Astronauts[Part] = \"Person\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Years lived in space = DIVIDE(CALCULATE(SUM(Astronauts[Days]), KEEPFILTERS(Astronauts[Part] = \"Person\")), 365.25)",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seats = CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Seat\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Days in space = CALCULATE(SUM(Astronauts[Days]), KEEPFILTERS(Astronauts[Part] = \"Person\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Flights made = CALCULATE(SUM(Astronauts[Flights_n]), KEEPFILTERS(Astronauts[Part] = \"Person\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People in space = CALCULATE(SUM(Astronauts[In_space]), KEEPFILTERS(Astronauts[Part] = \"Year\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hours outside = CALCULATE(SUM(Astronauts[Walk_hours]), KEEPFILTERS(Astronauts[Part] = \"Walk\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Spacewalks made = CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Walk\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share of women = DIVIDE(CALCULATE(SUM(Astronauts[Woman]), KEEPFILTERS(Astronauts[Part] = \"Seat\")), CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Seat\")))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average age = DIVIDE(CALCULATE(SUM(Astronauts[Age_sum]), KEEPFILTERS(Astronauts[Part] = \"Age\")), CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Age\"), KEEPFILTERS(Astronauts[Age_band] <> \"(all)\")))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "People by age = CALCULATE(SUM(Astronauts[N]), KEEPFILTERS(Astronauts[Part] = \"Age\"))",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Launch year = AVERAGE(Astronauts[Year_no])",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seats in the year = AVERAGE(Astronauts[Seat_no])",
+                    "textStyle": {
+                      "fontFamily": "DIN",
+                      "fontSize": "13pt",
+                      "color": "#18211D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F3ECD6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C9C2A8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
