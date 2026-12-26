@@ -1,0 +1,478 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 24,
+    "y": 195,
+    "z": 10,
+    "height": 867,
+    "width": 1872,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Three ways of measuring glaciers, from one database. 1. Satellites: the change of thickness of 205,120 glaciers, nearly all outside the two ice sheets, from January 2000 to December 2019 (Hugonnet and others, 2021). Volume is the volume of ice and not its weight. Values of a single glacier are uncertain, so a small glacier shown as thicker may only be noise. On the map each dot is a square of 1.5 by 1 degrees. 2. Stakes and snow pits: the yearly balance is what a glacier gains from snow minus what it loses, in metres of water spread over its surface. The number of measured glaciers changes from year to year, so a plain average of all of them would mislead. The charts of trends use only the 61 reference glaciers of the World Glacier Monitoring Service, which have more than 30 years of measurements. The world value is the mean of the regions, so that the many glaciers of the Alps do not dominate. This set also grows: 35 of the glaciers and 8 regions have a value in 1970, 60 glaciers and 11 regions in 2025. Some regions have only one reference glacier: North Asia, the Tropics and the Southern Andes. The mean says how these glaciers did, not all the ice of the world. Many values of 2025 are preliminary. 3. Fronts: how far the end of a glacier moved. The shares by decade use measurements over three years or less, and one glacier counts once for each measurement. Before 1950 most of them come from Europe. Long retreats add measurements that do not overlap; several of these glaciers end in the sea or in a lake, where the front breaks off fast, and for some a part of the period was not measured.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "WGMS (2026): Fluctuations of Glaciers (FoG) Database. World Glacier Monitoring Service (WGMS), Zurich, Switzerland. https://doi.org/10.5904/wgms-fog-2026-02-10. Retrieved on 23 December 2026 from https://wgms.ch/data_databaseversions/. Rights: open access under the requirement of correct citation, which corresponds to CC BY 4.0 by the data policy of the WGMS. Satellite data in it: Hugonnet et al. (2021), Nature 592, 726-731. List of reference glaciers: https://wgms.ch/products_ref_glaciers/. Prepared: squares, regions, decades, means and running totals calculated, names of glaciers tidied.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(Glaciers)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Glaciers seen from space = CALCULATE(SUM(Glaciers[Glaciers_n]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] = \"2000 to 2019\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Glaciers that got thinner = DIVIDE(CALCULATE(SUM(Glaciers[Thinning_n]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] = \"2000 to 2019\")), CALCULATE(SUM(Glaciers[Glaciers_n]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] = \"2000 to 2019\")))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ice lost 2000 to 2019 (km³) = -CALCULATE(SUM(Glaciers[Volume_km3]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] = \"2000 to 2019\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reference glaciers = CALCULATE(DISTINCTCOUNT(Glaciers[Glacier]), KEEPFILTERS(Glaciers[Part] = \"Reference\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Balance in 2025 (m) = CALCULATE(SUM(Glaciers[Balance]), KEEPFILTERS(Glaciers[Part] = \"World year\"), Glaciers[Year_no] = 2025)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mean balance (m) = CALCULATE(SUM(Glaciers[Balance]), KEEPFILTERS(Glaciers[Part] = \"World year\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Running total (m) = CALCULATE(SUM(Glaciers[Total]), KEEPFILTERS(Glaciers[Part] IN {\"Running total\", \"Running total by region\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Balance (m) = CALCULATE(AVERAGE(Glaciers[Balance]), KEEPFILTERS(Glaciers[Part] = \"Reference\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Thickness a year (m) = DIVIDE(CALCULATE(SUM(Glaciers[Volume_km3]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] <> \"2000 to 2019\")) * 1000, CALCULATE(SUM(Glaciers[Area_km2]), KEEPFILTERS(Glaciers[Part] = \"Satellite\"), KEEPFILTERS(Glaciers[Period] <> \"2000 to 2019\")) * 5)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Front measurements = CALCULATE(SUM(Glaciers[Fronts_n]), KEEPFILTERS(Glaciers[Part] = \"Front\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Share advancing = IF(CALCULATE(SUM(Glaciers[Fronts_n]), KEEPFILTERS(Glaciers[Part] = \"Front\")) >= 10, DIVIDE(CALCULATE(SUM(Glaciers[Fronts_n]), KEEPFILTERS(Glaciers[Part] = \"Front\"), KEEPFILTERS(Glaciers[Move] = \"Advance\")) + 0, CALCULATE(SUM(Glaciers[Fronts_n]), KEEPFILTERS(Glaciers[Part] = \"Front\"))))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Front since 1900 (km) = DIVIDE(CALCULATE(SUM(Glaciers[Metres]), KEEPFILTERS(Glaciers[Part] = \"Front path\")), 1000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Retreat (km) = DIVIDE(-CALCULATE(SUM(Glaciers[Metres]), KEEPFILTERS(Glaciers[Part] = \"Front total\")), 1000)",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Years measured = CALCULATE(COUNT(Glaciers[Balance]), KEEPFILTERS(Glaciers[Part] IN {\"Reference\", \"Other glaciers\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First year = CALCULATE(MIN(Glaciers[Year_no]), KEEPFILTERS(Glaciers[Part] IN {\"Reference\", \"Other glaciers\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mean yearly balance (m) = CALCULATE(AVERAGE(Glaciers[Balance]), KEEPFILTERS(Glaciers[Part] IN {\"Reference\", \"Other glaciers\"}))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Winter gain (m) = CALCULATE(AVERAGE(Glaciers[Winter]), KEEPFILTERS(Glaciers[Part] = \"Reference\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Summer loss (m) = -CALCULATE(AVERAGE(Glaciers[Summer]), KEEPFILTERS(Glaciers[Part] = \"Reference\"))",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(Glaciers[Lon])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(Glaciers[Lat])",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#10294A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#A9CFE4'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
