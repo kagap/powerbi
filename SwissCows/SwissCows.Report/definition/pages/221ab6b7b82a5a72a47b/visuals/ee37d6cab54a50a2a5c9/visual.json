@@ -1,0 +1,373 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 292.5,
+    "y": 114,
+    "z": 10,
+    "height": 720,
+    "width": 1342.5,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The cattle of Switzerland: names, breeds, births and where they live. Every animal has an ear tag and an entry in the national animal movement database, so births and breeds are full counts. Names: the ten most common names of living cows and heifers on 28 February 2025, in the whole country and by the language of the owner. The source gives only these lists; it says that most names appear only once. The list was taken offline later, so the last public copy in the Internet Archive was used. Two names of the Italian top ten have the same number and share a place. Breeds: animals registered at the end of September of each year, 2010 to 2026. Water buffalo, yak and bison are in the same register. The label Red and white cattle (506,405 animals in 2010, 9,716 in 2026) was replaced over the years by Red Holstein, Swiss Fleckvieh and others, so these breeds cannot be compared over time and are left out of the chart. Original Braunvieh was hardly used as a label of its own in 2010, so part of the fall of Braunvieh is a change of label. Calves: births reported to the database, the average of 16 years for each month. Cantons: the count of farm animals in 2025, 1,528,177 cattle. Cattle on a square kilometre divide by the whole area of the canton with lakes and rock, measured on the map for this report, so they are approximate. Mountain zones are the zones I to IV of Swiss farm policy.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Names: Cattle, Names of the females, Identitas AG, state of 28 February 2025, copy of 13 March 2025 at web.archive.org of tierstatistik.identitas.ch/data/cattle-topNamesFemale.csv. Breeds and births: Identitas AG, https://www.identitas.ch/tierstatistik, state of 19 October 2026. Cantons and zones: Federal Statistical Office, farm structure survey, table px-x-0702000000_108, https://www.pxweb.bfs.admin.ch. All are listed on opendata.swiss as open use, must provide the source. Shapes of the cantons: Natural Earth 1:10m, naturalearthdata.com, public domain. Retrieved on 24 December 2026. Prepared: tables put into one, names of breeds, cantons and zones translated, dots of the map and areas worked out.",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows in the table = COUNTROWS(SwissCows)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cows with the name = CALCULATE(SUM(SwissCows[Cows]), KEEPFILTERS(SwissCows[Part] IN {\"Top names\", \"Names by language\"}))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cows called Bella = CALCULATE(SUM(SwissCows[Cows]), KEEPFILTERS(SwissCows[Part] = \"Top names\"), KEEPFILTERS(SwissCows[Name] = \"Bella\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cattle of the breed = CALCULATE(SUM(SwissCows[Cattle]), KEEPFILTERS(SwissCows[Part] = \"Breeds\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cattle in September 2026 = CALCULATE(SUM(SwissCows[Cattle]), KEEPFILTERS(SwissCows[Part] = \"Breeds\"), KEEPFILTERS(SwissCows[Year_no] = 2026))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Calves in an average month = DIVIDE(CALCULATE(SUM(SwissCows[Calves]), KEEPFILTERS(SwissCows[Part] = \"Births\")), 16)",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cattle in the canton = CALCULATE(SUM(SwissCows[Cattle]), KEEPFILTERS(SwissCows[Part] = \"Cantons\"))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cattle on a square kilometre = DIVIDE(CALCULATE(SUM(SwissCows[Cattle]), KEEPFILTERS(SwissCows[Part] = \"Cantons\")), CALCULATE(SUM(SwissCows[Km2]), KEEPFILTERS(SwissCows[Part] = \"Cantons\")))",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(SwissCows[Dot_lon])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(SwissCows[Dot_lat])",
+                    "textStyle": {
+                      "fontFamily": "Georgia",
+                      "fontSize": "13pt",
+                      "color": "#141414"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
