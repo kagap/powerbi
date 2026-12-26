@@ -1,0 +1,373 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 225,
+    "y": 195,
+    "z": 10,
+    "height": 840,
+    "width": 1635,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Coffee in the statistics of the Food and Agriculture Organization of the United Nations (FAO). Harvest: tonnes of green coffee by country, 1961 to 2024. Trade: exports and imports of green beans, of roasted or decaffeinated coffee and of instant coffee and extracts, 1961 to 2024, in tonnes and US dollars of the year, not corrected for inflation. Drinking: the coffee that FAO counts as food in its food balance sheets, divided by the people of the country, 2010 to 2024. That is what is left after harvest, trade and stocks, not cups counted at the table; it is uncertain for small countries, trade hubs and countries that grow coffee. The chart of drinkers therefore shows only countries with over 10 million people that grow no coffee, as the mean of three years. Many harvests are estimates of FAO. In 2024 the world total holds 151,734 tonnes for which FAO shows no country; they are in All others. Nicaragua is listed until 2023 and has no row for 2024. Exports count coffee that was imported before, roasted and sold again, so the sum of all exports is larger than the harvest. Ethiopia includes Eritrea until 1992. China is mainland China. A price a kilo is value divided by weight, so it also mixes qualities: capsules and coffee without caffeine are in the same group as plain roasted coffee.",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "FAO. 2026. FAOSTAT: Crops and livestock products; Trade: Crops and livestock products; Food Balances. Accessed on 24 December 2026. https://www.fao.org/faostat Licence: CC-BY-4.0. Prepared: coffee rows kept, groups of countries left out, some country names shortened, value divided by weight and food by people. FAO does not endorse this report.",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rows of data = COUNTROWS(CoffeeWorld)",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Harvest (t) = CALCULATE(SUM(CoffeeWorld[Harvest_t]), KEEPFILTERS(CoffeeWorld[Part] = \"Grow\"))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Harvest 2024 (t) = CALCULATE(SUM(CoffeeWorld[Harvest_t]), KEEPFILTERS(CoffeeWorld[Part] = \"Grow\"), KEEPFILTERS(CoffeeWorld[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries that grow coffee = CALCULATE(DISTINCTCOUNT(CoffeeWorld[Country]), KEEPFILTERS(CoffeeWorld[Part] = \"Grow\"), KEEPFILTERS(CoffeeWorld[Year_no] = 2024), KEEPFILTERS(CoffeeWorld[Harvest_t] > 0), KEEPFILTERS(CoffeeWorld[Country] <> \"Not listed by country\"))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sold abroad ($) = CALCULATE(SUM(CoffeeWorld[Export_usd]), KEEPFILTERS(CoffeeWorld[Part] = \"Trade\"))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bought abroad ($) = CALCULATE(SUM(CoffeeWorld[Import_usd]), KEEPFILTERS(CoffeeWorld[Part] = \"Trade\"))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sold abroad 2024 ($) = CALCULATE(SUM(CoffeeWorld[Export_usd]), KEEPFILTERS(CoffeeWorld[Part] = \"Trade\"), KEEPFILTERS(CoffeeWorld[Year_no] = 2024))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Roasted, $ a kilo 2024 = DIVIDE(CALCULATE(SUM(CoffeeWorld[Export_usd]), KEEPFILTERS(CoffeeWorld[Part] = \"Trade\"), KEEPFILTERS(CoffeeWorld[Year_no] = 2024), KEEPFILTERS(CoffeeWorld[Product] = \"Roasted or decaf\")), CALCULATE(SUM(CoffeeWorld[Export_t]), KEEPFILTERS(CoffeeWorld[Part] = \"Trade\"), KEEPFILTERS(CoffeeWorld[Year_no] = 2024), KEEPFILTERS(CoffeeWorld[Product] = \"Roasted or decaf\")) * 1000)",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Green beans, $ a kilo = DIVIDE(CALCULATE(SUM(CoffeeWorld[Export_usd]), KEEPFILTERS(CoffeeWorld[Part] = \"World trade\"), KEEPFILTERS(CoffeeWorld[Product] = \"Green beans\")), CALCULATE(SUM(CoffeeWorld[Export_t]), KEEPFILTERS(CoffeeWorld[Part] = \"World trade\"), KEEPFILTERS(CoffeeWorld[Product] = \"Green beans\")) * 1000)",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Coffee a person (kg) = DIVIDE(CALCULATE(SUM(CoffeeWorld[Food_t]), KEEPFILTERS(CoffeeWorld[Part] = \"Drink\"), KEEPFILTERS(CoffeeWorld[Year_no] >= 2022)) * 1000, CALCULATE(SUM(CoffeeWorld[People]), KEEPFILTERS(CoffeeWorld[Part] = \"Drink\"), KEEPFILTERS(CoffeeWorld[Year_no] >= 2022)))",
+                    "textStyle": {
+                      "fontFamily": "Century Gothic",
+                      "fontSize": "13pt",
+                      "color": "#2B1710"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FBF4E6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F3E6CF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
