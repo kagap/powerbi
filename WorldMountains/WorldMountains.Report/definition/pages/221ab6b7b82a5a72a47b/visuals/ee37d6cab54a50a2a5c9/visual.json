@@ -1,0 +1,493 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee37d6cab54a50a2a5c9",
+  "position": {
+    "x": 78,
+    "y": 192,
+    "z": 10,
+    "height": 825,
+    "width": 1593,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "All mountains, summits and volcanoes in Wikidata that give a height above the sea and a place on Earth: 104,744 on 24 December 2026. Wikidata is written by volunteers and filled from national lists, so the number of mountains in a country shows how well it is recorded, not how many mountains it has: Switzerland and Spain have long lists, other countries short ones. Hills are included if they are recorded as mountains. A mountain on a border counts once in the totals and once for each of its countries in the charts by country. Side peaks of a big mountain are listed too, so Mountains over 7,000 m includes them; the 14 main peaks over 8,000 m are those with a prominence of 500 m or more. Prominence is how far a mountain rises above the lowest pass that leads to a higher one; it is known for 14,638 of the mountains, and a value of 1,500 m or more makes a peak ultra-prominent. The list of these peaks is not complete. The chart by latitude uses steps of five degrees and only mountains with a prominence of 300 m or more or with pages in ten or more Wikipedia and sister projects. The highest point of a country comes from the entry of the country, includes its islands and territories far away, such as Greenland for Denmark, and can be a hill or a flat island. The year of the first ascent is recorded for only 1,193 mountains, mostly in Europe and North America, and often means the first known climb by visitors. Single heights and places can be wrong or differ from other sources.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use it",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Open the Filters pane on the right (the funnel tab) to filter by category or date; the selection applies to every page. Click a bar, a slice or a point to cross-filter the other charts, and hover over one to see a small summary card.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data source",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Wikidata, https://www.wikidata.org, retrieved on 24 December 2026 through https://qlever.dev/wikidata and https://query.wikidata.org. Structured data in Wikidata are available under the Creative Commons CC0 License. Prepared: heights in metres; mountains on other planets, whole massifs and ranges, 2,782 entries with the same height within about 5 km of another one and two wrong heights removed; the wrong places of three mountains left out; prominence above the height left out; bands of height, squares for the map and short names of countries added.",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Measures",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "15pt",
+                      "fontWeight": "bold",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Count rows = COUNTROWS(WorldMountains)",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mountains with a height = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries and territories = CALCULATE(DISTINCTCOUNT(WorldMountains[Country]), KEEPFILTERS(WorldMountains[Part] = \"Country\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest mountain (m) = CALCULATE(MAX(WorldMountains[Height_m]), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Main peaks over 8,000 m = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"), KEEPFILTERS(WorldMountains[Eight] = 1))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mountains over 7,000 m = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"), KEEPFILTERS(WorldMountains[Height_m] >= 7000))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Highest point (m) = CALCULATE(MAX(WorldMountains[Height_m]), KEEPFILTERS(WorldMountains[Part] = \"Roof\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries by roof = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Roof\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Height (m) = CALCULATE(MAX(WorldMountains[Height_m]), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Prominence (m) = CALCULATE(MAX(WorldMountains[Prominence_m]), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ultra-prominent peaks = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Country\"), KEEPFILTERS(WorldMountains[Ultra] = 1))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First ascents = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"), KEEPFILTERS(WorldMountains[First_ascent] > 0))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First climbed = CALCULATE(MIN(WorldMountains[First_ascent]), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average height climbed (m) = CALCULATE(AVERAGE(WorldMountains[Height_m]), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"), KEEPFILTERS(WorldMountains[First_ascent] > 0))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First ascents by country = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Country\"), KEEPFILTERS(WorldMountains[First_ascent] > 0))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mountains by country = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Country\"))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Longitude = AVERAGE(WorldMountains[Cell_lon])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Latitude = AVERAGE(WorldMountains[Cell_lat])",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Countries over 7,000 m = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Roof\"), KEEPFILTERS(WorldMountains[Height_m] >= 7000))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ultra-prominent mountains = CALCULATE(COUNTROWS(WorldMountains), KEEPFILTERS(WorldMountains[Part] = \"Mountain\"), KEEPFILTERS(WorldMountains[Ultra] = 1))",
+                    "textStyle": {
+                      "fontFamily": "Trebuchet MS",
+                      "fontSize": "13pt",
+                      "color": "#2B1A10"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F0E0BC'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F0E0BC'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "18D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
