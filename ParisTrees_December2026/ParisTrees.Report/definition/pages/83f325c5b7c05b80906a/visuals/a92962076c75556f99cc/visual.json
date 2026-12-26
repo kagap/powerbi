@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "a92962076c75556f99cc",
   "position": {
-    "x": 24.0,
-    "y": 195.0,
+    "x": 45,
+    "y": 114,
     "z": 10,
-    "height": 867.0,
-    "width": 730.5,
+    "height": 795,
+    "width": 885,
     "tabOrder": 10
   },
   "visual": {
@@ -42,12 +42,27 @@
                       "Entity": "ParisTrees"
                     }
                   },
-                  "Property": "Trees"
+                  "Property": "Share of plane trees"
                 }
               },
-              "queryRef": "ParisTrees.Trees",
-              "nativeQueryRef": "Trees",
-              "format": "#,0"
+              "queryRef": "ParisTrees.Share of plane trees",
+              "nativeQueryRef": "Share of plane trees",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ParisTrees"
+                    }
+                  },
+                  "Property": "Share of horse chestnuts"
+                }
+              },
+              "queryRef": "ParisTrees.Share of horse chestnuts",
+              "nativeQueryRef": "Share of horse chestnuts",
+              "format": "0.0%"
             }
           ]
         }
@@ -62,7 +77,7 @@
                     "Entity": "ParisTrees"
                   }
                 },
-                "Property": "Trees"
+                "Property": "Share of plane trees"
               }
             },
             "direction": "Descending"
@@ -94,7 +109,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6E7160'"
+                      "Value": "'#4A4850'"
                     }
                   }
                 }
@@ -132,7 +147,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6E7160'"
+                      "Value": "'#4A4850'"
                     }
                   }
                 }
@@ -163,16 +178,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#27301F'"
+                      "Value": "'#17161A'"
                     }
                   }
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
                 }
               }
             }
@@ -185,7 +193,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -201,7 +209,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6E7160'"
+                      "Value": "'#4A4850'"
                     }
                   }
                 }
@@ -218,7 +226,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -227,7 +235,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFCF5'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -249,7 +257,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -258,7 +266,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DCCFB5'"
+                      "Value": "'#DAD6CC'"
                     }
                   }
                 }
@@ -267,7 +275,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "0D"
                 }
               }
             },
@@ -307,7 +315,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Trees by district'"
+                  "Value": "'Share of the trees of the 20 districts'"
                 }
               }
             },
@@ -316,7 +324,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#27301F'"
+                      "Value": "'#17161A'"
                     }
                   }
                 }
@@ -368,5 +376,196 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a81fd5bc2581514a89bc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ParisTrees"
+              }
+            },
+            "Property": "District"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "ParisTrees",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "District"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'1st district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'2nd district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'3rd district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'4th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'5th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'6th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'7th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'8th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'9th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'10th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'11th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'12th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'13th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'14th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'15th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'16th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'17th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'18th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'19th district'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'20th district'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

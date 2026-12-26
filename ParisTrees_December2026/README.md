@@ -2,15 +2,15 @@
 
 A seven-page Power BI report on the 220,281 trees looked after by the city of Paris: a map of the city drawn from its trees, species, districts, size and the remarkable ones.
 
-The look is **a Paris boulevard: roofs, the tower and a row of trees whose crowns are the pages**. The charts are native Power BI visuals; the header is one picture for each page. A collapsible Filters pane on the right filters every page.
+The look is **a cut-paper collage: big leaves in cobalt, green, coral, black and lemon on white, with the pages as small leaves on a twig**. The charts are native Power BI visuals; the background is one picture for each page. A collapsible Filters pane on the right filters every page.
 
 | Page | What it shows |
 |---|---|
-| Boulevard | Five cards, **the map of Paris made of its trees** coloured by the most common kind, and the kinds |
-| Species | Species with their height and girth, the kinds as a treemap, and young against old |
-| Districts | Trees by district and the share of the six main kinds in each |
-| Size | Trees by height and place, the average height by district, and girth against height |
-| Remarkable | The trees the city calls remarkable, by girth, kind and district |
+| Paris | **The map of Paris made of its trees**: a dot for each block of about 200 metres, coloured by its most common kind |
+| Kinds | Five leaves whose area is the number of trees, and the 13 most common kinds |
+| Districts | The share of planes and of horse chestnuts in each of the 20 districts |
+| Height | The average height of all kinds with over 2,000 trees, and the trees by height |
+| Giants | The trees the city calls remarkable, by girth, with the thickest trunk drawn next to a person |
 | Details | The underlying rows |
 | About | The data source, the preparation, the measures with their DAX, and how to use the report |
 
@@ -34,6 +34,6 @@ Les arbres, Ville de Paris, Direction des Espaces Verts et de l'Environnement (h
 
 ## Measures
 
-`Trees`, `Different species`, `Share of plane trees`, `Average height (m)`, `Average girth (cm)`, `Remarkable trees`, `Share of the kind`, `Latitude`, `Longitude`, `Tallest (m)`, `Widest girth (cm)`, `Trees of the kind` are defined, with their DAX, on the About page.
+`Trees`, `Different species`, `Share of plane trees`, `Average height (m)`, `Average girth (cm)`, `Remarkable trees`, `Share of the kind`, `Latitude`, `Longitude`, `Tallest (m)`, `Widest girth (cm)`, `Trees of the kind`, `Share of horse chestnuts` are defined, with their DAX, on the About page.
 
 The project was generated with a script and every page was checked in Power BI Desktop. The tooltips, the Filters pane and the page tabs were not clicked through automatically, so try them once after opening.
